@@ -1,7 +1,10 @@
-# Getting Started
+## Getting Started
 
 ***
-# Administrative Notes
+## Administrative Notes
 
 ***
-# Development
+## Development
+
+***
+## Changelog
