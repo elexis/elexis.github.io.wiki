@@ -9,7 +9,7 @@
 ### Release Management
 * Guidelines on versioning
 
-### Changelog
+### Release Notes
 * 3.12.0
 * 3.11.0
 * 3.10.0
