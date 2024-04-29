@@ -2,6 +2,10 @@
 
 ### Documenation
 
+### Architecture
+* System Layout
+* Plugin 
+
 ### Release Management
 
 ### Changelog
