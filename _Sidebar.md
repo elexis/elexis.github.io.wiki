@@ -5,8 +5,8 @@
 * How to use (French)
 
 ### Architecture
-* System Layout
-* Plugin 
+* Products
+* Plugins 
 
 ### Release Management
 * Guidelines on versioning
