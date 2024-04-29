@@ -1,9 +1,7 @@
-* Release Notes 3.12.0
-* Release Notes 3.11.0
-* Release Notes 3.10.0
-* Release Notes 3.9.0
-* Release Notes 3.8.0
-* Release Notes 3.7.0
-* Release Notes 3.6.0
-* Release Notes 3.5.0
-* Release Notes 3.4.0
+# Getting Started
+
+***
+# Administrative Notes
+
+***
+# Development
