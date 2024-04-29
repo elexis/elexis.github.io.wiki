@@ -5,8 +5,9 @@
 * How to use (French)
 
 ### Architecture
-* Products
+* Elexis Core / Elexis Base
 * Available plugins 
+* Elexis Server
 
 ### Release Management
 * Guidelines on versioning
