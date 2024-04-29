@@ -7,6 +7,7 @@
 * Plugin 
 
 ### Release Management
+* Guidelines on versioning
 
 ### Changelog
 * 3.12.0
