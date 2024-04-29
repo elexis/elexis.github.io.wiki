@@ -6,7 +6,7 @@
 
 ### Architecture
 * Products
-* Plugins 
+* Available plugins 
 
 ### Release Management
 * Guidelines on versioning
