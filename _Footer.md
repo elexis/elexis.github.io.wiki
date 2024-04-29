@@ -1,5 +1,4 @@
-This Wiki contains information about the development of the different Elexis projects. 
-
-If you are interested in user information go to the following place:
-
-* [Elexis Info](https://elexis.info)
+* Elexis Info: General Information about Elexis and the community staying behind
+* Github Wiki: Release related information and user documentation
+* Github Discussions: Place to communicate
+* ReadMe: Plugin specific information 
