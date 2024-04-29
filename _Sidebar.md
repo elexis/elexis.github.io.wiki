@@ -1,11 +1,8 @@
 ### Getting Started
 
+### Documenation
 
-### Administrative Notes
-
-
-### Development
-
+### Release Management
 
 ### Changelog
 * 3.12.0
