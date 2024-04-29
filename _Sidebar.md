@@ -1,5 +1,3 @@
-### Getting Started
-
 ### Documenation
 * How to use (German)
 * How to use (French)
