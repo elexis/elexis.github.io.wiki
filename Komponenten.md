@@ -1,7 +1,6 @@
 Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugins umgesetzt. Diese bestimmen den zu verwendenden Funktionsumfang und können je nach Anforderung aus Elexis direkt installiert werden.
 | Funktion  | Kategorie  | Feature-ID |
 |---|---|---|
-| Analytics | Statistik | [ch.framsteg.elexis.finance.analytics](https://github.com/elexis/elexis-3-base/tree/master/bundles/ch.framsteg.elexis.finance.analytics) |
 | Analytics | Statistik | at.gruber.elexis.mythic22 |
 | Analytics | Statistik | at.medevit.atc_codes |
 | Analytics | Statistik | at.medevit.ch.artikelstamm |
@@ -118,7 +117,7 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Analytics | Statistik | ch.elexis.privatrechnung |
 | Analytics | Statistik | ch.elexis.stickynotes |
 | Analytics | Statistik | ch.elexis.support.dbshaker |
-| Analytics | Statistik | ch.framsteg.elexis.finance.analytics |
+| Analytics | Statistik | [ch.framsteg.elexis.finance.analytics](https://github.com/elexis/elexis-3-base/tree/master/bundles/ch.framsteg.elexis.finance.analytics) |
 | Analytics | Statistik | ch.gpb.elexis.cst |
 | Analytics | Statistik | ch.itmed.fop.printing |
 | Analytics | Statistik | ch.itmed.fop.printing.ui |
