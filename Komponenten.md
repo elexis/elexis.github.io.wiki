@@ -34,16 +34,16 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Elexis connector für Fuji Dri-Chem 3500 und 4000 | Geräteanbindung | ch.elexis.connect.fuji.drichem3500.feature |
 | Elexis Connector für Mythic 18 Analyzer | Geräteanbindung | ch.elexis.connect.mythic.feature |
 | Roche Reflotron Laborgeräteanbindung V2 | Geräteanbindung | ch.elexis.connect.reflotron.v2.feature |
-| -- | -- | ch.elexis.connect.sysmex.feature |
-| -- | -- | ch.elexis.externe_dokumente.feature |
+| Sysmex Laborgeräteanbindung | Geräteanbindung | ch.elexis.connect.sysmex.feature |
+| Einbindung eines beliebigen Dokumentenverzeichnisses | Dokumentenverwaltung | ch.elexis.externe_dokumente.feature |
 | -- | -- | ch.elexis.fop_wrapper.feature |
-| -- | -- | ch.elexis.global_inbox.feature |
+| Global Inbox | KG-Führung | ch.elexis.global_inbox.feature |
 | -- | -- | ch.elexis.hl7.message.feature |
-| -- | -- | ch.elexis.icpc.feature |
-| -- | -- | ch.elexis.icpc.fire.feature |
-| -- | -- | ch.elexis.impfplan.feature |
-| -- | -- | ch.elexis.importer.aeskulap.feature |
-| -- | -- | ch.elexis.kassenbuch.feature |
+| Unterstützt ICPC-2 (ohne Daten) | KG-Führung | ch.elexis.icpc.feature |
+| FIRE Fragment für ICPC | Statistik | ch.elexis.icpc.fire.feature |
+| Elexis Impfplan (G.Weirich) | Klinische Hilfsmittel | ch.elexis.impfplan.feature |
+| Aeskulap Datenimport | Support | ch.elexis.importer.aeskulap.feature |
+| Kassenbuch Plugin für Elexis | Finanzen | ch.elexis.kassenbuch.feature |
 | -- | -- | ch.elexis.laborimport.analytica.feature |
 | -- | -- | ch.elexis.laborimport.bioanalytica.feature |
 | -- | -- | ch.elexis.laborimport.eurolyser.feature |
