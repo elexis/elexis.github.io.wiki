@@ -1,7 +1,7 @@
 <details>
   <summary>Dokumentation</summary>
 
-  ### Heading
+ 
   * Handbuch Deutsch
   * Premier pats avec Elexis
 </details>
