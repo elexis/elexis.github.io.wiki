@@ -25,8 +25,8 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Barcode-Scanner | Organisation | ch.elexis.barcode.scanner.feature |
 | Elexis-Befunde-Plugin | KG-Führung | ch.elexis.base.befunde.feature |
 | Medelexis Swiss Base Feature | Basispakete | ch.elexis.base.ch.feature |
-| -- | -- | ch.elexis.base.konsextension.bildanzeige.feature |
-| -- | -- | ch.elexis.base.konsextension.privatnotizen.feature |
+| Bildanzeige in Konsultation | KG-Führung | ch.elexis.base.konsextension.bildanzeige.feature |
+| Privatnotizen für Konsultation | KG-Führung | ch.elexis.base.konsextension.privatnotizen.feature |
 | -- | -- | ch.elexis.base.messages.feature |
 | -- | -- | ch.elexis.base.solr.feature |
 | -- | -- | ch.elexis.buchhaltung.basis.feature |
