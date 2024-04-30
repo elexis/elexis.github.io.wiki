@@ -1,4 +1,4 @@
 * Dokumentation
 * Installation
-* [Komponenten]()
+* [Komponenten](https://github.com/elexis/elexis.github.io/wiki/Komponenten)
 * Release Notes
