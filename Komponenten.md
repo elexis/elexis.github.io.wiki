@@ -2,8 +2,8 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Funktion  | Kategorie  | Feature-ID |
 |---|---|---|
 | Elexis Connector für Mythic 22 Analyzer | Geräteanbindung | at.gruber.elexis.mythic22 |
-| ?? | ?? | at.medevit.atc_codes |
-| Analytics | Statistik | at.medevit.ch.artikelstamm |
+| -- | -- | at.medevit.atc_codes |
+| -- | -- | at.medevit.ch.artikelstamm |
 | Analytics | Statistik | at.medevit.ch.artikelstamm.elexis.common |
 | Analytics | Statistik | at.medevit.ch.artikelstamm.elexis.open |
 | Analytics | Statistik | at.medevit.ch.artikelstamm.model |
