@@ -3,7 +3,8 @@ Elexis ist eine quellenoffene Software für Arztpraxen die unter der [Eclipse Pu
 * [Elexis Core](https://github.com/elexis/elexis-3-core) (Kern)
 * [Elexis Base](https://github.com/elexis/elexis-3-base) (Erweiterungen)
 
-Elexis besitzt eine klassische Client/Server Architektur wobei die Metadaten SQL basiert (MySQL/Postgres), die Primärdaten in Filesystemen gespeichert werden.
-Ergänzt wird Elexis durch einen dritten Layer:
+Elexis besitzt eine klassische Client/Server Architektur. Die Metadaten werden SQL basiert (MySQL/Postgres) gespeichert und Primärdaten in Filesystemen abgelegt.
+
+Die Anwendung wird für Server basierte Operationen durch einen dritten Layer ergänzt:
 * [Elexis Server](https://github.com/elexis/elexis-server)
 
