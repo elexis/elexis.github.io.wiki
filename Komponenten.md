@@ -1,7 +1,7 @@
 Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugins umgesetzt. Diese bestimmen den zu verwendenden Funktionsumfang und können je nach Anforderung aus Elexis direkt installiert werden.
 | Funktion  | Kategorie  | Feature-ID |
 |---|---|---|
-| Analytics | Statistik | at.gruber.elexis.mythic22 |
+| Elexis Connector für Mythic 22 Analyzer | Geräteanbindung | at.gruber.elexis.mythic22 |
 | Analytics | Statistik | at.medevit.atc_codes |
 | Analytics | Statistik | at.medevit.ch.artikelstamm |
 | Analytics | Statistik | at.medevit.ch.artikelstamm.elexis.common |
