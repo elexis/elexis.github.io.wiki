@@ -3,4 +3,5 @@
 * 3.11.0
 * 3.10.0
 * 3.9.0
-### Elexis Server Release Notes 
+### Elexis Server Release Notes
+* 3.12.0
