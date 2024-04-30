@@ -27,13 +27,13 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Medelexis Swiss Base Feature | Basispakete | ch.elexis.base.ch.feature |
 | Bildanzeige in Konsultation | KG-Führung | ch.elexis.base.konsextension.bildanzeige.feature |
 | Privatnotizen für Konsultation | KG-Führung | ch.elexis.base.konsextension.privatnotizen.feature |
-| -- | -- | ch.elexis.base.messages.feature |
+| Elexis-Nachrichten-Plugin | Organisation | ch.elexis.base.messages.feature |
 | -- | -- | ch.elexis.base.solr.feature |
-| -- | -- | ch.elexis.buchhaltung.basis.feature |
-| -- | -- | ch.elexis.connect.afinion.feature |
-| -- | -- | ch.elexis.connect.fuji.drichem3500.feature |
-| -- | -- | ch.elexis.connect.mythic.feature |
-| -- | -- | ch.elexis.connect.reflotron.v2.feature |
+| Elexis Basis-Buchhaltung | Finanzen | ch.elexis.buchhaltung.basis.feature |
+| Afinion AS100 Laborgerätanbindung | Geräteanbindung | ch.elexis.connect.afinion.feature |
+| Elexis connector für Fuji Dri-Chem 3500 und 4000 | Geräteanbindung | ch.elexis.connect.fuji.drichem3500.feature |
+| Elexis Connector für Mythic 18 Analyzer | Geräteanbindung | ch.elexis.connect.mythic.feature |
+| Roche Reflotron Laborgeräteanbindung V2 | Geräteanbindung | ch.elexis.connect.reflotron.v2.feature |
 | -- | -- | ch.elexis.connect.sysmex.feature |
 | -- | -- | ch.elexis.externe_dokumente.feature |
 | -- | -- | ch.elexis.fop_wrapper.feature |
