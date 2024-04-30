@@ -1,7 +1,5 @@
 <details>
-  <summary>Click me</summary>
-  
-  ### Heading
+  <summary>Dokumentation</summary>
   1. Foo
   2. Bar
      * Baz
