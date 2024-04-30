@@ -1,3 +1,4 @@
 * Lizensierung
 * Dokumentation
 * Installation
+* Komponenten
