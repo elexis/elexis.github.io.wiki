@@ -7,8 +7,8 @@ Elexis basiert auf der Eclipse RCP und gliedert sich in
 
 Elexis besitzt eine klassische Client/Server Architektur. Die Metadaten werden SQL basiert (MySQL/Postgres) gespeichert und die Primärdaten in Filesystemen abgelegt.
 
-Für Server basierte Operationen steht Elexis Server zur Verfügung:
+Für automatisierte(s) Indexierung/Monitoring steht Elexis Server zur Verfügung:
 * [Elexis Server](https://github.com/elexis/elexis-server)
 
-Dieser stellt die Indexierung der Praxisdaten (SOLR), das automatisierte Monitoring der eingesetzten Systeme, die Anbindung and Cloudsysteme sowie eine FHIR Schnittstelle zur Verfügung.
+Elexis Server implementiert Teile der FHIR Spezifikation und erlaubt die Anbindung an Cloudsysteme.
 
