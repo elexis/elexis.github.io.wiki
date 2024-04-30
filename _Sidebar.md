@@ -10,7 +10,7 @@
 * Elexis Server
 
 ### Release Management
-* Guidelines on versioning
+* [Guidelines on versioning](https://github.com/eclipse-platform/eclipse.platform/blob/master/docs/VersionNumbering.md)
 
 ### Release Notes
 * 3.12.0
