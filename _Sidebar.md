@@ -1,4 +1,4 @@
 * Dokumentation
 * Installation
-* [Komponenten]
+* [Komponenten]()
 * Release Notes
