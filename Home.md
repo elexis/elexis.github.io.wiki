@@ -2,6 +2,7 @@
 Elexis ist eine quellenoffene Software für Arztpraxen die unter der [Eclipse Public License V.1.0](https://www.elexis.info/epl-v10.html) von Gerry Weirich entwickelt wurde. Sie basiert auf der Eclipse RCP und gliedert sich in
 * [Elexis Core](https://github.com/elexis/elexis-3-core) (Kern)
 * [Elexis Base](https://github.com/elexis/elexis-3-base) (Erweiterungen)
+
 Elexis besitzt eine klassische Client/Server Architektur wobei die Metadaten SQL basiert (MySQL/Postgres), die Primärdaten in Filesystemen gespeichert werden.
 Ergänzt wird Elexis durch einen dritten Layer:
 * [Elexis Server](https://github.com/elexis/elexis-server)
