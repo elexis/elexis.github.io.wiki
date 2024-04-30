@@ -9,10 +9,10 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Decision Support | KG-Führung | at.medevit.elexis.decision.feature |
 | -- | -- | at.medevit.elexis.documents.converter.feature |
 | -- | -- | at.medevit.elexis.ehc.feature |
-| -- | -- | at.medevit.elexis.emediplan.feature |
+| eMediplan | KG-Führung | at.medevit.elexis.emediplan.feature |
 | -- | -- | at.medevit.elexis.gdt.defaultfilecp.feature |
 | -- | -- | at.medevit.elexis.gdt.feature |
-| -- | -- | at.medevit.elexis.impfplan.feature |
+| Impfplan (F. Marty) | Klinische Hilfsmittel | at.medevit.elexis.impfplan.feature |
 | -- | -- | at.medevit.elexis.inbox.feature |
 | -- | -- | at.medevit.elexis.kapsch.referral.feature |
 | -- | -- | at.medevit.elexis.loinc.feature |
