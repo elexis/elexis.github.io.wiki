@@ -85,4 +85,4 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | -- | -- | net.medshare.connector.viollier.feature |
 | -- | -- | org.iatrix.bestellung.rose.feature |
 | -- | -- | org.iatrix.messwerte.feature |
-| -- | -- | waelti.statistics.feature |
+| Statistics M. Wälti | Statistik | waelti.statistics.feature |
