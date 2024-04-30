@@ -44,40 +44,39 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Elexis Impfplan (G.Weirich) | Klinische Hilfsmittel | ch.elexis.impfplan.feature |
 | Aeskulap Datenimport | Support | ch.elexis.importer.aeskulap.feature |
 | Kassenbuch Plugin für Elexis | Finanzen | ch.elexis.kassenbuch.feature |
-| -- | -- | ch.elexis.laborimport.analytica.feature |
-| -- | -- | ch.elexis.laborimport.bioanalytica.feature |
-| -- | -- | ch.elexis.laborimport.eurolyser.feature |
-| -- | -- | ch.elexis.laborimport.hl7.allg.feature |
-| -- | -- | ch.elexis.laborimport_labtop.feature |
-| -- | -- | ch.elexis.laborimport_lg1.feature |
-| -- | -- | ch.elexis.laborimport.medics.v2.feature |
-| -- | -- | ch.elexis.laborimport_rischbern.feature |
-| -- | -- | ch.elexis.laborimport_rothen.feature |
-| -- | -- | ch.elexis.laborimport.synlab.feature |
-| -- | -- | ch.elexis.laborimport.teamw.feature |
-| -- | -- | ch.elexis.laborimport_viollier.feature |
-| -- | -- | ch.elexis.laborimport.viollier.v2.feature |
+| Laborimport Analytica | Laboranbindung | ch.elexis.laborimport.analytica.feature |
+| Laborimport Bioanalytica | Laboranbindung | ch.elexis.laborimport.bioanalytica.feature |
+| Laborimport Eurolyser | Laboranbindung | ch.elexis.laborimport.eurolyser.feature |
+| Universal HL/-Import | Laboranbindung | ch.elexis.laborimport.hl7.allg.feature |
+| Laborinmport labtop | Laboranbindung | ch.elexis.laborimport_labtop.feature |
+| Laborimport LG1 HL7 | Laboranbindung | ch.elexis.laborimport_lg1.feature |
+| Laborschnittstelle Medics V2 | Laboranbindung | ch.elexis.laborimport.medics.v2.feature |
+| Laborimport RischBern HL7 | Laboranbindung | ch.elexis.laborimport_rischbern.feature |
+| Laborimport Rothen HL7 | Laboranbindung | ch.elexis.laborimport_rothen.feature |
+| Laborimport Synlab HL7 | Laboranbindung | ch.elexis.laborimport.synlab.feature |
+| Laborwerte TeamW | Laboranbindung | ch.elexis.laborimport.teamw.feature |
+| Laborimport Viollier HL7 | Laboranbindung | ch.elexis.laborimport_viollier.feature |
+| Viollier labor Importer V2 | Laboranbindung | ch.elexis.laborimport.viollier.v2.feature |
 | -- | -- | ch.elexis.labororder.lg1.feature |
 | -- | -- | ch.elexis.labororder.lg1_medicalvalues.feature |
-| -- | -- | ch.elexis.molemax.feature |
-| -- | -- | ch.elexis.notes.feature |
-| -- | -- | ch.elexis.omnivore.feature |
-| -- | -- | ch.elexis.pdfBills.feature |
-| -- | -- | ch.elexis.pdfBills.privat.feature |
-| -- | -- | ch.elexis.privatrechnung.feature |
-| -- | -- | ch.elexis.stickynotes.feature |
-| -- | -- | ch.elexis.support.dbshaker.feature |
-| -- | -- | ch.framsteg.elexis.finance.analytics.feature |
-| -- | -- | ch.gpb.elexis.cst.feature |
+| Molemax | KG-Führung | ch.elexis.molemax.feature |
+| Elexis Notizbuch | Organisation | ch.elexis.notes.feature |
+| omnivore: Ein einfaches Archiv für Dokumente (fast) aller Art | Dokumentenverwaltung | ch.elexis.omnivore.feature |
+| PDF Rechnungsdrucker | Finanzen | ch.elexis.pdfBills.feature | ch.elexis.pdfBills.privat.feature |
+| Privatrechnung: Einbindung von eigenen Tarifsystemen | Dokumentenverwaltung | ch.elexis.privatrechnung.feature |
+| Elexis Haftnotizen | Organisation | ch.elexis.stickynotes.feature |
+| DB Shaker Plugin für Elexis | Support | ch.elexis.support.dbshaker.feature |
+| Reporting | Finanzen | ch.framsteg.elexis.finance.analytics.feature |
+| Cellsymbiosistherapie®-Monitoring | Patienten-Monitoring | ch.gpb.elexis.cst.feature |
 | -- | -- | ch.itmed.fop.printing.es.feature |
 | -- | -- | ch.itmed.fop.printing.feature |
 | -- | -- | ch.itmed.lmz.risch.laborder.feature |
-| -- | -- | ch.medshare.connect.abacusjunior.feature |
-| -- | -- | ch.medshare.elexis_directories.feature |
-| -- | -- | ch.netzkonzept.elexis.medidata.feature |
-| -- | -- | ch.novcom.elexis.mednet.plugin.feature |
-| -- | -- | ch.pharmed.phmprescriber.feature |
-| -- | -- | ch.unibe.iam.scg.archie.feature |
+| Abacus Junior Laborgerätanbindung | Geräteanbindung | ch.medshare.connect.abacusjunior.feature |
+| Medshare Directories | Datenaustausch | ch.medshare.elexis_directories.feature |
+| Medidata Rechnungsübermittlung | Finanzen | ch.netzkonzept.elexis.medidata.feature |
+| MedNet | Datenaustausch | ch.novcom.elexis.mednet.plugin.feature |
+| Elektronisches Rezept mit automatischem Interaktionscheck | KG-Führung | ch.pharmed.phmprescriber.feature |
+| Archie Statistics | Statistik | ch.unibe.iam.scg.archie.feature |
 | -- | -- | com.hilotec.elexis.kgview.feature |
 | -- | -- | com.hilotec.elexis.messwerte.v2.feature |
 | -- | -- | com.hilotec.elexis.pluginstatistiken.feature |
