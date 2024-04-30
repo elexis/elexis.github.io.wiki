@@ -77,9 +77,9 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | MedNet | Datenaustausch | ch.novcom.elexis.mednet.plugin.feature |
 | Elektronisches Rezept mit automatischem Interaktionscheck | KG-Führung | ch.pharmed.phmprescriber.feature |
 | Archie Statistics | Statistik | ch.unibe.iam.scg.archie.feature |
-| -- | -- | com.hilotec.elexis.kgview.feature |
-| -- | -- | com.hilotec.elexis.messwerte.v2.feature |
-| -- | -- | com.hilotec.elexis.pluginstatistiken.feature |
+| KG Hilotec | KG-Führung | com.hilotec.elexis.kgview.feature |
+| Hilotec Messwerte V2 | KG-Führung | com.hilotec.elexis.messwerte.v2.feature |
+| Hilotec Messwerte Statistik | Statistik | com.hilotec.elexis.pluginstatistiken.feature |
 | -- | -- | com.hilotec.elexis.stickerprefix.feature |
 | -- | -- | net.medshare.connector.aerztekasse.feature |
 | -- | -- | net.medshare.connector.viollier.feature |
