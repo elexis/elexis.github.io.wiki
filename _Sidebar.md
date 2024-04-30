@@ -1,7 +1,7 @@
 ### Documenation
-* [Einstieg 1](https://www.youtube.com/watch?v=HE_-f-62Bj4) (Patienten, Fälle und Konsultationen)
-* [Einstieg 2](https://www.youtube.com/watch?v=90FZXkvNVzg) (Rezepte, AUFs und Briefe)
-* [Features](https://www.youtube.com/watch?v=h4s_Z-E6Kds) (Rezepte, AUFs und Briefe)
+* [Patienten, Fälle und Konsultationen](https://www.youtube.com/watch?v=HE_-f-62Bj4)
+* [Rezepte, AUFs und Briefe](https://www.youtube.com/watch?v=90FZXkvNVzg)
+* [Features](https://www.youtube.com/watch?v=h4s_Z-E6Kds)
 * Deutsches Handbuch für Elexis
 * Premiers pas avec Elexis
 ### Architecture
