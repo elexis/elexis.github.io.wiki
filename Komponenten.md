@@ -19,12 +19,12 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Medi Etikette | Organisation | at.medevit.elexis.medietikette.feature |
 | Privatrechnung E. Berchtold | -- | ch.berchtold.privatrechnung.feature |
 | Zugriff auf docbox | KG-Führung | ch.docbox.elexis.feature |
-| -- | -- | ch.elexis.agenda.feature |
-| -- | -- | ch.elexis.archie.patientstatistik.feature |
-| -- | -- | ch.elexis.archie.wzw.feature |
-| -- | -- | ch.elexis.barcode.scanner.feature |
-| -- | -- | ch.elexis.base.befunde.feature |
-| -- | -- | ch.elexis.base.ch.feature |
+| Agenda Feature | Organisation | ch.elexis.agenda.feature |
+| Patientenstatistik für Archie | Statistik | ch.elexis.archie.patientstatistik.feature |
+| WZW-Statistiken | Statistik | ch.elexis.archie.wzw.feature |
+| Barcode-Scanner | Organisation | ch.elexis.barcode.scanner.feature |
+| Elexis-Befunde-Plugin | KG-Führung | ch.elexis.base.befunde.feature |
+| Medelexis Swiss Base Feature | Basispakete | ch.elexis.base.ch.feature |
 | -- | -- | ch.elexis.base.konsextension.bildanzeige.feature |
 | -- | -- | ch.elexis.base.konsextension.privatnotizen.feature |
 | -- | -- | ch.elexis.base.messages.feature |
