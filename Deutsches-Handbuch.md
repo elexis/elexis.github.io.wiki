@@ -1,15 +1,4 @@
-= Einführung =
-
-Diese Seite soll der Praxis als Nachschlagewerk zu diversen Funktionen des Elexis dienen und ist eine Erweiterung von dem Handbuch ([https://wiki.elexis.info/Doc_de Deutsches Handbuch]). Das Handbuch ist teilweise veraltet, kann aber dennoch für gewisse Funktionen noch benutzt werden. Diese Seite hier beinhaltet vor allem Erneuerungen und ist nicht als Ersatz des Handbuches gedacht.
-
-= Installationsanleitung =
-
-Unter [[Installationsanleitung Elexis]] finden Sie eine Anleitung wie Sie das Elexis herunterladen und installieren können.
-
-Das Installieren einer Demoversion erfordert zusätzliche Schritte, deshalb wird die Anleitung hier separat aufgeführt: [[Installationsanleitung Elexis Demoversion]].
-
-
-= Perspektiven und Views =
+# Perspektiven und Views
 
 Begrifflichkeiten: In Elexis nennen wir die gesamte Bildschirmanzeige eine Perspektive. Die einzelnen
 sich darauf befindlichen Fenster, heissen Views. Die Perspektiven können sich je Anwender
