@@ -57,7 +57,7 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Laborwerte TeamW | Laboranbindung | ch.elexis.laborimport.teamw.feature |
 | Laborimport Viollier HL7 | Laboranbindung | ch.elexis.laborimport_viollier.feature |
 | Viollier labor Importer V2 | Laboranbindung | ch.elexis.laborimport.viollier.v2.feature |
-| -- | -- | ch.elexis.labororder.lg1.feature |
+| Laborimport LG1 HL7 | Laboranbindung | ch.elexis.labororder.lg1.feature |
 | -- | -- | ch.elexis.labororder.lg1_medicalvalues.feature |
 | Molemax | KG-Führung | ch.elexis.molemax.feature |
 | Elexis Notizbuch | Organisation | ch.elexis.notes.feature |
