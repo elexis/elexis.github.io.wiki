@@ -28,7 +28,7 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Bildanzeige in Konsultation | KG-Führung | ch.elexis.base.konsextension.bildanzeige.feature |
 | Privatnotizen für Konsultation | KG-Führung | ch.elexis.base.konsextension.privatnotizen.feature |
 | Elexis-Nachrichten-Plugin | Organisation | ch.elexis.base.messages.feature |
-| -- | -- | ch.elexis.base.solr.feature |
+| Solr Search Platform Integration | Sonstige | ch.elexis.base.solr.feature |
 | Elexis Basis-Buchhaltung | Finanzen | ch.elexis.buchhaltung.basis.feature |
 | Afinion AS100 Laborgerätanbindung | Geräteanbindung | ch.elexis.connect.afinion.feature |
 | Elexis connector für Fuji Dri-Chem 3500 und 4000 | Geräteanbindung | ch.elexis.connect.fuji.drichem3500.feature |
@@ -80,7 +80,7 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | KG Hilotec | KG-Führung | com.hilotec.elexis.kgview.feature |
 | Hilotec Messwerte V2 | KG-Führung | com.hilotec.elexis.messwerte.v2.feature |
 | Hilotec Messwerte Statistik | Statistik | com.hilotec.elexis.pluginstatistiken.feature |
-| Sticker Prefix | -- | com.hilotec.elexis.stickerprefix.feature |
+| Sticker Prefix | Sonstige | com.hilotec.elexis.stickerprefix.feature |
 | Elexis - Aerztekasse Connector | Finanzen | net.medshare.connector.aerztekasse.feature |
 | Viollier Portal Connector | Laboranbindung | net.medshare.connector.viollier.feature |
 | Bestellung "zur Rose" | Datenaustausch | org.iatrix.bestellung.rose.feature |
