@@ -6,9 +6,11 @@ und Aufgabenbereich unterscheiden. Jeder Anwender kann sich seine eigene Bildsch
 (also Perspektive) zusammenstellen und diese abspeichern.
 
 Views:
+
 ![Menüleiste](https://github.com/elexis/elexis.github.io/assets/1553397/a6899752-61c8-4a63-a0ff-8b5d37d5a476)
 
 Perspektive:
+
 ![Perspektive](https://github.com/elexis/elexis.github.io/assets/1553397/7ec6230d-599b-45ae-b3dd-b7e2f98a47f5)
 
 # Menüleiste
