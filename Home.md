@@ -4,7 +4,7 @@ Die unterschiedlichen Informations- und Kommunikationskanäle zu Elexis werden k
 
 **Allgemeine Informationen / Benutzerinformationen**
 
-https://elexis.info
+- https://elexis.info
 
 **Technische Informationen**
 
