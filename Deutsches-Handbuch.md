@@ -57,7 +57,7 @@ Das Folgende beschreibt die Basis-Menüpunkte.
 
 * Den '''Shredder''' sollten Sie nicht oder mindestens mit Vorsicht benützen, dadurch wird die gesammte Datenbank anonymisiert und alle Patienten-Daten und -Namen werden überschrieben.
 
-== Funktionen Perspektive ==
+## Funktionen Perspektive
 
 (1) Die Perspektiven können über verschiedene Wege geöffnet werden. Die Standardperspektiven
 sind unterhalb der Menüleiste ersichtlich.
@@ -96,7 +96,7 @@ Im Folgenden sind die einzelnen Funktionen kurz erklärt:
 
 In den Einstellungen unter ''Anwender'' können Sie die Perspektive unter einem bestimmten Namen speichern, dann können Sie sie auch von einer anderen Arbeitsstation aus, unter diesem Name einlesen.
 
-== Funktionen Views ==
+## Funktionen Views
 
 Als Views werden die einzelnen Fenster bezeichnet. Diese können auf dem ganzen Bildschirm
 (also der Perspektive) dorthin verschoben werden, wo Sie die View gerne hätten. Wählen Sie dazu
@@ -123,7 +123,7 @@ kann durch den Baum gescrollt werden (2).
 
 Falls Sie sich verklickt haben und nicht mehr wissen, wie sie zurückkommen, verwenden Sie bitte das ‚Home‘-Icon [[Datei:Home-Icon.png]] und/oder den Reset-Knopf [[Datei:Reset-Knopf.png]] oben links.
 
-== Übersicht Views ==
+## Übersicht Views
 
 Übersicht der wichtigsten Views mit Kurzbeschrieb:
 
@@ -196,13 +196,13 @@ Rechnungsliste = Rechnungen suchen, stornieren oder ausdrucken
 
 Rechnungsübersicht = alle Rechnungen einsehen
 
-= Agenda =
+# Agenda
 
-== Agenda Einstellungen ==
+## Agenda Einstellungen
 
 Innerhalb der Agenda können beliebig viele Bereiche definiert werden. Obwohl diese Bereiche sehr flexibel und anpassbar sind, sollten sie nach einer bewährten Einführungsphase nicht mehr ständig geändert werden. In der Regel werden Ihre Bedürfnisse vorgängig abgeklärt und sind dann bereits in der vorkonfigurierten Datenbank beinhaltet.
 
-=== Einstellungen Agenda ===
+### Einstellungen Agenda
 
 Über das Menü "Einstellungen" in der Rubrik " Agenda" werden die einzelnen Bereiche definiert. Dabei handelt es sich um die Anzahl und Bezeichnung der parallel geführten Agenden, dies können beispielsweise eigene Agenden für jeden Arzt einer Gemeinschaftspraxis oder auch für bestimmte Ressourcen sein (z.B. Arzt, EKG, Labor, Ergometrie, etc.).
 
@@ -230,7 +230,7 @@ Falls Sie einen Label-Printer für den Druck von Terminkarten einsetzen, wählen
 
 [[Datei:Agenda Zeitvorgaben.png|762x265px|]]
 
-=== Einstellungen Anwender ===
+### Einstellungen Anwender
 
 Die Darstellung der Agenda, insbesondere die Farben- und Icon-Wahl ist anwenderspezifisch und lässt sich für jeden Anwender unterschiedlich definieren. In der Rubrik „Agenda“ wählen Sie unter "Agenda-Ansicht" ob in der ersten Zeile eines Termineintrages in der kompakten Agenda der Grund angezeigt werden soll. Und ob die Spaltenbreite in der AgendaGross gespeichert werden sollen.
 
@@ -255,7 +255,7 @@ In den Einstellungen "Agenda-Icons" können für die View Agenda, Icons zu den b
 
 [[Datei:Agenda-Icons.png|532x323px|]]
 
-== Agenda Views ==
+## Agenda Views
 
 Elexis besitzt 5 Views, welche mit der Agenda zusammenhängen. Wie bereits beschrieben,können Sie sich die einzelnen Views anzeigen.
 
@@ -274,7 +274,7 @@ Termine – zukünftige und vergangene Termine des aktuell gewählten Patienten
 WICHTIG: In Elexis ist immer ein Patient angewählt. Alle Views aktualisieren sich auf diesen Patienten. Bei der Terminvergabe bedeutet das, dass Sie den Termin im Regelfall für den aktuell gewählten Patienten vergeben. 
 
 
-=== View Agenda ===
+### View Agenda
 
 Diese View ist für Ärzte gedacht. Sie ist klein und lässt sich problemlos in einer Perspektive unterbringen.
 
@@ -337,7 +337,7 @@ In den Agenden können auch Serientermine erstellt werden. Mit dem Serientermin-
 
 [[Datei:Serientermine.png|512x431px|]]
 
-=== View Agenda Gross ===
+### View Agenda Gross
 
 Falls Sie z.B. beim Empfangsrechner eine Agenda-Ansicht bevorzugen, die mehr Informationen auf einen Blick liefert, verwenden Sie die View ‚Agenda gross‘. Diese View dient zur Terminvergabe und/oder Statusänderung.
 
@@ -356,7 +356,7 @@ Zusätzlich ist ein Kalender aufgeführt, über den das Datum schnell gewechselt
 Beachten Sie, wenn Sie beide Views gleichzeitig geöffnet haben, so verhält sich die Anzeige datumsmässig '''nicht''' parallel.
 
 
-=== View Parallelanzeige ===
+### View Parallelanzeige
 
 Die View Parallelanzeige bietet bei mehreren Agendabereichen schnellen Überblick über die einzelnen Termine der verschiedenen Bereiche.
 
@@ -387,7 +387,7 @@ Das Menü bietet Ihnen die gleichen Funktionen wie in der View ‚Agenda‘.
 
 Beachten Sie, wenn Sie beide Views gleichzeitig geöffnet haben, so verhält sich die Anzeige datumsmässig '''nicht''' parallel.
 
-=== View Wochenanzeige ===
+### View Wochenanzeige
 
 Diese View zeigt die Wochenübersicht für den aktuellen Mandanten. Daraus sind freie Zeitfenster für die Terminvergabe am schnellsten ersichtlich.
 
@@ -399,7 +399,7 @@ Die Wahl der anzuzeigenden Wochentage erfolgt über die Schaltfläche [[Datei:Ag
 
 [[Datei:Wochenanzeige Tage.png|612x287px|]]
 
-=== View Termine ===
+### View Termine
 
 Diese View zeigt einen kurzen Überblick über die bereits eingetragenen und noch ausstehenden Termine eines Patienten. Hieraus ist schnell ersichtlich, wann der Patient den nächsten Termin hat.
 
@@ -411,9 +411,9 @@ In der Termin View können auch Serientermine erstellt werden [[Datei:Serienterm
 
 Mit den Sortierungs-Butoon [[Datei:Termin-Sortierungs-Icon.png]] kann die Terminliste auf- oder absteigend sortiert werden.
 
-== Termine ==
+## Termine
 
-=== Termin vergeben ===
+### Termin vergeben
 
 Um einen Termin einzutragen klicken Sie mit Rechts-/ oder Doppelklick auf einen freien Zeitraum und wählen Sie "Neuer Termin".
 
