@@ -466,7 +466,7 @@ Aufgrund der Einstellungen zu Termintyp und-status wird der festgelegte Termin a
 
 5. Mit einem Klick auf "ok" wird der Termin gespeichert und zusätzlich schliessen Sie das Fenster und kehren zur vorher gewählten View zurück.
 
-=== Termin ändern/löschen ===
+### Termin ändern/löschen
 
 Um einen Termin zu ändern oder zu löschen, verwenden Sie das Kontextmenü. Klicken Sie mit der rechten Maustaste auf den Termin und nehmen Sie die gewünschte Änderung vor. Sie können den Termin auch durch Doppelklick öffnen.
 
@@ -478,7 +478,7 @@ Sie können per Mausklick den Status, eine Verkürzung oder Verlängerung beeinf
 
 Über den Menüpunkt "Termin Ändern" öffnet sich wiederum das Fenster mit den detaillierten Angaben zum gewählten Termin. Hier können Sie alle gewünschten Änderungen ebenfalls vornehmen und mit der Schaltfläche "ok" übernehmen.
 
-= Abo Management =
+# Abo Management
 
 In der Abo Mangagement Perspektive gibt es voreingestellt 3 Views.
 
@@ -492,20 +492,20 @@ Service Abo = Pluginliste
 [[Datei:Abomanagement Perspektive.png|1000x300px|]]
 
 
-== View Account ==
+## View Account
 In der View "Account" finden Sie die Angaben zu Ihrer Lizenz und die Unternehmensdaten.
 
-== View Rechnungen ==
+## View Rechnungen
 
 Die Abonnementsrechnungen werden elektronisch übermittelt. 
 
 In der Rechnungsview können Sie über Doppelklick die Rechnung öffnen und ggf. ausdrucken.
 
-=== Rechnungsinformationen ===
+### Rechnungsinformationen
 
 In der Beschreibung sehen Sie das Plugin, welches verrechnet wurde inkl. der Angabe, wie lange das Plugin bereits genutzt wird. Befindet sich das Plugin noch in der Testphase (erste 30 Tage), wird das auf der Rechnung entsprechend dargestellt. Die Menge stellt die Anzahl der Elexis-nutzenden Ärzte dar. Gemäss unserem Rabattmodell: 
 
-=== Anzahl Mandanten (Faktor) ===
+### Anzahl Mandanten (Faktor)
 
 {| class="wikitable" border="1"
 |-
@@ -540,11 +540,11 @@ In der Beschreibung sehen Sie das Plugin, welches verrechnet wurde inkl. der Ang
 
 Sollte die Anzahl der Ärzte nicht stimmen, bitten wir Sie dies im [https://wfe.medelexis.ch/wfe/wfe Webfrontend] zu ändern und uns kurz zu benachrichtigen.
 
-=== Überweisungsinformationen ===
+### Überweisungsinformationen
 
 Die Überweisungsinformationen finden Sie am Ender der Rechnung.
 
-== View Service Abo ==
+## View Service Abo
 
 In der Service Abo View finden Sie alle erhältlichen Plugins. Die Plugins sind nach Thema in verschiedenen Ordnern gruppiert.
 
@@ -556,7 +556,7 @@ Im unteren Teil des Service Abos finden Sie die Service Infos, dort werden die P
 
 [[Datei:View Service Abo.png|500x500px|]]
 
-=== Plugin abonnieren ===
+### Plugin abonnieren
 
 Um ein neues Plugin hinzuzufügen gehen Sie in das Service Abo und suchen das entsprechende Plugin, über das Suchfenster im oberen Teil der View oder über das Durchschauen der einzelnen Kategorien.
 
@@ -568,20 +568,20 @@ Mit der Neuinstallation eines Plugins, haben Sie 30 Tage eine gratis Testphase. 
 
 Wird das Plugin innerhalb der Testphase nicht gekündigt, wird es am Ende der Testphase automatisch auf "abboniert" umgestellt und ist ab diesem Zeitpunkt kostenpflichtig.
 
-=== Plugin deinstallieren/künden ===
+### Plugin deinstallieren/künden
 
 Um ein Plugin zu deinstallieren, müssen Sie das Häckchen vor dem Pluginnamen entfernen. Nach der Kündigung eines Plugins können Sie dieses noch bis Ende Jahr weiterverwenden, da Sie ja für das ganze Jahr im Voraus zahlen.
 
 Ein Plugin, das Sie bereits einmal gekündigt haben, können Sie selber nicht wieder installieren. Wird das Plugin wieder benötigt müssen Sie sich an die Medelexis wenden.
 
-=== Icons ===
+### Icons
 
 * Mit dem blauen Pfeil sucht das Elexis nach Aktualisierungen. 
 
 * Die Kugel bezieht die aktuelle Lizenzdatei neu vom Server, Usernamen und Passwort werden dabei abgefragt.
 
 
-= Abrechnung =
+# Abrechnung
 
 
 Über die Noten gelangt man in die Abrechnungsübersicht.
@@ -589,7 +589,7 @@ Ein Plugin, das Sie bereits einmal gekündigt haben, können Sie selber nicht wi
 [[Datei:Rechnung öffnen Icon.png]]
 
 
-== Konsultationen zum Verrechnen ==
+## Konsultationen zum Verrechnen
 
 Diese View dient dazu, diejenigen Konsultationen auszuwählen, von welchen eine Rechnung erstellt werden soll. Es werden dabei nur die Konsultationen des aktuellen Mandanten angezeigt (je nach Berechtigung).
 
@@ -805,8 +805,8 @@ Die möglichen Ziele der Rechnungsausgabe hängt von den installierten Abrechnun
 
 [[Datei:Rechnung Ausgabeziel.png|500x400px|]]
 
-== View-Rechnungskorrektur ==
-=== Rechnungskorrektur ===
+## View-Rechnungskorrektur
+### Rechnungskorrektur
 
 
 Über das Notensymbol gelangt man in die Abrechnungsübersicht.
@@ -838,7 +838,7 @@ In den Rechnungsangaben kann man die Details der Rechnung einsehen.
 [[Datei:7_Rechnungsangaben_2.png|550px]]
 </br></br>
 
-=== Fallkorrektur ===
+### Fallkorrektur
 
 
 In den Fallangaben kann man die Abrechnungsmethode (1), die Bezeichnung (2), den Grund für die Versicherung (3), Start- und Enddatum dieses Falls (4), Rechnungsempfänger (5), Kostenträger (6), die Versicherungs- , Unfallnummer (7) und die bereits erfassten Daten (8) bearbeitet werden.
@@ -889,7 +889,7 @@ Falsch erfasste Daten können mit der Funktion Daten löschen, entfernt werden.
 [[Datei:13_Daten_löschen_2.png|550px]]
 
 
-=== Konsultation bearbeiten ===
+### Konsultation bearbeiten
 
 Hier können bestehende Behandlungsdiagnosen (1), Leistungen (2) und Informationen zur Konsultation bearbeitet werden.
 
@@ -912,7 +912,7 @@ Der Mandant kann über das Benutzer Icon angepasst werden. [[Datei:15_mandantico
 Die Konsultation in einen anderen Fall verschieben. [[Datei:15_Fallkopierenicon.png]]
 
 
-=== Korrektur bestätigen oder zurücksetzen ===
+### Korrektur bestätigen oder zurücksetzen
 
 
 Falls während der Bearbeitung ein Fehler unterlaufen ist oder falsch Informationen eingetragen wurden, kann mit der Taste Zurücksetzen, die Informationen die vor der Bearbeitung gespeichert waren, wieder hergestellt werden.
@@ -936,7 +936,7 @@ Nach Vollendung der Korrektur werden die Erfolgreich ausgeführten Positionen gr
 [[Datei:19_Fertigstellen.png|550px]]
 
 
-== Konto-View ==
+## Konto-View
 
 In dieser View sehen Sie alle Kontobewegungen eines bestimmten Patienten. Rechnungen werden als negative, Zahlungen und Storno als positive Buchungen erfasst, so dass Sie einfach über mehrere Rechnungen und Zahlungen hinweg erkennen können, wo Sie finanziell mit dem betreffenden Klienten stehen.
 
