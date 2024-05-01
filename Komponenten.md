@@ -17,7 +17,7 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | eZuweisung Kapsch | Datenaustausch | at.medevit.elexis.kapsch.referral.feature |
 | LOINC Codesystem | -- | at.medevit.elexis.loinc.feature |
 | Medi Etikette | Organisation | at.medevit.elexis.medietikette.feature |
-| Privatrechnung E. Berchtold | -- | ch.berchtold.privatrechnung.feature |
+| Privatrechnung E. Berchtold | Finanzen | ch.berchtold.privatrechnung.feature |
 | Zugriff auf docbox | KG-Führung | ch.docbox.elexis.feature |
 | Agenda Feature | Organisation | ch.elexis.agenda.feature |
 | Patientenstatistik für Archie | Statistik | ch.elexis.archie.patientstatistik.feature |
