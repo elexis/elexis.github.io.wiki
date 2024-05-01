@@ -79,8 +79,7 @@ sind unterhalb der Menüleiste ersichtlich.
 
 (3) Neben den Perspektiven-Icons wird der aktuell angewählte Mandant angezeigt. Rezepte, AUF, ect. werden über diesen Arzt ausgestellt.
 
-
-![Menüleiste](https://github.com/elexis/elexis.github.io/assets/1553397/dc4584ee-ae22-4f0d-a81d-f4b35235e501)
+![Menüleiste](https://github.com/elexis/elexis.github.io/assets/1553397/c08c95a9-1280-4adf-9e4c-ece9216f2541)
 
 Über den Menüpunkt Fenster können die Perspektiven geladen und gespeichert werden.
 
