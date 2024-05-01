@@ -948,11 +948,11 @@ Mit dem "neue Zeile-Symbol" [[Datei:neue Zeile-Icon.png]] können Sie eine manue
 
 [[Datei:manuelle Buchung einfügen.png|600x270px|]]
 
-== Konto-Liste ==
+## Konto-Liste
 
 Diese Liste zeigt alle Kontobewegungen insgesamt an.
 
-== ESR-View ==
+## ESR-View
 
 Diese View wird verwendet für das Einlesen von ESR-Dateien. 
 
@@ -969,7 +969,7 @@ Wenn Sie ESR-Dateien eingelesen haben, sehen Sie in dieser View eine Auflistung.
 
 Oben rechts können Sie den Zeitraum einstellen, falls Sie eine bestimmte Datei suchen.
 
-== Medidata ==
+## Medidata
 
 Für das Verschicken von Rechnungen an [https://www.medidata.ch Medidata] gibt es zwei Plugins:
 
@@ -982,13 +982,13 @@ Die Medidata vergibt für Elexis nur Lizenzen an, von Medelexis anerkannte OC (O
 
 Die Medelexis Operation Center sind vertraglich verpflichtet, Support nur an Arztpraxen zu leisten, welche Kunden von Medelexis sind.
 
-=== Lizenzen für Benutzer der freien Elexis-Variante ===
+### Lizenzen für Benutzer der freien Elexis-Variante
 
 Mitte 2016 wurde vereinbart, dass 
 * die Medelexis auf Anfrage an Julian Kappis (julian - at - medelexis.ch) der Medidata das Okay gibt, einer Arztpraxis, welche die frei erhältliche Elexis-OpenSource Variante einsetzt, eine Lizenz zu erteilen.
 * Arztpraxen, welche die frei erhältliche Elexis-OpenSource Variante einsetzen, können von Niklaus Giger (niklaus.giger -at- member.fsf.org), welcher für die Medelexis AG als Release-Manager tätig ist, bezahlten Support zu branchenüblichen Tarifen für das Mediport Plugin erhalten.
 
-=== Installation & Konfiguration des Mediport Communicators ===
+### Installation & Konfiguration des Mediport Communicators
 
 Dies ist eine Arbeit, welche im Normalfalll ein OperationCenter oder der Informatik-Unterstützer macht.
 
@@ -996,13 +996,13 @@ Die manuelle Installation für Windows ist unter [[At.medevit.elexis.medidata.fe
 
 Eine automatische Installation für Linux-Server ist unter [[https://github.com/ngiger/salt-elexis/tree/master/saltstack/salt/mpc Salt für MPC]] dokumentiert.
 
-== Curabill ==
+## Curabill
 
 Curabill ist ein Plugin für den elektronischen Austausch von Rechnungen über die Curabill Kommunikationsplattform.
 
 Eine Anleitung für die Installation und Funktionen dieses Plugins finden Sie hier unter [https://wiki.elexis.info/At.medevit.elexis.curabill.feature.feature.group At.medevit.elexis.curabill.feature.feature.group].
 
-= Adressen =
+# Adressen
 
 In den Adressen sind sämtliche Kontakte gespeichert. Ein Kontakt ist jede Person oder jede Organisation, welche in irgendeiner Beziehung zu unserer Praxis steht. Das sind beispielsweise Patienten, Kollegen, Spitäler, Versicherungen, Labors, Lieferanten usw.
 
@@ -1015,7 +1015,7 @@ Mit dem "Drucker-Symbol" [[Datei:Drucker-Icon.png]] werden die markierten Kontak
 
 Mit dem "grünen Plus" [[Datei:grünes Plus.png]] wird ein neuer Kontakt erstellt.
 
-== Neuen Kontakt erstellen ==
+## Neuen Kontakt erstellen
 
 Um einen neuen Kontakt zu erstellen, geben Sie in die Suchfelder den Namen ein. Anschliessend klicken Sie auf das "grüne Plus" [[Datei:grünes Plus.png]] und ergänzen die Kontaktdaten.
 
@@ -1023,7 +1023,7 @@ Um einen neuen Kontakt zu erstellen, geben Sie in die Suchfelder den Namen ein. 
 
 [[Datei:Kontakt erfassen.png|512x386px|]]
 
-== Kontakt-Detail ==
+## Kontakt-Detail
 
 Ist ein Kontakt angewählt, erscheinen im unteren Teil der Perspektive die genauen Angaben, die dort auch verändert werden können. 
 
@@ -1043,13 +1043,13 @@ Ist ein Kontakt angewählt, erscheinen im unteren Teil der Perspektive die genau
 
 Mit dem Briefumschlag-Symbol rechts können Sie eine Adressetikette für den betreffenden Kontakt ausdrucken.
 
-== Tel.Search ==
+## Tel.Search
 
 Dieses Plugin bietet die Möglichkeit direkt über Elexis auf einen Telefonbuch Service zuzugreifen und nach Personen und/oder Firmen, Adressen, etc. zu suchen.
 
 Eine Anleitung dazu finden Sie hier unter: [https://wiki.elexis.info/At.medevit.elexis.tel.search.feature.feature.group At.medevit.elexis.tel.search.feature.feature.group]
 
-= Archie Statistiken =
+# Archie Statistiken
 
 In der Archie Perspektive können diverse Statistiken gemacht werden. Je nach Plugin stehen Ihnen mehr oder weniger Statistiken zur Verfügung. Im Abo Managment finden Sie die verschiedenen Plugins unter "Statistik".
 
@@ -1060,19 +1060,19 @@ In den nachfolgenden Links finden Sie zwei Plugins mit ähnlichen Statistiken zu
 
 * [https://wiki.elexis.info/At.medevit.medelexis.buchhaltung https://wiki.elexis.info/At.medevit.medelexis.buchhaltung]
 
-= Artikel =
+# Artikel
 
 Alles was eingekauft, gelagert, abgegeben oder rezeptiert werden kann, ist ein Artikel. Artikel sind in Klassen organisiert, beispielsweise Artikelstamm oder MiGeL. Elexis kann jeden Artikel, den es kennt, als Lagerartikel aufnehmen. Als Lagerartikel zählen die Medikamente, die in den Eigenschaften einen Min., Max. und aktuellen Lagerbestand notiert haben.
 
-== Artikelstamm ==
+## Artikelstamm
 
 Der Artikelstamm erlaubt es auf einfache Art, anhand der in der Schweiz öffentlich zugänglichen Daten für Medikamente, alle zugelassenen Medikamente, MiGel und einige andere Produkte in Elexis einzubinden und verrechnen zu können.
 
 Genaueres finden Sie hier: [https://wiki.elexis.info/At.medevit.ch.artikelstamm https://wiki.elexis.info/At.medevit.ch.artikelstamm]
 
-== Eigenartikel ==
+## Eigenartikel
 
-=== Elexisversion 3.1 ===
+### Elexisversion 3.1
 
 Eigenartikel sind Artikel die Sie selber erstellen können, z.B Gehstöcke.
 
@@ -1083,7 +1083,7 @@ Neue Eigenartikel können Sie in der "Artikel-Perspektive" erstellen.
 
 Geben Sie dafür im Reiter "Eigenartikel" einen (frei wählbaren, aber eindeutigen) Namen für diesen Artikel ein und klicken Sie anschliessend auf "Neu erstellen" am unteren Rand der Liste. Auf der rechten Seite können Sie noch die Preise, die Lagerhaltung und den Liferanten eingeben.
 
-=== Elexisversion 3.2 ===
+### Elexisversion 3.2
 
 Ab Elexisversion 3.2 sieht die Erfassung der Eigenartikel etwas anders aus.
 
@@ -1092,7 +1092,7 @@ Ab Elexisversion 3.2 sieht die Erfassung der Eigenartikel etwas anders aus.
 
 In der Artikel Perspektive im Reiter "Eigenartikel" können mit dem "grünen Plus" [[Datei:grünes Plus.png]] die Artikel erfasst werden. Im Feld Namen können Sie einen Namen eingeben. Neu kann der Produkt-Typ definiert werden. Zudem kann ein ATC Code hinterlegt werden. Im mittleren Teil können Sie wieder die Angaben zum Produkt ausfüllen. Im unteren Teil können Sie den Artikel einem Lager zuweisen (ab 3.2 sind Mehrfachlager möglich), Standardmässig ist das Standardlager ausgewählt.
 
-=== Elexisversion 3.4 ===
+### Elexisversion 3.4
 
 Mit Version 3.4 wurden die Eigenartikel konzeptionell aufgetrennt. Es gibt nun, analog zum Artikelstamm, Artikel sowie Produkte. Was ist der Unterschied?
 
@@ -1105,7 +1105,7 @@ Ein Artikel ist eine real erhältliche Einheit eines Produktes  mit einer Packun
 Artikel als solche sind für einen Schweizer Patienten in einer Apotheke oder über den Arzt erhältlich. Für ein Produkt können also mehrere Artikel existieren. Ein einfaches Beispiel sind hierbei Packungen mit gleichem Inhalt, aber unterschiedlicher beinhalteter Stückzahl. 
 Ein Artikel kann ohne ein zugehöriges definitiertes Produkt nicht existieren. Für das o.a. Beispiel mit dem ausländischen Artikel wäre kein Artikel im System anzulegen, da dieses zwar als Produkt referenziert, aber nicht als Artikel verschrieben werden kann (diese konkrete Packung ist ja in der Schweiz nicht erhältlich).
 
-==== Bearbeiten von Eigenartikeln ====
+**Bearbeiten von Eigenartikeln**
 
 Eigenartikel können in der Ansicht Artikel/Eigenartikel angelegt,bearbeitet sowie gelöscht werden. 
 
@@ -1137,11 +1137,11 @@ Wird die Produkt-inkludierende Sicht gewählt muss berücksichtigt werden, dass 
 
 [[Datei:EigenartikelArtikelVerrechnen.png]]
 
-==== Verschreiben von Eigenartikeln ====
+**Verschreiben von Eigenartikeln**
 
 Die Verschreibung von Eigenartikeln ist an sich unverändert. Es ist sowohl möglich Produkte als auch Artikel zu verschreiben.
 
-== MiGel ==
+## MiGel
 
 Die Mittel- und Gegenständeliste (MiGeL) regelt die Mittel und Gegenstände, die von der obligatorischen Krankenpflegeversicherung (OKP) übernommen werden; dabei handelt es sich um Mittel und Gegenstände, die von den Versicherten selbst oder einer nichtberuflich an der Untersuchung oder Behandlung mitwirkenden Person angewendet werden.
 
@@ -1149,7 +1149,7 @@ Die Medelexis konvertier von Zeit zu Zeit die Excel Migel-Daten in das von Elexi
 
 Die MiGel-Liste kann in der Perspektive "Artikel" im Dropdown [[Datei:Dropdown-Icon.png]] importiert werden. Dafür benötigen Sie aber die Liste als CSV-Datei.
 
-=== Benötigte Anpassungen der vom BAG gelieferten Excel Date ===
+### Benötigte Anpassungen der vom BAG gelieferten Excel Date
 
 Dieser Schritt ist ''NICHT notwendigt'', wenn man mit einer von Medelexis gelieferten Datei arbeitet.
 
@@ -1169,13 +1169,13 @@ Die neu generierte Datei migel_april_2018.csv.2 enthält die italienische Fassun
 Danach muss die gewünschte CSV von Hand bearbeitet werden und mit der Endung ".csv" gespeichert weren.
 Die Kolonnen müssen dem erwarteten Wert "Positions Nummer,Bezeichnung,Einheit,Höchstvergütungsbetrag,Kategorie,Unterkategorie" angepasst werde.. Die ab 2018 publizieren Daten des BAG enthalten jedoch Produktegruppe,Kategorie,"1. Unterkategorie","2. Unterkategorie","3. Unterkategorie","4. Unterkategorie","5. Unterkategorie",Positions-Nr.,L,Bezeichnung,Limitation,Menge/Einheit,HVB,"Gültig ab",Revision
 
-== Blöcke ==
+## Blöcke
 
 Als weitere Arbeitserleichterung erlaubt Elexis auch, mehrere Leistungscodes, aus ganz unterschiedlichen Codesystemen, zu Blöcken zusammenzufassen, die dann komplett oder teilweise verrechnet werden können.
 
 Unter [[Tarmed_1.09_Bl%C3%B6cke]] finden Sie vordefinierte Blöcke für eine Hausarztpraxis (Tarmed 1.09), welche sie einfach importieren können.
 
-=== Verwendung ===
+### Verwendung
 
 Solche Blöcke können nebst vordefinierten Leistungscodes aller installierten Codesysteme auch selbstdefinierte Elemente enthalten. 
 
@@ -1190,7 +1190,7 @@ Beispiel:
 [[Datei:Blöcke.png|746x550px|]]
 
 
-=== neuen Block erstellen ===
+### neuen Block erstellen
 
 Einen neuen Block können Sie in der Perspektive "Leistungen" erstellen.
 
@@ -1198,7 +1198,7 @@ Geben Sie dafür in der View "Codes" im Reiter "Blöcke" einen (frei wählbaren,
 
 Im oberen Teil sehen Sie den Name und können dem Block ein Makro geben oder ihn einem Mandanten zuweisen.
 
-== Favoriten ==
+## Favoriten
 
 Es wurde ein neues Code-System "Favoriten" eingeführt:
 
@@ -1211,7 +1211,7 @@ Somit sind die häufigst gebrauchten Elemente alle an einem Ort.
 Das Hinzufügen als globaler Favorit ist mit Rechtsklick auf das Element und dann "Favorisieren" möglich.
 Im Reiter Favoriten können mit Rechtsklick "De Favorisieren" Artikel wieder entfernt werden.
 
-== ATC Code ==
+## ATC Code
 
 Neu können Medikamente im Artikelstamm über die ATC-Gruppen selektioniert werden (ab Elexisversion 3.1).
 
@@ -1225,11 +1225,11 @@ Beim Filtern nach ATC-Codes werden hinter den Gruppeneinträgen die Anzahl der d
 
 [[Datei:ATC Gruppenselektion.png|850x120px|]]
 
-= Befunde =
+# Befunde
 
 Einbindung textorientierter, datierter Befundserien (z.B. Gewicht, BZ, Quick, Röntgenbefunde etc.). 
 
-== Einstellung ==
+## Einstellung
 
 Wenn das Plugin installiert ist, finden Sie im Menu Datei-Einstellungen eine Rubrik "Befunde". Diese wird anfangs leer sein. Um einen neuen Befundparameter hinzuzufügen, klicken Sie auf Hinzufügen. Sie werden nach dem Namen dieses Parameters gefragt, wir wählen BD. 
 
@@ -1244,7 +1244,7 @@ Werte können auch errechnet statt direkt eingegeben werden. Geben Sie hierzu ei
 [[Datei:Befunde7.png]]
 
 
-== Verwendung ==
+## Verwendung
 
 In der View "Befunde" sehen Sie nun die Eingestellten Messparameter.
 
@@ -1264,7 +1264,7 @@ Mit dem Drucker-Symbol [[Datei:Drucker-Icon.png]] können Sie die Messwerte als 
 
 Mit dem roten X [[Datei:rotes X.png]] können Sie Einträge löschen.
 
-= Bestellungen/Lager =
+# Bestellungen/Lager
 
 Wann immer Sie einem Patienten einen Artikel verrechnen, wird dieser Artikel automatisch aus dem Lagerbestand ausgebucht. Sobald der Bestand eines Lagerartikels unter den von Ihnen definierten Mindestbestand fällt, weiss Elexis, dass dieser Artikel nachbestellt werden muss. 
 
@@ -1272,7 +1272,7 @@ Nebst dieser automatischen Erkennung können Sie selbstverständlich Bestellunge
 
 Die View "Lager" ermöglicht Ihnen, Ihren Lagerbestand anzuschauen, zu verändern und (ab Elexis 3.4) als CSV-Datei exportieren.
 
-== Lager ==
+## Lager
 
 Nachdem Sie die View "Lager" via "Fenster..Ansicht..Other" geöffnen haben, wird Ihnen angezeigt, wie viele Artikel im Lager vorhanden sind. Siehe
 
@@ -1285,7 +1285,7 @@ Da das Ermitteln der exakten Lagerbeständen bei grossen Praxen und mehrjährige
 
 Rechts oben finden sie via Pull-Down-Menu die Möglichkeit, die aktuell angezeigte Liste als CSV-Datei zu exportieren.
 
-== Bestellungen ==
+## Bestellungen
 
 [[Datei:Perspektive Bestellung.png|900x300px|]]
 
@@ -1316,7 +1316,7 @@ Es öffnet sich ein Fenster mit allen Artikeln der Bestellung. Wenn Sie alle Art
 
 
 
-== Plugins für Bestellungen ==
+## Plugins für Bestellungen
 
 In Elexis gibt es diverse Plugins für die Medikamenten-Bestellung bei den Herstellern. Hier eine Aufzählung der Plugins mit Wiki-Seite wenn vorhanden:
 (sind die Plugins installiert finden Sie unter ''Datei - Einstellung - Datenaustausch'' oder mit dem Pluginnamen die Einstellungsseite für die Bestellung.)
@@ -1332,13 +1332,13 @@ In Elexis gibt es diverse Plugins für die Medikamenten-Bestellung bei den Herst
 * Mepha Direktbestellung
 :[https://wiki.elexis.info/At.medevit.elexis.mepha.orders.feature.feature.group https://wiki.elexis.info/At.medevit.elexis.mepha.orders.feature.feature.group]
 
-= Briefe =
+# Briefe 
 
 Briefe können in der Perspektive "Briefe" erstellt werden.
 
 
 
-== Einstellung Textverarbeitungssystem ==
+## Einstellung Textverarbeitungssystem
 
 Für das Erstellen von Briefen, Rezepten, Zeugnissen etc. muss Elexis auf ein Textprogramm zugreifen können. Zb. Word, OpenOffice, etc.
 
@@ -1360,7 +1360,7 @@ Unter ''OpenOffice'' müssen Sie als erstes das Programm verknüpfen, klicken Si
 
 Nach einem Neustart von Elexis sollte das Textprogramm dann zur Verfügung stehen.
 
-== Vorlagen ==
+## Vorlagen
 
 In Elexis erstellte Dokumente basieren immer auf bestimmten Vorlagen. Eine Vorlage enthält einerseits das Aussehen des Dokuments (Briefkopf etc.), andererseits bestimmte Platzhalter, in die beim Erstellen des Dokuments dann die entsprechenden Patientendaten eingefügt werden. Eine Vorlage ist einfach ein mit OpenOffice/Word/etc. erstelltes Dokument mit dem gewünschten Aussehen. 
 
@@ -1373,7 +1373,7 @@ Es gibt zwei Typen von Vorlagen:
 * Benutzervorlagen
 ::sind Vorlagen, die beliebig erstellt und benannt werden können, und die beliebige Felder (oder gar keine) enthalten können. Benutzervorlagen können beispielsweise für Konsiliarberichte, Zuweisungen etc. erstellt werden.
 
-=== Systemvorlagen ===
+### Systemvorlagen
 
 Auf unserer Homepage finden Sie, von uns gestaltete Vorlagen zu allen Systemvorlagen. Sie können diese herunterladen, verändern und bei Ihnen importieren. Somit müssen Sie nicht die nötigen Platzhalter dafür suchen.
 
@@ -1413,13 +1413,13 @@ Folgende Systemvorlagen werden im Basis-System genutzt (Plugins können ggf. auc
 * Tarmedrechnung_S2
 :Folgeseite des Tarmed-Formulars. Die Gestaltung ist ebenfalls fix vorgegeben.
 
-=== Benutzervorlagen ===
+### Benutzervorlagen
 
 Benutzervorlagen können beliebig erstellt und benannt werden. 
 
 Sie finden auf unserer Homepage auch Benutzervorlagen. Z.B Überweisungsschreiben. Den Link finden Sie unter Systemvorlagen.
 
-=== Platzhalter ===
+### Platzhalter
 
 Platzhalter werden als gewöhnlicher, in eckige Klammern gesetzter Text der Form [Datentyp.Feld] eingetragen, wie z.B. [Patient.Vorname].
 In der View "Platzhalter" finden Sie einen Grossteil der vorhandenen Platzhalter. 
@@ -1429,7 +1429,7 @@ In der View "Platzhalter" finden Sie einen Grossteil der vorhandenen Platzhalter
 
 Wenn Sie ein Dokument erstellen, können Sie die Platzhalter einfach per Drag&Drop hinüberziehen. '''Wichtig:''' Der Platzhalter muss mit den Klammern gleich formatiert sein. Wenn z.B. die letzte Klammer ''']''' '''fett''' geschrieben ist und der Rest nicht, funktioniert der Platzhalter nicht und wird dadurch nicht ausgefüllt.
 
-== Briefauswahl-View ==
+## Briefauswahl-View
 
 In der View "Briefauswahl" sehen Sie alle erstellten Dokumente eines Patienten. Zu unterst können Sie die Dokumente sortieren.
 
@@ -1449,7 +1449,7 @@ Mit dem "Löschen-Symbol" [[Datei:Dokument löschen-Icon.png]] wird das Dokument
 
 Im "Dropdown" [[Datei:Dropdown-Icon.png]] finden Sie die selben Funktionen.
 
-== Briefe-View ==
+## Briefe-View
 
 In der Briefe-View wird der Brief angezeigt und kann auch verändert werden (Darstellung des Textprogramms).
 
@@ -1470,7 +1470,7 @@ Im "Dropdown" [[Datei:Dropdown-Icon.png]] haben Sie verschiedene Möglichkeiten
 * Dokument exportieren
 :Die Vorlagen können Sie auch exportieren.
 
-== Textvorlagen Management ==
+## Textvorlagen Management
 
 Das neue Textvorlagenmanagement ermöglicht eine übersichtlichere Darstellung der vorhandenen und vom System benötigten Vorlagen. (ab Elexisversion 3.1.)
 
