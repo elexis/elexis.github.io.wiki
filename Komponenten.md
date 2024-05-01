@@ -15,7 +15,7 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Impfplan (F. Marty) | Klinische Hilfsmittel | at.medevit.elexis.impfplan.feature |
 | Inbox | KG-Führung | at.medevit.elexis.inbox.feature |
 | eZuweisung Kapsch | Datenaustausch | at.medevit.elexis.kapsch.referral.feature |
-| -- | -- | at.medevit.elexis.loinc.feature |
+| LOINC Codesystem | -- | at.medevit.elexis.loinc.feature |
 | Medi Etikette | Organisation | at.medevit.elexis.medietikette.feature |
 | Privatrechnung E. Berchtold | -- | ch.berchtold.privatrechnung.feature |
 | Zugriff auf docbox | KG-Führung | ch.docbox.elexis.feature |
