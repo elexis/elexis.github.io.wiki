@@ -38,7 +38,7 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Einbindung eines beliebigen Dokumentenverzeichnisses | Dokumentenverwaltung | ch.elexis.externe_dokumente.feature |
 | FOP Wrapper | Libraries | ch.elexis.fop_wrapper.feature |
 | Global Inbox | KG-Führung | ch.elexis.global_inbox.feature |
-| -- | -- | ch.elexis.hl7.message.feature |
+| HL7 Message | Datenaustausch | ch.elexis.hl7.message.feature |
 | Unterstützt ICPC-2 (ohne Daten) | KG-Führung | ch.elexis.icpc.feature |
 | FIRE Fragment für ICPC | Statistik | ch.elexis.icpc.fire.feature |
 | Elexis Impfplan (G.Weirich) | Klinische Hilfsmittel | ch.elexis.impfplan.feature |
