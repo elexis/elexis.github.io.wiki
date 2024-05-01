@@ -36,7 +36,7 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Roche Reflotron Laborgeräteanbindung V2 | Geräteanbindung | ch.elexis.connect.reflotron.v2.feature |
 | Sysmex Laborgeräteanbindung | Geräteanbindung | ch.elexis.connect.sysmex.feature |
 | Einbindung eines beliebigen Dokumentenverzeichnisses | Dokumentenverwaltung | ch.elexis.externe_dokumente.feature |
-| -- | -- | ch.elexis.fop_wrapper.feature |
+| FOP Wrapper | Libraries | ch.elexis.fop_wrapper.feature |
 | Global Inbox | KG-Führung | ch.elexis.global_inbox.feature |
 | -- | -- | ch.elexis.hl7.message.feature |
 | Unterstützt ICPC-2 (ohne Daten) | KG-Führung | ch.elexis.icpc.feature |
