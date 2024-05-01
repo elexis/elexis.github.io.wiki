@@ -73,7 +73,7 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | -- | -- | ch.itmed.lmz.risch.laborder.feature |
 | Abacus Junior Laborgerätanbindung | Geräteanbindung | ch.medshare.connect.abacusjunior.feature |
 | Medshare Directories | Datenaustausch | ch.medshare.elexis_directories.feature |
-| Medidata Rechnungsübermittlung | Finanzen | ch.netzkonzept.elexis.medidata.feature |
+| Elexis - Medidata Connector | Finanzen | ch.netzkonzept.elexis.medidata.feature |
 | MedNet | Datenaustausch | ch.novcom.elexis.mednet.plugin.feature |
 | Elektronisches Rezept mit automatischem Interaktionscheck | KG-Führung | ch.pharmed.phmprescriber.feature |
 | Archie Statistics | Statistik | ch.unibe.iam.scg.archie.feature |
@@ -82,7 +82,7 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Hilotec Messwerte Statistik | Statistik | com.hilotec.elexis.pluginstatistiken.feature |
 | -- | -- | com.hilotec.elexis.stickerprefix.feature |
 | Elexis - Aerztekasse Connector | Finanzen | net.medshare.connector.aerztekasse.feature |
-| -- | -- | net.medshare.connector.viollier.feature |
+| Viollier Portal Connector | -- | net.medshare.connector.viollier.feature |
 | Bestellung "zur Rose" | Datenaustausch | org.iatrix.bestellung.rose.feature |
 | Messwerte Iatrix | KG-Führung | org.iatrix.messwerte.feature |
 | Statistics M. Wälti | Statistik | waelti.statistics.feature |
