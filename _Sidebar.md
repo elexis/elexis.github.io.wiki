@@ -1,5 +1,5 @@
 * Dokumentation
-   * Lernvideo 1
+   * Patienten, Fälle, Konsultationen
    * Lernvideo 2
    * Lernvideo 3
 * Installation
