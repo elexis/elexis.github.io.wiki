@@ -3,12 +3,15 @@
 Die unterschiedlichen Informations- und Kommunikationskanäle zu Elexis werden konsolidiert und zusammengefasst unter Github gehostet.
 
 **Allgemeine Informationen / Benutzerinformationen**
+
 https://elexis.info
 
 **Technische Informationen**
+
 https://github.com/elexis/elexis.github.io/wiki
 
 **Diskussionsforum**
+
 https://github.com/orgs/elexis/discussions
 
 ### Topologie
