@@ -81,8 +81,8 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Hilotec Messwerte V2 | KG-Führung | com.hilotec.elexis.messwerte.v2.feature |
 | Hilotec Messwerte Statistik | Statistik | com.hilotec.elexis.pluginstatistiken.feature |
 | -- | -- | com.hilotec.elexis.stickerprefix.feature |
-| -- | -- | net.medshare.connector.aerztekasse.feature |
+| Elexis - Aerztekasse Connector | Finanzen | net.medshare.connector.aerztekasse.feature |
 | -- | -- | net.medshare.connector.viollier.feature |
-| -- | -- | org.iatrix.bestellung.rose.feature |
-| -- | -- | org.iatrix.messwerte.feature |
+| Bestellung "zur Rose" | Datenaustausch | org.iatrix.bestellung.rose.feature |
+| Messwerte Iatrix | KG-Führung | org.iatrix.messwerte.feature |
 | Statistics M. Wälti | Statistik | waelti.statistics.feature |
