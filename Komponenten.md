@@ -68,9 +68,9 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | DB Shaker Plugin für Elexis | Support | ch.elexis.support.dbshaker.feature |
 | Reporting | Finanzen | ch.framsteg.elexis.finance.analytics.feature |
 | Cellsymbiosistherapie®-Monitoring | Patienten-Monitoring | ch.gpb.elexis.cst.feature |
-| -- | -- | ch.itmed.fop.printing.es.feature |
-| -- | -- | ch.itmed.fop.printing.feature |
-| -- | -- | ch.itmed.lmz.risch.laborder.feature |
+| Medi-Print Elexis-Server Feature | -- | ch.itmed.fop.printing.es.feature |
+| Medi-Print | Sonstige | ch.itmed.fop.printing.feature |
+| Labor Risch LabOrder | Laboranbindung | ch.itmed.lmz.risch.laborder.feature |
 | Abacus Junior Laborgerätanbindung | Geräteanbindung | ch.medshare.connect.abacusjunior.feature |
 | Medshare Directories | Datenaustausch | ch.medshare.elexis_directories.feature |
 | Elexis - Medidata Connector | Finanzen | ch.netzkonzept.elexis.medidata.feature |
