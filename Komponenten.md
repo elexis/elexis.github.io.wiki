@@ -7,8 +7,8 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Elexis Connector für Cobas Mira | Geräteanbindung  | at.medevit.elexis.cobasmira.feature |
 | Corona123 | Datenaustausch | at.medevit.elexis.corona123.feature |
 | Decision Support | KG-Führung | at.medevit.elexis.decision.feature |
-| Dokumente Konvertierung | -- | at.medevit.elexis.documents.converter.feature |
-| -- | -- | at.medevit.elexis.ehc.feature |
+| Dokumente Konvertierung | Dokumentenverwaltung | at.medevit.elexis.documents.converter.feature |
+| e Health Connector for Elexis | Datenaustausch | at.medevit.elexis.ehc.feature |
 | eMediplan | KG-Führung | at.medevit.elexis.emediplan.feature |
 | Standard GDT-Datei-Datenaustausch | Geräteanbindung | at.medevit.elexis.gdt.defaultfilecp.feature |
 | Unterstützung Gerätedatenträger GDT | Laboranbindung | at.medevit.elexis.gdt.feature |
