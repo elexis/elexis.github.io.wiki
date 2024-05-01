@@ -2,11 +2,11 @@
 ### Informationskanäle
 Die unterschiedlichen Informations- und Kommunikationskanäle zu Elexis werden konsolidiert und zusammengefasst unter Github gehostet.
 
-**Allgemeine Informationen / Benutzerinformationen**
+**Allgemeine Informationen**
 
 - https://www.elexis.info
 
-**Technische Informationen**
+**Benutzerinformationen / Technische Informationen**
 
 - https://github.com/elexis/elexis.github.io/wiki
 
