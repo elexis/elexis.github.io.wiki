@@ -1,5 +1,5 @@
 * Dokumentation
- ** https://www.youtube.com/watch?v=HE_-f-62Bj4
+ * Lernvideo 1
 * Installation
 * [Komponenten](https://github.com/elexis/elexis.github.io/wiki/Komponenten)
 * Release Notes
