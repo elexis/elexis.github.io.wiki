@@ -59,7 +59,6 @@ Das Folgende beschreibt die Basis-Menüpunkte.
 
 ## Funktionen Perspektive
 
-
 (1) Die Perspektiven können über verschiedene Wege geöffnet werden. Die Standardperspektiven
 sind unterhalb der Menüleiste ersichtlich.
 
@@ -94,8 +93,7 @@ Im Folgenden sind die einzelnen Funktionen kurz erklärt:
 * **Other…**
 :Mit dieser Option erhalten Sie ein Fenster, in dem alle zur Verfügung stehenden Perspektiven aufgelistet sind (Bild).
 
-[[Datei:Other Perspektiven.png|200x300px|]]
-
+![Other_Perspektiven](https://github.com/elexis/elexis.github.io/assets/1553397/04a0d6e5-41ec-4cfd-9597-5e0cc5b47563)
 
 In den Einstellungen unter ''Anwender'' können Sie die Perspektive unter einem bestimmten Namen speichern, dann können Sie sie auch von einer anderen Arbeitsstation aus, unter diesem Name einlesen.
 
@@ -109,7 +107,9 @@ der Maustaste platziert wird.
 
 Die Views können auch in der Breite und Höhe verändert werden, indem Sie an den Rändern ziehen.
 
-[[Datei:Views.png]] [[Datei:View verschieben.png|309x318px|]]
+![Views](https://github.com/elexis/elexis.github.io/assets/1553397/54c43d1e-2992-4413-a9d2-6705605ee2cb)
+
+![591px-View_verschieben](https://github.com/elexis/elexis.github.io/assets/1553397/7dd62719-0abd-40bb-a7cd-9d633733a718)
 
 Mit einem Doppelklick auf den Reiter einer View bzw. eines Fensters können sie dieses vergrössern. Erneuter Doppelklick führt wieder zur Ausgangslage.
 
