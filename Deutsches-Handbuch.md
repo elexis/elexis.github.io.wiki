@@ -33,11 +33,9 @@ Das Folgende beschreibt die Basis-Menüpunkte.
 * **Datei - Beenden**
 :Damit wird das Elexis geschlossen.
 
-
 * Das Menü **Bearbeiten** ist ähnlich wie bei anderen Programmen für die Bedienung der Zwischenablage vorgesehen.
 
 * Das Menü **Fenster** wird im nächsten Eintrag erklärt, unter **Funktionen Perspektive**.
-
 
 * **Hilfe - Medelexis Support**
 :Haben Sie ein Problem und ihr Supporter braucht Zugriff auf den Rechner, können Sie über Medelexis Support einen TeamViewer öffnen.
@@ -53,7 +51,6 @@ Das Folgende beschreibt die Basis-Menüpunkte.
 :Diesen Punkt benötigen Sie nur auf Anweisung der Medelexis.
 * **Hilfe - Über Elexis**
 :In diesem Fenster können alle Plugins nachgeschaut werden und ist vor allem für die Supporter wichtig.
-
 
 * Den **Shredder** sollten Sie nicht oder mindestens mit Vorsicht benützen, dadurch wird die gesammte Datenbank anonymisiert und alle Patienten-Daten und -Namen werden überschrieben.
 
@@ -113,18 +110,18 @@ Die Views können auch in der Breite und Höhe verändert werden, indem Sie an d
 
 Mit einem Doppelklick auf den Reiter einer View bzw. eines Fensters können sie dieses vergrössern. Erneuter Doppelklick führt wieder zur Ausgangslage.
 
-
 Über das "X" auf jeder einzelnen View ist es möglich diese zu schliessen. 
 
-Geöffnet werden Sie entweder über das Menü ''Fenster => Ansicht => Other'', über das "View öffnen Icon" [[Datei:View-öffnen Icon.png]] oder ab der Version 3.1 mit der Tastenkombination ''Ctrl + N''.
+Geöffnet werden Sie entweder über das Menü ''Fenster => Ansicht => Other'', über das "View öffnen Icon" ![View-öffnen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/afb388c5-43ae-49f1-95fe-f983987e7dd4) oder ab der Version 3.1
+ mit der Tastenkombination _Ctrl + N_.
 
-[[Datei:Show View.png]]
+![Show_View](https://github.com/elexis/elexis.github.io/assets/1553397/b76dc166-a93a-4b8c-98ce-9c29249d7610)
 
 In dem Fenster kann über Eintippen der View-Bezeichnung (1) nach dieser gesucht werden oder es
 kann durch den Baum gescrollt werden (2).
 
 
-Falls Sie sich verklickt haben und nicht mehr wissen, wie sie zurückkommen, verwenden Sie bitte das ‚Home‘-Icon [[Datei:Home-Icon.png]] und/oder den Reset-Knopf [[Datei:Reset-Knopf.png]] oben links.
+Falls Sie sich verklickt haben und nicht mehr wissen, wie sie zurückkommen, verwenden Sie bitte das ‚Home‘-Icon ![Home-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/caa98946-4700-43e9-aaaa-a0a9e2418328) und/oder den Reset-Knopf ![Reset-Knopf](https://github.com/elexis/elexis.github.io/assets/1553397/b54239ec-2dcc-497b-babd-d3aed6d7c1a3) oben links.
 
 ## Übersicht Views
 
