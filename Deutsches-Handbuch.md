@@ -1485,7 +1485,7 @@ Im Vorlagen-Management ist in der ersten Spalte durch ein rotes Ausrufezeichen "
 
 Oben rechts können mit dem "Import-Symbol" [[Datei:Import-Icon.png]] neue Vorlagen importiert werden.
 
-= ICPC =
+# ICPC
 
 ICPC-2, die '''I'''nternational '''C'''lassification of '''P'''rimary '''C'''are ist ein Codierungswerkzeug für die Bedürfnisse der Grundversorger und versucht deren Tätigkeit besser abzubilden, als dies mit Codierungssystemen wie ICD-10 möglich ist.
 
@@ -1494,7 +1494,7 @@ Eine genaue Anleitung zu ICPC finden Sie hier: [https://wiki.elexis.info/Ch.elex
 
 Diese Anleitung stammt von einer älteren Elexisversion. Der Unterschied zu den neueren Elexisversionen sind vor allem die Symbole. z.b das grüne Plus war früher ein roter Stern. Ansonsten können Sie die Anleitung problemlos verwenden.
 
-= Notizen =
+# Notizen
 
 Dieses Plugin dient dazu, beliebige nicht-patientenbezogene Informationen und Dokumente abzulegen. Diese können nach beliebigen Kriterien strukturiert und mit Stichwörtern versehen werden. Ausserdem können, falls in Elexis ein Scanservice vorhanden ist, Dokumente direkt eingescannt werden. 
 
@@ -1503,9 +1503,9 @@ Eine genaue Anleitung zu den Notizen finden Sie hier: [https://wiki.elexis.info/
 
 Diese Anleitung stammt von einer älteren Elexisversion. Der Unterschied zu den neueren Elexisversionen sind vor allem die Symbole. z.b das grüne Plus war früher ein roter Stern. Ansonsten können Sie die Anleitung problemlos verwenden.
 
-= Verschiedene Views =
+# Verschiedene Views
 
-== Patienten  ==
+## Patienten
 
 In der Patienten-View befinden sich alle erfassten Patienten.
 
@@ -1523,7 +1523,7 @@ Ein Patient kann nach verschiedenen Kriterie gesucht werden. Nach der PatientenN
 In den Einstellungen unter ''Anwender - Ansicht'' können die anzuzeigenden Suchfelder eingerichtet werden. Mit Klick auf die Beschriftung der Suchfelder, wird die ganze Liste danach sortiert.
 
 
-=== Patient erfassen ===
+### Patient erfassen
 
 Geben Sie die Patientendaten in die Suchfelder ein und klicken Sie anschliessend auf das grüne Plus. Im nachfolgenden Feld können Sie die Patientendaten ergänzen.
 
@@ -1539,7 +1539,7 @@ Je mehr Angaben erfasst werden, desto besser, es muss aber nicht zwingend alles 
 [[Datei:Patientendaten erfassen.png|450x250px|]]
 
 
-=== Filter ===
+### Filter
 
 Mit der Taste Filter [[Datei:Filter-Icon.png]] öffnen und schliessen Sie eine Filterbox, in der Sie bestimmte Kriterien eingeben können, nach denen die Liste gefiltert wird.
 
@@ -1557,7 +1557,7 @@ Sie können den Filter auf verschiedene Weise beeinflussen:
 
 Die Filterbedingungen werden strikt von oben nach unten abgearbeitet. Also der als zweites eingegebene Filterausdruck wird überhaupt nur dann ausgewertet, wenn der erste passiert wurde. Um eine Filterbedingung wieder zu entfernen, können Sie sie rechts anklicken und "entfernen" klicken. Um alle zu entfernen, klicken Sie auf "leeren". Mit Klick auf das Filter-Zeichen können Sie die Filter wieder schliessen.
 
-=== Rechtsklick Menü ===
+### Rechtsklick Menü
 
 
 * '''Sticker…'''
@@ -1573,7 +1573,7 @@ Die Filterbedingungen werden strikt von oben nach unten abgearbeitet. Also der a
 * '''Eigenschaften'''
 :In diesem Fenster können Adresse und Patientendaten kontrolliert und geändert werden.
 
-=== Patient mit Covercard erfassen ===
+### Patient mit Covercard erfassen
 
 Mit der Covercard können Sie anhand der Krankenkasse Patienten erfassen.
 
@@ -1594,12 +1594,12 @@ Die Patientendaten werden anhand des Namens, des Vornamens und des Geburtsdatums
 
 Ist der Patient bereits erfasst, öffnet sich ein Fenster wo der Patient ausgewählt werden kann.
 
-=== Einstellungen Covercard ===
+### Einstellungen Covercard
 
 In den Einstellungen unter ''Datenaustausch - Covercard'' können Sie Server-Adresse/Name und Server-Port eingeben.
 
 
-=== Patientendaten ändern ===
+### Patientendaten ändern
 
 Um die eingetragenen Patientendaten zu ändern, kann mit Doppelklick auf den Patient, das Detailfenster geöffnet werden. Unter ''Adresse und Details'' können die Angaben angepasst werden.
 
