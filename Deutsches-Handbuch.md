@@ -76,19 +76,19 @@ sind unterhalb der Menüleiste ersichtlich.
 
 Im Folgenden sind die einzelnen Funktionen kurz erklärt:
 
-* '''Perspektive fixieren'''
+* **Perspektive fixieren**
 :Verhindert, dass in der aktuellen Perspektive vordefinierte Views geschlossen werden können.
-* '''Speichere Perspektive'''
+* **Speichere Perspektive**
 :Speichert die aktuelle Ansicht in den Standard (Achtung überschreibt bisherige Konfiguration).
-* '''Save Perspective As…'''
+* **Save Perspective As…**
 :Speichern als: Hier können Sie Ihrer Perspektive beim Speichern einen eigenen Namen geben, damit keine anderen Perspektiven überschrieben werden.
-* '''Reset Perspective'''
+* **Reset Perspective**
 :Setzt die Perspective auf die zuletzt gespeicherte Einstellung zurück. Falls Sie sich auf Ihrer Perspektive also einmal nicht mehr zurechtfinden sollten, weil zu viele Fenster geöffnet sind, stellt diese Funktion die zuletzt gespeicherte Version Ihrer Perspektive wieder her.
-* '''Speichern als Start-Perspektive'''
+* **Speichern als Start-Perspektive**
 :Speichert die aktuelle Perspektive unter dem momentan angemeldeten Benutzer als Startperspektive ab. D.h. beim Neustart von Elexis wird mit dem entsprechenden Benutzer die eigene Perspektive geladen.
-* '''Patientenübersicht'''
+* **Patientenübersicht**
 :Ruft die entsprechende Perspektive auf (diese Auswahl ändert, je nach Perspektive, die Sie gerade angewählt haben).
-* '''Other…'''
+* **Other…**
 :Mit dieser Option erhalten Sie ein Fenster, in dem alle zur Verfügung stehenden Perspektiven aufgelistet sind (Bild).
 
 [[Datei:Other Perspektiven.png|200x300px|]]
@@ -128,7 +128,7 @@ Falls Sie sich verklickt haben und nicht mehr wissen, wie sie zurückkommen, ver
 Übersicht der wichtigsten Views mit Kurzbeschrieb:
 
 
-'''Patientenübersicht'''
+**Patientenübersicht**
 
 AUF = Arbeitsunfähigkeitszeugnisse
 
@@ -150,7 +150,7 @@ Parallelanzeige = Grafische Agenda mit Spalten
 
 
 
-'''Briefe'''
+**Briefe**
 
 Briefauswahl = Brief erstellen
 
@@ -159,21 +159,21 @@ Eingangsfach = Dokumente welche vom z.B. Scanner abgelegt werden müssen
 Omnivore = Dokumente welche unter einem Pat abgelegt sind
 
 
-'''Labor'''
+**Labor**
 
 Labor (Roche) = Laborverordnungen und Laboreingaben
 
 Labor neu/Inbox = Laborwerte welche die Ärzte noch anschauen müssen
 
 
-'''Adressen'''
+**Adressen**
 
 Kontakte = Alle Kontakte (Ärzte usw.)
 
 Details zum Kontakt = Details von allen Kontakten
 
 
-'''Bestellungen'''
+**Bestellungen**
 
 Artikelauswahl = unter Artikelstamm sind alle Medikamente drin und unter Eigenartikel kann man Eigene eingeben
 
@@ -182,7 +182,7 @@ Bestellung = kann man das ganze Bestellwesen abwickeln
 Lager = Hier wird das ganze Lagersortiment angezeigt
 
 
-'''Abrechnungen'''
+**Abrechnungen**
 
 ESR = Zahlungsdatei in das Elexis importieren
 
@@ -618,7 +618,7 @@ Wenn Sie die Auswahl fertig erstellt haben, können Sie auf "Rechnungen erstelle
 
 
 
-'''Automatischer Rechnungsvorschlag'''
+**Automatischer Rechnungsvorschlag**
 
 Die Einstellungen für einen automatischen Rechnungsvorschlag lassen sich über den Zauberstab öffnen.
 
@@ -632,19 +632,19 @@ In nachfolgendem Einstellungsfenster, können verschiedene Kriterie ausgewählt 
 [[Datei:Rechnung erstellen Automatik.png|600x200px|]]
 
 
-* '''Fälle vorschlagen, die zum Abrechnen vorgemerk sind:'''
+* **Fälle vorschlagen, die zum Abrechnen vorgemerk sind:**
 : Wenn Sie diese Checkbox anklicken werden die Konsultationen jener Fälle ausgewählt, bei denen Sie ein Abrechnungsdatum im Fall-Detail spezifiziert hatten.
-* '''Behandlungsserien vorschlagen, welche angefangen haben vor...:'''
+* **Behandlungsserien vorschlagen, welche angefangen haben vor...:**
 : Damit werden sämtliche unverrechneten Konsultationen eines Falls (bis heute) ausgewählt, sofern mindestens eine der Konsultationen vor dem Stichtag stattgefunden hat.
-* '''Behandlungsserien vorschlagen, die geendet haben vor...:'''
+* **Behandlungsserien vorschlagen, die geendet haben vor...:**
 : Sämtliche unverrechneten Konsultationen eines Falles werden ausgewählt, sofern die letzte Konsultation vor dem Stichtag stattgefunden hat.
-* '''Behandlungsserien vorschlagen, deren Betrag höher ist als...:'''
+* **Behandlungsserien vorschlagen, deren Betrag höher ist als...:**
 : Konsultationen eines Falles,  deren Gesamtbetrag höher als der genannte Grenzwert ist, werden ausgewählt.
-* '''Behandlungsserien des vergangenen Quartals vorschlagen:'''
+* **Behandlungsserien des vergangenen Quartals vorschlagen:**
 : Hierbei wird das letzte Kalenderquartal abgerechnet. Es gelten also die Stichtage 31.3., 30.6, 30.9. und 31.12.
-* '''Konsultationen vorschlagen, von...:'''
+* **Konsultationen vorschlagen, von...:**
 : Konsultationen in diesem Zeitraum werden vorgeschlagen.
-* '''Behandlungsserien vorschlagen, vom Abrechnungssystem...:'''
+* **Behandlungsserien vorschlagen, vom Abrechnungssystem...:**
 : Alle Konsultationen des gewählten Abrechnungssystems werden angezeigt.
 
 
@@ -679,55 +679,55 @@ Bei Fehlern erscheint eine Fehlermeldung (2)
 
 [[Datei:Fehlerhafte Falldefinition.png]]
 
-== Rechnungsliste ==
+## Rechnungsliste
 
 In dieser View sehen Sie alle erstellten Rechnungen. 
 
 
-'''Rechnungsstatus'''
+**Rechnungsstatus**
 
 In der Rechnungsliste kann der Status (1) ausgewählt werden.
 
 
 [[Datei:Rechnungsliste Status.png|350x450px|rechts]]
 
-* '''Alle'''
+* **Alle**
 : Zeigt alle Rechnungen egal welchen Status sie haben.
-* '''Offen'''
+* **Offen**
 : Unmittelbar nach dem Erstellen.
-* '''Offen und gedruckt'''
+* **Offen und gedruckt**
 : Die Rechnung wurde mindestens einmal ausgegeben (über den Drucker oder eine andere Exportmethode). Ab diesem Zeitpunkt beginnt die Zahlungsfrist zu laufen. (Elexis kann allerdings nicht feststellen, ob beispielsweise der Drucker die Rechnung nicht korrekt ausgedruckt hat, oder ob sie nicht abgeschickt wurde. Deshalb liegt in diesem Punkt eine potentielle Fehlerquelle).
-* '''Teilweise bezahlt'''
+* **Teilweise bezahlt**
 : Es ist (mindestens) eine Zahlung eingebucht, welche aber nicht den ganzen Rechnungsbetrag abdeckt.
-* '''Bezahlt'''
+* **Bezahlt**
 : Der Rechnungsbetrag wurde (in einer oder mehreren Buchungen) vollständig bezahlt.
-* '''Zuviel bezahlt'''
+* **Zuviel bezahlt**
 : Auch das kommt vor.
-* '''Zahlungserinnerung'''
+* **Zahlungserinnerung**
 : Die Zahlungserinnerung wurde erstellt, aber noch nicht ausgedruckt.
-* '''ZE gedruckt'''
+* **ZE gedruckt**
 : Die Zahlungserinnerung wurde ausgedruckt.
-* '''2. Mahnung, 2. M. gedruckt, 3. Mahnung, 3. M. gedruckt'''
+* **2. Mahnung, 2. M. gedruckt, 3. Mahnung, 3. M. gedruckt**
 : Wie bei der Zahlungserinnerung.
-* '''In Betreibung'''
+* **In Betreibung**
 : Genau das.
-* '''Teilverlust'''
+* **Teilverlust**
 : Ein Teil des Rechnungsbetrages wird abgeschrieben (Im Gegensatz zu Teilweise bezahlt rechnen Sie hier nicht mehr mit einer weiteren Zahlung)
-* '''Totalverlust'''
+* **Totalverlust**
 : Der Rechnungsbetrag wird komplett abgeschrieben.
-* '''Storniert'''
+* **Storniert**
 : Eine einmal erstellte Rechnung kann nicht mehr gelöscht werden. Das muss so sein, weil sonst die Situation möglich wäre, dass jemand eine nicht mehr existierende Rechnung reklamiert, oder dass Rückfragen zu einer inexistenten Rechnung kämen. Wenn eine Rechnung aus irgendeinem Grund ungültig ist (Fehler, Erlassen des Betrags etc.), dann muss sie stattdessen storniert werden. Stornieren hat in allen praktischen Belangen denselben Effekt wie löschen, ausser, dass die Rechnungsnummer vergeben bleibt und dass die Rechnung später wieder betrachtet werden kann.
-* '''Fehlerhaft'''
+* **Fehlerhaft**
 : Wenn ein Rechnungsausgabemodul feststellt, dass eine Rechnung fehlerhaft ist (beispielsweise könnte das TrustX-Modul monieren, dass nicht alle EAN-Nummern angegeben sind), dann erhält die betreffende Rechnung den Status fehlerhaft und kann so korrigiert werden.
-* '''zu drucken'''
+* **zu drucken**
 : Diese Einstellung findet alle Rechnungen, die offen, aber noch nicht gedruckt sind (also auch ungedruckte Mahnungen etc.)
-* '''ausstehend'''
+* **ausstehend**
 : Zusammenfassung aller "offen und gedruckt", "ZE gedruckt", "2.Mahnung gedruckt", "3. Mahnung gedruckt", "Teilweise bezahlt" und "In Betreibung". Also alle Rechnungen, von denen noch Zahlungen erwartet werden.
-* '''Mahnstopp'''
+* **Mahnstopp**
 : Genau das.
-* '''abgeschrieben'''
+* **abgeschrieben**
 : Abgeschriebene Rechnungen.
-* '''zurückgewiesen'''
+* **zurückgewiesen**
 : Hier finden Sie Rechnungen die von z.B. Medidata zurückgewiesen wurden.
 
 
@@ -768,32 +768,32 @@ Diese wählt Rechnungen anhand der im unten rechts angezeigten Feld aus, erhöht
 
 Im "Dropdown" [[Datei:Dropdown-Icon.png]] finden Sie folgende Optionen:
 
-* '''Alle expandieren und Alle einklappen'''
+* **Alle expandieren und Alle einklappen**
 : Öffnet bzw. schliesst alle angezeigten Einträge.
-* '''Liste drucken'''
+* **Liste drucken**
 : Dies druckt eine Liste aller im Moment in der Anzeige markierten Patienten bzw. Rechnungen. Hierzu muss eine System-Druckvorlage namens "Liste" vorhanden sein, die ein Platzhalter [Liste] enthält.
 
 
 
 Mit Rechtsklick auf eine Rechnung, haben Sie folgende Möglichkeiten:
 
-* '''Ausgeben'''
+* **Ausgeben**
 : Die Rechnung einzeln ausgeben (s. unten).
-* '''Buchung/Zahlung hinzufügen'''
+* **Buchung/Zahlung hinzufügen**
 : Hier können Sie manuell Buchungen eingeben, z.B. wenn eine Barzahlung oder Anzahlung erfolgt ist. (Normalerweise erfolgen Buchungen via ESR automatisch).
-* '''Gebühr zuschlagen'''
+* **Gebühr zuschlagen**
 : Manuell z.B. Mahngebühr zufügen.
-* '''Mahnstufe erhöhen'''
+* **Mahnstufe erhöhen**
 : Hierdurch wird die Mahnstufe jeweils um eins erhöht bis max. Dritte Mahnung.
-* '''Status ändern'''
+* **Status ändern**
 : Hier kann der Rechnungsstatus manuell geändert werden. Die meisten Statusänderungen erkennt Elexis automatisch. So werden z.B. beim Einlesen einer ESR-Datei von der Bank alle bezahlten Rechnungen automatisch auf bezahlt gesetzt etc. Manche Statusänderungen können aber nur manuell gemacht werden. Zum Beispiel kann Elexis den Unterschied zwischen Teilweise bezahlt und Teilverlust nicht automatisch erkennen, weil dies ja eine bewusste Entscheidung des Gläubigers ist. Dasselbe gilt für In Betreibung und Totalverlust. Von diesen Fällen abgesehen, sollten Sie aber vorsichtig sein mit manuellen Statusänderungen, da hierbei beispielsweise keine Buchungskorrekturen erfolgen.
-* '''Stornieren'''
+* **Stornieren**
 : Damit wird die markierte Rechnung storniert. Man hat dabei die Möglichkeit, Behandlungen wieder freizugeben (z.B. wenn die Rechnung fehlerhaft war und neu erstellt werden soll), oder blockiert zu lassen (Wenn diese Behandlungen definitiv nicht verrechnet werden sollen).
 
 
 
 
-'''Rechnungen ausgeben'''
+**Rechnungen ausgeben**
 
 Mit dem „ausgewählte Rechnungen ausgeben Icon“(1) werden alle markierten Rechnungen ausgegeben. Es wird nicht die ganze Liste ausgegeben, sondern nur die markierten Rechnungen! Markieren können Sie die Rechnungen mit: Ctrl + A (alle), Ctrl + anklicken (mehrere gewünschte), Shift + anklicken (von markierter bis letzt angeklickte Rechnung).
 
@@ -1019,7 +1019,7 @@ Mit dem "grünen Plus" [[Datei:grünes Plus.png]] wird ein neuer Kontakt erstell
 
 Um einen neuen Kontakt zu erstellen, geben Sie in die Suchfelder den Namen ein. Anschliessend klicken Sie auf das "grüne Plus" [[Datei:grünes Plus.png]] und ergänzen die Kontaktdaten.
 
-'''Wichtig:''' In der ersten Zeile muss angegeben werden, was erfasst wird: Patient, Anwender, Labor, usw.
+**Wichtig:** In der ersten Zeile muss angegeben werden, was erfasst wird: Patient, Anwender, Labor, usw.
 
 [[Datei:Kontakt erfassen.png|512x386px|]]
 
@@ -1096,11 +1096,11 @@ In der Artikel Perspektive im Reiter "Eigenartikel" können mit dem "grünen Plu
 
 Mit Version 3.4 wurden die Eigenartikel konzeptionell aufgetrennt. Es gibt nun, analog zum Artikelstamm, Artikel sowie Produkte. Was ist der Unterschied?
 
-'''Produkt''' 
+**Produkt** 
 Ein Produkt ist die Definition eines Artikels. Bspw. Dafalgan 200 mg. Ein Produkt kann in der Medikations-Historie bzw. der Fixmedikation verwendet werden. Man kann als Produkt
 beispielsweise auch einen ausländischen Artikel erfassen (siehe weitere Ausführung in Artikel).
 
-'''Artikel'''
+**Artikel**
 Ein Artikel ist eine real erhältliche Einheit eines Produktes  mit einer Packungsgröße, einer Anzahl Einheiten etc. Zum Beispiel sind die Packungen Dafalgan 200mg 50Stk. Tabletten oder Dafalgan 200mg 25Stk. Tabletten Artikel. 
 Artikel als solche sind für einen Schweizer Patienten in einer Apotheke oder über den Arzt erhältlich. Für ein Produkt können also mehrere Artikel existieren. Ein einfaches Beispiel sind hierbei Packungen mit gleichem Inhalt, aber unterschiedlicher beinhalteter Stückzahl. 
 Ein Artikel kann ohne ein zugehöriges definitiertes Produkt nicht existieren. Für das o.a. Beispiel mit dem ausländischen Artikel wäre kein Artikel im System anzulegen, da dieses zwar als Produkt referenziert, aber nicht als Artikel verschrieben werden kann (diese konkrete Packung ist ja in der Schweiz nicht erhältlich).
@@ -1117,9 +1117,9 @@ für die Bearbeitung der Eigenartikel sind diese jedoch notwendig.
 
 [[Datei:EigenartikelKonfiguration.png|746x550px]]
 
-'''ACHTUNG''' Wenn Sie auf die Ansicht "Nur Artikel" wechseln, werden alle Einträge, welche nur aus einem Produkt bestehen NICHT angezeigt. Ebenso ist es in dieser Ansicht nicht möglich die Produkte bzw. Artikel zu bearbeiten.
+**ACHTUNG** Wenn Sie auf die Ansicht "Nur Artikel" wechseln, werden alle Einträge, welche nur aus einem Produkt bestehen NICHT angezeigt. Ebenso ist es in dieser Ansicht nicht möglich die Produkte bzw. Artikel zu bearbeiten.
 
-'''Wie erzeuge ich einen gültigen verrechenbaren Eigenartikel?'''
+**Wie erzeuge ich einen gültigen verrechenbaren Eigenartikel?**
 * Erzeugen Sie ein Produkt (grüner Plus-Knopf)
 ** Benennen Sie dieses Produkt. Bspw. ''Omas-Hühnersuppe''
 ** Definieren Sie den Produkt-Typ; in diesem Fall ''Magistralrezeptur''
@@ -1130,7 +1130,7 @@ für die Bearbeitung der Eigenartikel sind diese jedoch notwendig.
 
 Sie können nun den Artikel ''Omas-Hühnersuppe 1 Teller'' als Eigenartikel verrechnen, oder als Medikation verschreiben. Zudem können sie das Produkt ''Omas-Hühnersuppe'' als Medikation verschreiben.
 
-==== Verrechnen von Eigenartikeln ====
+**Verrechnen von Eigenartikeln**
 
 Das Verrechnen von Eigenartikeln läuft wie gewohnt (ist also über Drag-and-Drop oder Doppelklick möglich), wenn als View-Option die "Nur Artikel" Sicht gewählt wurde. 
 Wird die Produkt-inkludierende Sicht gewählt muss berücksichtigt werden, dass Produkte keinen Preis haben, und dadurch NICHT in die Verrechnung gezogen werden können.
@@ -1182,9 +1182,9 @@ Solche Blöcke können nebst vordefinierten Leistungscodes aller installierten C
 
 Beispiel:
 
-'''"k15"''' ist ein Beispiel für einen Block, der üblicherweise als Ganzes verrechnet wird. Dies kann man machen, indem man den Block mit der Maus ins Verrechnungs-Fenster der Konsultation zieht oder wenn man im Konsultationstext den Namen des Blocks, gefolgt von der Makroauslösetaste eingibt. (weiteres zu Makros unter: [https://wiki.elexis.info/Arbeiten_mit_Elexis#neue_Konsultation_er.C3.B6ffnen Konsultation eröffnen])
+**"k15"** ist ein Beispiel für einen Block, der üblicherweise als Ganzes verrechnet wird. Dies kann man machen, indem man den Block mit der Maus ins Verrechnungs-Fenster der Konsultation zieht oder wenn man im Konsultationstext den Namen des Blocks, gefolgt von der Makroauslösetaste eingibt. (weiteres zu Makros unter: [https://wiki.elexis.info/Arbeiten_mit_Elexis#neue_Konsultation_er.C3.B6ffnen Konsultation eröffnen])
 
-'''"Notfallzuschläge"''' wäre ein Beispiel für einen Block, der eher als Zusammenfassung ähnlicher Elemente (als Zeitersparnis beim Heraussuchen) gedacht ist, welche meist einzeln verrechnet werden. Hier zieht man einfach die einzelnen Unterelemente aus dem Block ins Verrechnungs-Fenster.
+**"Notfallzuschläge"** wäre ein Beispiel für einen Block, der eher als Zusammenfassung ähnlicher Elemente (als Zeitersparnis beim Heraussuchen) gedacht ist, welche meist einzeln verrechnet werden. Hier zieht man einfach die einzelnen Unterelemente aus dem Block ins Verrechnungs-Fenster.
 
 
 [[Datei:Blöcke.png|746x550px|]]
@@ -1560,17 +1560,17 @@ Die Filterbedingungen werden strikt von oben nach unten abgearbeitet. Also der a
 ### Rechtsklick Menü
 
 
-* '''Sticker…'''
+* **Sticker…**
 :Sie können dem Patienten so einen Sticker zuweisen oder entfernen. (Weiteres zu Sticker finden Sie hier: [https://wiki.elexis.info/Doc_de#Sticker https://wiki.elexis.info/Doc_de#Sticker])
-* '''Patient löschen'''
+* **Patient löschen**
 :Damit löschen Sie einen Patienten. Ein Patient kann aber nur gelöscht werden, wenn er keinen Fall und keine Konsultationen hat.
-* '''KG exportieren'''
+* **KG exportieren**
 :Falls ein Export-Plugin installiert ist, wird die KG des aktuell markierten Patienten über dieses Plugin exportiert. Falls mehrere Export-Plugins definiert sind, erscheint zunächst eine Dialogbox, mit der sie das gewünschte Ziel bzw. Format auswählen können.
-* '''Patienten-Etikette mit Barcode drucken'''
+* **Patienten-Etikette mit Barcode drucken**
 :Öffnet ein Fenster um Etiketten mit Barcode zu drucken.
-* '''GeräteDatenTräger (GDT)
+* **GeräteDatenTräger (GDT)**
 :Ist das GDT-Plugin installiert können darüber Aufträge an EKG, Röntgen, etc übermittelt werden.
-* '''Eigenschaften'''
+* **Eigenschaften**
 :In diesem Fenster können Adresse und Patientendaten kontrolliert und geändert werden.
 
 ### Patient mit Covercard erfassen
@@ -1610,7 +1610,7 @@ Um die eingetragenen Patientendaten zu ändern, kann mit Doppelklick auf den Pat
 
 Als Alternative kann die Patienten Detail-View verwendet werden.
 
-== Patienten Detail ==
+## Patienten Detail
 
 Im Patienten Detail sind alle Angaben des Patienten ersichtlich. Neben Namen und Adresse werden auch die Diagnosen, persönliche Anamnese, Allergien, Fixmedikation und weiteres angezeigt. Um Änderungen vornehmen zukönnen, muss als erstes der Blattschutz aufgehoben werden.
 
@@ -1640,13 +1640,13 @@ Die View "Fälle" listet alle für den aktuell selektierten Patienten existieren
 * Das Symbol links von der Fallbezeichnung gibt an, ob alle für die Verrechnung des Falles notwendigen Daten vorhanden sind: Wenn es grün ist, ist die Rechnungserstellung möglich, wenn es rot ist, fehlen noch eine oder mehrere Angaben. Welche Angaben mindestens notwendig sind, hängt vom Abrechnungssystem ab. So ist für Fälle, die nach dem KVG abgerechnet werden, die Angabe eines Rechnungsempfängers, eines Versicherers und der Versichertennummer notwendig. Bei Fällen, die nach UVG abgerechnet werden, muss eine Fallnummer vorhanden sein. Bei Privatrechnungen wird mindestens ein Rechnungsempfänger anzugeben sein. (Welche Angaben notwendig sind, kann in den Einstellungen eingerichtet werden. Beschreibung weiter unten.)
 * Klick auf das "Filtersymbol" [[Datei:Filter-Icon.png]] in der Titelzeile der View führt dazu, dass nur noch diejenigen Konsultationen in der Konsultationsliste angezeigt werden, welche zum gerade ausgewählten Fall gehören. Wenn ein anderer Fall angeklickt wird, wird die Liste erneut gefiltert. Erneuter Klick auf das Filter-Symbol schaltet den Filter wieder aus.
 * Rechtsklick auf einen Fall öffnet dessen Kontextmenü. Dieses enthält die folgenden Punkte:
-:* '''Fall löschen'''
+:* **Fall löschen**
 ::Dies ist nur möglich, wenn Sie die dazu notwendigen Rechte haben, und wenn zu diesem Fall keine Konsultationen mehr existieren.
-:* '''Fall bearbeiten'''
+:* **Fall bearbeiten**
 ::Dies öffnet eine weitere View, in der Details zum aktuell ausgewählten Fall eingegeben werden können. (Weitere Details unter "Fall ändern" weiter unten)
-:* '''Fall wieder öffnen'''
+:* **Fall wieder öffnen**
 ::Damit kann man einen bereits geschlossenen Fall wieder öffnen.
-:* '''Rechnung erstellen'''
+:* **Rechnung erstellen**
 ::Hiermit lässt sich über alle unverrechneten Konsultationen des aktuellen Falls und des aktuellen Mandanten (je nach Berechtigung auch mehrere Mandanten) eine Rechnung erstellen. Dies ist eine Abkürzung des normalen Wegs der Rechnungserstellung und eignet sich vor allem für Sofortrechnungen einzelner Konsultationen oder Leistungen.
 
 
@@ -1721,13 +1721,13 @@ In dem grossen Feld kann nun der Konsultationstext eingegeben werden (4).
 Wenn in der Konsultation immer ein gleich bleibendes Schema benutz wird, kann ein Makro dazu verwendet werden. 
 Beispiel: Damit ein Arzt nicht immer zuerst 
 
-''Objektiv:''
+_Objektiv:_
 
-''Subjektiv:''
+_Subjektiv:_
 
-''Beurteilung:''
+_Beurteilung:_
 
-''Procedere:''
+_Procedere:_
 
 schreiben muss kann er ein Makro setzt. Dafür muss er einmalig den gewünschten Text aufschreiben, markieren und mit der rechten Maustaste ''als Makro'' auswählen. Das Makro sollte mit einem kurzen einfachen Namen beschriftet werden. Hier zB. osbp. Wird nun eine neuen Kons eröffnet kann der Arzt nur osbp in das Konsfeld eingeben und anschliessend $ drücken und schon sollte sein ganzer Text erscheinen. 
 
@@ -1957,7 +1957,7 @@ Im Elexis können diverse verschiedene Laborgeräte angeschlossen werden. In der
 * Urisys:
 :[https://wiki.elexis.info/At.medevit.elexis.connect.urisys1100.feature.feature.group https://wiki.elexis.info/At.medevit.elexis.connect.urisys1100.feature.feature.group]
 
-=== Labor Import ===
+### Labor Import
 
 Elexis kann Laborwerte selbstverständlich auch automatisch einlesen. Hierfür dient das Dropdown [[Datei:Dropdown-Icon.png]].
 
@@ -2059,7 +2059,7 @@ Die Medikationsliste ist ein separates Plugin und ab Elexisversion 3.1 erhältli
 
 Eine genaue Anleitung finden Sie separat unter: [https://wiki.elexis.info/Medikamentenliste Medikamentenliste]
 
-== Fixmedikationsliste ==
+## Fixmedikationsliste
 
 In der Fixmedikationsliste sind alle Fix- und Dauermedikationen eines Patienten ersichtlich.
 
@@ -2164,7 +2164,7 @@ Die Anleitung für 3.2 finden Sie unter [https://wiki.elexis.info/Arbeiten_mit_E
 ----
 
 
-''Datei => Einstellungen => Anwender => Pendenzen''
+_Datei => Einstellungen => Anwender => Pendenzen_
 [[Datei:Pendenzgruppen 3.1.png|rechts|400x300px|]]
 
 
@@ -2286,7 +2286,7 @@ In der View „Pendenzen“ kann die gewünschte Pendenz mit Doppelklick geöffn
 
 Durch anwählen von ''Nur fällige'', ''Von mir erstellte'' und ''Fremde'' werden die Pendenzen entsprechend angezeigt.
 
-=== Patient aktivieren ===
+### Patient aktivieren
 
 ----
 
@@ -2296,13 +2296,13 @@ Das heisst man befindet sich danach in dessen KG.
 
 [[Datei:Darstellung Pendenzen ändern 3.1.png|200x120px|]]
 
-== Elexisversion 3.2 ==
+## Elexisversion 3.2
 
 Diese Anleitung bezieht sich auf die Darstellung der Pendenzen, die es ab der Version '''3.2.0''' gibt.
 
 Für 3.0.25 oder 3.1 finden Sie die Anleitung hier: [https://wiki.elexis.info/Arbeiten_mit_Elexis#Elexisversion_3.0.25_und_3.1 Elexisversion 3.0.25 und 3.1]
 
-=== Einstellungen zu den Pendenzen ===
+### Einstellungen zu den Pendenzen
 
 ----
 
@@ -2324,7 +2324,7 @@ Die Pendenzen können in vier Gruppen eingeteilt werden. (1)
 
 Die restlichen Einstellungen sind gleich wie unter Pendenzen 3.0.25 und 3.1
 
-=== Neue Pendenz erstellen ===
+### Neue Pendenz erstellen
 
 ----
 
@@ -2423,7 +2423,7 @@ In der View „Pendenzen“ kann die gewünschte Pendenz mit Doppelklick geöffn
 
 
 
-=== Darstellung der Pendenzen ===
+### Darstellung der Pendenzen
 
 ----
 
@@ -2445,7 +2445,7 @@ Nur fällige, Von mir erstellte und Fremde werden angezeigt sobald sie angewähl
 ::(1)	Zum Beispiel Erinnerungen an Terminvereinbarungen sollen nicht angezeigt werden.
 
 
-=== Patient aktivieren ===
+### Patient aktivieren
 
 ----
 
@@ -2457,14 +2457,14 @@ Das heisst man befindet sich danach in dessen KG.
 
 [[Datei:Patient aktivieren.png|200x260px|]]
 
-= Datenbankverbindung neu einrichten =
+# Datenbankverbindung neu einrichten
 
-Im Elexis können Sie über ''Datei - Verbindung''  eine neue Datenbank hinzufügen.
+Im Elexis können Sie über _Datei - Verbindung_  eine neue Datenbank hinzufügen.
 
 Wenn das aus bestimmten Gründen nicht geht oder Sie die Verbindung komplett löschen wollen, folgen Sie der untenstehenden Anleitung.
 
 
-== Windows ==
+## Windows
 
 Gehen Sie an den Rechner an dem die Datenbankverbindung neu eingerichtet werden soll. Ist der Rechner nicht vor Ort muss per Teamviewer darauf zugegriffen werden.
 
@@ -2501,7 +2501,7 @@ PW: elexis
 
 
 
-== Mac ==
+## Mac
 
 Reset Elexis Preferences on OS X
 
