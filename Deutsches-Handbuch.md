@@ -1629,7 +1629,7 @@ Die darunterstehenden Felder sind alle aufklappbar: Standardmässig ist nur der 
 * Die Felder '''Diagnose, Persönliche Anamnese, Allergien, Risiken''' und '''Bemerkungen''' können direkt beschrieben werden und werden wie gewohnt sofort beim Verlassen gespeichert.
 * Das Feld '''Fixmedikation''' entspricht der View Fixmedikation.
 
-== Fälle ==
+## Fälle
 
 Jede Konsultation braucht einen Fall.
 Ein Fall sammelt alle Konsultationen, die mit einem gemeinsamen Abrechnungssystem erfasst werden. Ein Fall wird normalerweise nur geschlossen, wenn die Krankenkasse sich geändert hat. Ausnahme sind Fälle bei Unfall.
@@ -1650,7 +1650,7 @@ Die View "Fälle" listet alle für den aktuell selektierten Patienten existieren
 ::Hiermit lässt sich über alle unverrechneten Konsultationen des aktuellen Falls und des aktuellen Mandanten (je nach Berechtigung auch mehrere Mandanten) eine Rechnung erstellen. Dies ist eine Abkürzung des normalen Wegs der Rechnungserstellung und eignet sich vor allem für Sofortrechnungen einzelner Konsultationen oder Leistungen.
 
 
-=== Fall eröffnen ===
+### Fall eröffnen
 
 Um einen neuen Fall zu eröffnen, klicken Sie in der Fälle-View auf das grüne Plus.
 
@@ -1673,14 +1673,14 @@ Sobald einmal eine Kons als Rechnung ausgegeben wurde, kann der Fall nicht mehr 
 Blau unterstrichene Schriftzüge öffnen die Adressauswahl.
 Mit Ok wird der Fall bestätigt.
 
-=== Fall ändern ===
+### Fall ändern
 
 Ein Doppelklick auf einen Fall öffnet dessen Details in der View "Fall". Änderungen können solange gemacht werden, bis eine Rechnung erstellt wurde. Anschliessend können nur noch fakultative Felder geändert werden.
 
 [[Datei:View Fall.png]]
 
 
-=== Einstellungen Fälle ===
+### Einstellungen Fälle
 
 In den Einstellungen unter ''Fälle'' können diverse Standards gesetz werden.
 Unter ''Abrechnungssysteme'' werden die erfassten Abrechnungsgesetze angezeigt. Es können weitere Gesetze hinzugefügt oder gelöscht werden. Mit Doppelklick auf ein Gesetz kann unter anderem eingestellt werden, welche Felder in der View "Fall" ausgefüllt werden können. 
@@ -1691,7 +1691,7 @@ Wenn Sie neue Felder hinzufügen, achten Sie sich auf die Rechtschreibung. Ist z
 [[Datei:Abrechnungssystem.png|400x500px|]] [[Datei:Abrechnungssystem definieren.png|350x700px|]]
 
 
-=== Fälle und Kons ===
+### Fälle und Kons
 
 Diese View listet Fälle und dazugehörige Konsultationen (Nur Titel ohne Texte) auf.
 
@@ -1704,10 +1704,10 @@ Um einen neuen Fall zu erstellen, geben Sie einen Titel für diesen Fall ein und
 
 Sie werden festgestellt haben, dass diese View und die vorher besprochene Fälle-View bis zu einem gewissen Punkt gleich sind. Sie können getrennte Views für Fälle und Konsultationen bevorzugen, oder eine View in der beides enthalten ist. In der Regel werden Sie nicht beide Konzepte anwenden, sondern dasjenige, welches Ihnen besser gefällt – Elexis lässt Ihnen die Wahl.
 
-== Konsultation ==
+## Konsultation
 
 
-=== neue Konsultation eröffnen ===
+### neue Konsultation eröffnen
 
 Um eine neue Konsultation zu öffnen, gehen Sie über das grüne Plus (1).
 Das Datum von heute wird angezeigt (2) und der aktuelle Fall (3).
@@ -1753,7 +1753,7 @@ Weitere Funktionen stehen im Menü, welches durch das Symbol [[Datei:Dropdown-Ic
 
 * Über die Funktion "Sticker" können Sie Ihre erfassten Sticker hinzufügen. (Weiteres zu Sticker finden Sie hier: [https://wiki.elexis.info/Doc_de#Sticker https://wiki.elexis.info/Doc_de#Sticker])
 
-=== Verrechnung ===
+### Verrechnung
 
 Die Verrechnung erfolgt entweder über ein Tastaturmakro oder per Maus. Durch Klicken auf Verrechnung öffnet sich die Leistungen-Ansicht.
 
@@ -1769,14 +1769,14 @@ Im untersten Teilfenster schliesslich steht das gesamte Leistungscodesystem in d
 
 Um eine Leistung zu verrechnen, können Sie sie aus irgendeinem der drei Abschnitte ins Verrechnungs-Fenster ziehen, oder auch per Doppelklick anwählen. Manche Plugins können auch einen Optifier(Optimizer/Verifier) beinhalten, welcher Fehler erkennt bzw. Korrekturen anbringen kann. So wird etwa das Tarmed-Plugin einerseits z.B. die doppelte Verrechnung des Codes 00.0010 Konsultation erste 5 Minuten mit einer Fehlermeldung verweigern (Verifier), und andererseits wird es, wenn Sie den Code 00.0030 Konsultation letzte 5 Minuten abrechnen, automatisch auch den Code 00. 0010 dazunehmen, da 00.0030 ja immer mit 00.0010 kombiniert wird (Optimizer). Bei Artikeln, welche bei Direktabgabe auch von diesem Fenster aus verrechnet werden können, wird bei Verrechnung jeweils automatisch auch der Lagerbestand entsprechend nachgeführt.
 
-=== Diagnose eintragen ===
+### Diagnose eintragen
 
 Das Eintragen einer Diagnose funktioniert genau gleich wie das Verrechnen. Klicken Sie auf ''Behandlungsdiagnosen''. 
 Es erscheint ein Fenster mit verschiedenen Reitern. Je nachdem welche Diagnosen Sie verwenden, stehen Ihnen die Reiter zur Verfügung. Sie können zwischen ICD-10, TI-Code (Tessiner-Code), ICPC und Eigendiagnosen wählen. 
 
 Haben Sie die gewünschte Diagnose gefunden können Sie diese mit Doppelklick oder Drap&Drop in das Konsfenster ziehen.
 
-== Konsultationen/Verlauf ==
+## Konsultationen/Verlauf
 
 In der View "Konsultationen" (ab Version 3.2 heisst die View "Verlauf") sind alle bisherigen Konsultationen des aktuell selektierten Patienten, unabhängig vom jeweiligen Fall, aufgelistet. Zu jeder Konsultation wird der Text ohne Formatierungen angezeigt. Das Anwählen eines Konsdatums, öffnet die Kons in der Konsultations-View.
 
@@ -1791,7 +1791,7 @@ Klick auf das Filter-Symbol [[Datei:Filter-Icon.png]] rechts oben öffnet den Fi
 
 [[Datei:Konsultations-Filter.png|611x235px|]]
 
-== Kons nach Datum/ Heute ==
+## Kons nach Datum/ Heute
 
 Die View "Kons nach Datum oder Heute" dient dazu, Konsultationen eines bestimmten Zeitraums darzustellen.
 
@@ -1809,11 +1809,11 @@ Sie können diese View also auch verwenden, um Abends kurz die Konsultationen de
 *Im "Dropdow-Menü" [[Datei:Dropdown-Icon.png]] finden Sie die Option "Liste drucken". Dadurch öffnet sich ein Fenster mit einer Tabelle, welche die angezeigten Konsultationen auflistet und ausdrucken lässt.
 * Für detailliertere Statistiken können Sie ebenfalls im Dropdown-Menü die Option "Statistik" auswählen. Dies liefert eine Datei im CSV- Format, die mit anderen Programmen wie OpenOffice.org calc oder Microsoft Excel eingelesen und statistisch aufbereitet werden kann. Diese Datei enthält alle abgerechneten Positionen mit Häufigkeit, Kosten und Umsatz.
 
-== Rezept ==
+## Rezept
 
 In der "Rezept"-View haben Sie alle, bisher ausgestellten Rezepte, auf einen Blick.
 
-=== Rezept erstellen ===
+### Rezept erstellen
 
 Über das "grüne +" [[Datei:grünes Plus.png]] wird ein neues Datum in der Liste notiert.
 
@@ -1826,7 +1826,7 @@ Um das Rezept zu drucken, muss es über das Datum markiert werden und dann das D
 
 Es öffnet sich das Rezept um nochmals alles zu kontrollieren. Erneutes Auswählen des Drucker-Symbols, druckt das Rezept.
 
-=== Rezept ändern/löschen ===
+### Rezept ändern/löschen
 
 Um das Rezept zu ändern, kann eifach das Datum erneut angewählt werden und die Anpassungen an den Medis vorgenommen werden.
 
@@ -1835,7 +1835,7 @@ Soll es nochmals gedruckt werden, erscheint eine Rückfrage: ''"Wollen Sie diese
 
 Mit dem "roten X" [[Datei:rotes X.png]] kann das Rezept gelöscht werden.
 
-=== Plugins für Rezeptübermittlung ===
+### Plugins für Rezeptübermittlung
 
 Es gibt folgende Plugins für die direkte Rezeptübermittlung mit Wiki-Seite:
 
@@ -1845,12 +1845,12 @@ Es gibt folgende Plugins für die direkte Rezeptübermittlung mit Wiki-Seite:
 * Rezeptübermittlung an Pharmapool
 :[https://wiki.elexis.info/Com.actavis.medidirect.feature.feature.group https://wiki.elexis.info/Com.actavis.medidirect.feature.feature.group]
 
-== AUF ==
+## AUF
 
 In der View "AUF" werden alle bisher ausgestellten Arbeitsunfähigkeitszeugnisse dargestellt.
 
 
-=== neues AUF erstellen ===
+### neues AUF erstellen
 
 Um ein neues AUF zu erstellen, klicken Sie auf das grüne Plus. [[Datei:grünes Plus.png]]
 
@@ -1869,13 +1869,13 @@ Um das Arbeitsunfähigkeitszeugnis drucken zu können, klicken Sie auf das Druck
 
 Es öffnet sich das AUF um alle ausgefüllten Angaben nochmals kontrollieren zu können. Ist alles korrekt, kann das AUF mit erneutem Klicken auf den Drucker, ausgedruckt werden.
 
-=== AUF ändern/ löschen ===
+### AUF ändern/ löschen
 
 Änderungen können durch Doppelklick auf das gewünschte AUF vorgenommen werden.
 
 Um ein AUF löschen zu können, muss dieses markiert und anschliessend mit dem "roten X" [[Datei:rotes X.png]] gelöscht werden.
 
-== Labor ==
+## Labor
 
 In der Labor-View werden sowohl interne als auch externe Laborbefunde, sowohl automatisch eingelesene als auch manuell eigegebene Befunde in derselben Sicht angezeigt.
 
@@ -1898,7 +1898,7 @@ Je nach Geräteanbindungen und Plugins erscheinen oben in der Leiste mehr oder w
 * Im Rechtsklickmenü können Sie auch den Wert editieren oder ganz löschen.
 
 
-=== Verordnungen ===
+### Verordnungen
 
 In den Verordnungen sehen Sie alle offenen und erledigten Verordnungen und wie die Werte übermittelt wurden, durch manuelle Eingabe oder Import.
 (Ab Elexisversion 3.2 werden die erledigten Verordnungen nicht mehr automatisch angezeigt um die Performence zu verbessern. Sie können aber manuell angezeigt werden.)
@@ -1920,7 +1920,7 @@ Mit ok werden die Parameter der Liste hinzugefügt. Um einen Wert manuell einzug
 
 Mit Rechtsklick können Sie die Verordnung entfernen.
 
-=== Geräteanbindungen ===
+### Geräteanbindungen
 
 Im Elexis können diverse verschiedene Laborgeräte angeschlossen werden. In der nachfolgenden Liste finden Sie die Geräte und die dazugehörigen Wiki-Seiten (wenn vorhanden):
 
@@ -1996,7 +1996,7 @@ Hier eine Auflistung der Laboranbindungen in Elexis mit den dazugehörigen Wiki-
 :[https://wiki.elexis.info/Ch.elexis.laborimport_unilabs_mittelland.feature.feature.group https://wiki.elexis.info/Ch.elexis.laborimport_unilabs_mittelland.feature.feature.group]
 * Viollier
 
-== Labor (Roche) ==
+## Labor (Roche)
 
 Die Funktionen des Laborblatt Roche sind im Prizip gleich wie das normale Laborblatt. Die Darstellung ist etwas anders und einzelne Funktionen fallen weg oder sind zusätzlich vorhanden.
 
@@ -2024,15 +2024,15 @@ Je nach Geräteanbindungen und Plugins erscheinen oben in der Leiste mehr oder w
 * Im Rechtsklickmenü können Sie auch den Wert editieren oder ganz löschen.
 * Und nach einzelnen Daten filtern.
 
-=== Verordnung ===
+### Verordnung
 
 Die Verodnung funktioniert genau gleich wie im normalen Laborblatt.
 
-=== Einstellungen ===
+### Einstellungen
 
 In den Einstellungen unter ''Laborwerte - Roche Laborblatt'' können Sie diverse Funktionen einstellen.
 
-== Labor neu ==
+## Labor neu
 
 Diese View dient dazu, alle Laborwerte anzuzeigen, welche noch nicht als gesehen markiert worden sind, und erlaubt es auch gleich, sie als gesehen zu markieren.
 
@@ -2047,7 +2047,7 @@ Diese View dient dazu, alle Laborwerte anzuzeigen, welche noch nicht als gesehen
 * Werte die älter als 96 Stunden sind, werden automatisch aus der Liste entfernt. 
 * Wenn man einen Eintrag markiert wird das Laborblatt des betreffenden Patienten aktiviert (sofern eine Labor-View geöffnet ist).
 
-== Medikationsliste ==
+## Medikationsliste
 
 
 Die Medikationsliste zeigt die aktuelle Medikation des Patienten mit Fixmedikation, Reservemedikation und Symptomatika (Grippemittel etc). Symptomatika  werden 30 Tage nach Verordnung automatisch aus der Liste entfernt. <br />
@@ -2074,19 +2074,19 @@ In der Fixmedikationsliste sind alle Fix- und Dauermedikationen eines Patienten 
 * Mit dem "Pillen-Symbol" [[Datei:Medikamenteninteraktions-Icon.png]] (nur vorhanden wenn Plugin abonniert) können Sie die Medikationen auf Interaktionen testen. (Mehr zum Plugin hier: [https://wiki.elexis.info/At.medevit.elexis.epha.interactions https://wiki.elexis.info/At.medevit.elexis.epha.interactions])
 * Mit dem "Swissmedic-Symbol" [[Datei:Swissmedic-Icon.png]] (nur vorhanden wenn Plugin abonniert) gelangen Sie auf die Swissmedic-Seite. (Mehr zu Swissmedic hier: [https://wiki.elexis.info/At.medevit.elexis.swissmedic https://wiki.elexis.info/At.medevit.elexis.swissmedic] oder hier: [https://wiki.elexis.info/At.medevit.elexis.decision.feature.feature.group https://wiki.elexis.info/At.medevit.elexis.decision.feature.feature.group])
 
-== Impfliste (F.Marty) ==
+## Impfliste (F.Marty)
 
 Mit dem Impfplan-Plugin können Impfungen eines Patienten eingetragen und nachgetragen werden. Die Darstellung der Impfliste orientiert sich dabei am schweizerischen Impfplan 2013 und kann bei Bedarf ausgedruckt werden.
 
 Eine genaue Anleitung zu der Impfliste von F. Marty finden Sie im nachfolgenden Link: [https://wiki.elexis.info/At.medevit.elexis.impfplan.feature.feature.group https://wiki.elexis.info/At.medevit.elexis.impfplan.feature.feature.group]
 
-== Impfplan (G.Weirich) ==
+## Impfplan (G.Weirich)
 
 Dieses Plugin erfasst Impfungen, erinnert an Impfungen und lässt Impfdaten ausdrucken.
 
 Eine genaue Anleitung finden Sie hier: [https://wiki.elexis.info/Ch.elexis.impfplan https://wiki.elexis.info/Ch.elexis.impfplan]
 
-== Omnivore ==
+## Omnivore
 
 Das ''Omnivore'' dient dazu, beliebige Dokumente und Dateien einem Patienten zuzuordnen. ''Omnivore direct'' ist eine Weiterentwicklung des Omnivore-Plugins.
 
@@ -2094,11 +2094,11 @@ In folgendem Link finden Sie eine Anleitung für das Omnivore direct. Abgesehen 
 
 Diese Anleitung stammt von einer älteren Elexisversion. Der Unterschied zu den neueren Elexisversionen sind vor allem die Symbole. z.b das grüne Plus war früher ein roter Stern. Ansonsten können Sie die Anleitung problemlos verwenden. [https://wiki.elexis.info/Ch.elexis.omnivoredirect.feature.feature.group https://wiki.elexis.info/Ch.elexis.omnivoredirect.feature.feature.group]
 
-= Perzentilen V2 =
+# Perzentilen V2
 
 In der Perspektive "Perzentilen" können Sie Daten erfassen wie Gewicht, Grösse, etc. Sie können ein echeckliste ausfüllen und Sie sehen die Perzentilenkurven der Patienten.
 
-=== Erfassung ===
+### Erfassung
 
 In der View "Perzentilen V2 Erfassung" sehen Sie das Alter des Patienten. Weiter können Sie die Grösse der Mutter und des Vaters des Kindes eintragen. 
 
@@ -2109,7 +2109,7 @@ Mit dem "grünen Plus" [[Datei:grünes Plus.png]] können Sie neue Messwerte ein
 
 [[Datei:neue Perzentilendaten.png|300x300px|]]
 
-=== Checkliste ===
+### Checkliste
 
 [[Datei:Perzentilen Checkliste.png|220x550px|rechts]]
 
@@ -2130,7 +2130,7 @@ Weiter können Sie im Rechtsklick-Menü:
 
 Im "Dropdown" [[Datei:Dropdown-Icon.png]] können Sie auch noch eine CSV-Datei importieren.
 
-=== Perzentilenkurven ===
+### Perzentilenkurven
 
 Auf der rechten Seite sehen Sie die Perzentilen-Kurven anhand der eingetragenen Messwerten.
 
@@ -2141,7 +2141,7 @@ Mit den "Männchen-Symbolen" oben rechts können Sie die Kurven für 0-60 Monate
 
 Um die Grafiken zu drucken klicken Sie auf das "Drucker-Symbol" [[Datei:Drucker-Icon.png]]. Mit dem Symbol daneben können Sie die Grafik auch als png-Datei exportieren.
 
-= Reminder/Pendenzen =
+# Reminder/Pendenzen
 
 Die Nutzung ist sehr vielfältig:
 Zum Beispiel: zu erledigende Terminaufgebote, Erinnerungen an ein Telefonat, wichtige Hinweise bei der Terminvergabe (immer 30min einschreiben), usw.
@@ -2153,13 +2153,13 @@ In den Pendenzen können diverse Erinnerungen in der KG des Patienten eingericht
 
 Diese Anleitung finden Sie auch separat unter: [https://wiki.elexis.info/Pendenzen_im_Elexis Pendenzen im Elexis]
 
-== Elexisversion 3.0.25 und 3.1 ==
+## Elexisversion 3.0.25 und 3.1
 
 Diese Anleitung bezieht sich auf die Darstellung der Pendenzen, die es in '''3.0.25''' und '''3.1''' gibt.
 
 Die Anleitung für 3.2 finden Sie unter [https://wiki.elexis.info/Arbeiten_mit_Elexis#Elexisversion_3.2 Elexisversion 3.2].
 
-=== Einstellungen zu den Pendenzen ===
+### Einstellungen zu den Pendenzen
 
 ----
 
@@ -2212,7 +2212,7 @@ Mit den Pfeilen (2) können die Label hinzugefügt oder entfernt werden.
 
 *Name, Vorname, PatientNr.:[[Datei:Pendenz Name Vorname Nr.png]]
 
-=== Neue Pendenz erstellen ===
+### Neue Pendenz erstellen
 
 ----
 
@@ -2266,7 +2266,7 @@ Es können auch Erinnerungen für die Ärzte und MPAs eingetragen werden die nic
 
 Mit „OK“ wird die Pendenz gespeichert.
 
-=== Pendenz öffnen ===
+### Pendenz öffnen
 
 ----
 
@@ -2276,7 +2276,7 @@ In der View „Pendenzen“ kann die gewünschte Pendenz mit Doppelklick geöffn
 
 [[Datei:Pendenz öffnen 3.1.png|500x300px|]]
 
-=== Darstellung Pendenzen ===
+### Darstellung Pendenzen
 
 ----
 
