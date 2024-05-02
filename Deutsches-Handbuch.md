@@ -59,20 +59,23 @@ Das Folgende beschreibt die Basis-Menüpunkte.
 
 ## Funktionen Perspektive
 
+
 (1) Die Perspektiven können über verschiedene Wege geöffnet werden. Die Standardperspektiven
 sind unterhalb der Menüleiste ersichtlich.
 
 (2) Zusätzlich kann eine Leiste mit den Namen der Perspektiven eingeblendet werden. (Das kann in den Einstellungen unter ''Anwender - Startleiste'' eingestellt werden.)
 
-(3) Neben den Perspektiven-Icons wird der aktuell angewählte Mandant angezeigt. Rezepte, AUF, ect. werden über diesen Arzt ausgestellt.
+(3) Neben den Perspektiven-Icons wird der aktuell angewählte Mandant an
 
-![Menüleiste](https://github.com/elexis/elexis.github.io/assets/1553397/c08c95a9-1280-4adf-9e4c-ece9216f2541)
+gezeigt. Rezepte, AUF, ect. werden über diesen Arzt ausgestellt.
+
+![Menüleiste](https://github.com/elexis/elexis.github.io/assets/1553397/703e5017-a4b6-4ccf-b0a5-da10779c5c5e)
 
 Über den Menüpunkt Fenster können die Perspektiven geladen und gespeichert werden.
 
+![Fenster](https://github.com/elexis/elexis.github.io/assets/1553397/023b4a71-88f4-4c0e-b4a5-8a92a2f58695)
 
-[[Datei:Fenster.png]] [[Datei:Fenster Perspektive.png]]
-
+![Fenster_Perspektive](https://github.com/elexis/elexis.github.io/assets/1553397/00f4dcbd-d2f7-4922-960a-0b8891b5ec76)
 
 Im Folgenden sind die einzelnen Funktionen kurz erklärt:
 
