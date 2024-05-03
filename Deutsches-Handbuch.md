@@ -303,11 +303,14 @@ Um den Tagesplan auszudrucken, steht Ihnen neben der Schnelldruck-Schaltfläche 
 Zu guter letzt lassen sich, über den Menüpunkt "Patienten-Termine drucken" die anstehenden Termine eines einzelnen Patienten als Terminkarte oder Terminübersicht ausdrucken. Die dafür benötigte Systemvorlage heisst "Terminkarte".
 
 
-Mit diesem Symbol [[Datei:Tagesliste mit Barcode-Icon.png]] kann eine Tagesliste gedruckt werden mit den zugehörigen Barcodes.
+Mit diesem Symbol
+![Tagesliste_mit_Barcode-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/bf86b727-d23a-4113-a592-825669a06f30)
+ kann eine Tagesliste gedruckt werden mit den zugehörigen Barcodes.
 
 ![Tagesliste_mit_Barcode](https://github.com/elexis/elexis.github.io/assets/1553397/bae4e88d-73ed-4ad5-b5d2-70b267e08495)
 
-In den Agenden können auch Serientermine erstellt werden. Mit dem Serientermin-Symbol [[Datei:Serientermine-Icon.png]] können die Einstellungen der Serientermine vorgenommen werden.
+In den Agenden können auch Serientermine erstellt werden. Mit dem Serientermin-Symbol ![Serientermine-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/0450e1bd-fdfa-4c9c-be0c-959be6db6e98)
+ können die Einstellungen der Serientermine vorgenommen werden.
 
 ![Serientermine](https://github.com/elexis/elexis.github.io/assets/1553397/f1d9777f-1e13-447c-84f5-e407bf7ab9f0)
 
@@ -323,7 +326,7 @@ Es sind alle Termine des angewählten Agendabereichs aufgeführt und können sch
 
 Zusätzlich ist ein Kalender aufgeführt, über den das Datum schnell gewechselt werden kann. Das Menü bietet Ihnen die gleichen Funktionen wie in der View ‚Agenda‘. 
 
-Beachten Sie, wenn Sie beide Views gleichzeitig geöffnet haben, so verhält sich die Anzeige datumsmässig '''nicht''' parallel.
+Beachten Sie, wenn Sie beide Views gleichzeitig geöffnet haben, so verhält sich die Anzeige datumsmässig **nicht** parallel.
 
 ### View Parallelanzeige
 
@@ -331,7 +334,7 @@ Die View Parallelanzeige bietet bei mehreren Agendabereichen schnellen Überblic
 
 ![View_Parallelanzeige](https://github.com/elexis/elexis.github.io/assets/1553397/87b07325-0be3-458d-8822-3e2fb3d1e8a7)
 
-Die Angabe, welche Bereiche in der Parallelanzeige zu sehen sind, erfolgt über das Symbol [[Datei:Agenda Bereichauswahl-Icon.png]].
+Die Angabe, welche Bereiche in der Parallelanzeige zu sehen sind, erfolgt über das Symbol ![Agenda_Bereichauswahl-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/80c69faa-ac61-456b-92a9-a4d8117dbbc6)
 Treffen Sie im zugehörigen Fenster Ihre Wahl der anzuzeigenden Bereiche.
 
 ![Parallelanzeige_Bereiche](https://github.com/elexis/elexis.github.io/assets/1553397/98197ae8-c527-4e20-9a4d-d6e9b4083dcb)
@@ -401,19 +404,13 @@ Durch Klicken auf das "Lineal" lässt sich der Zeitraster für die Definition de
 
 5min: ![Terminzeitraster_5min](https://github.com/elexis/elexis.github.io/assets/1553397/5ddcb3af-dfb7-4a81-b4de-a566541e18cb)
 
-
-
-
 2. Falls Sie bereits bei der Erstellung des Termines einen Patienten gewählt haben, wird dieser in den neuen Termin übernommen. Sie können den Termin jedem beliebigen Kontakt zuordnen oder auch bloss einen Freitext erfassen (wenn Sie z.B. den Namen des Patienten nicht genau verstanden haben).
-
-
 
 3. Wählen Sie einen Termintyp und Status.
 
 4. Geben Sie einen Grund ein.
 
 Aufgrund der Einstellungen zu Termintyp und-status wird der festgelegte Termin auch entsprechend farblich markiert. Bei Bedarf kann der Termin auch einem anderen Bereich zugeordnet werden.
-
 
 Über die Schaltfläche "Einsetzten" wird der Termin in der Agenda eingetragen und Sie können bei Bedarf weitere Termine erfassen. 
 
@@ -423,9 +420,7 @@ Aufgrund der Einstellungen zu Termintyp und-status wird der festgelegte Termin a
 
 Um einen Termin zu ändern oder zu löschen, verwenden Sie das Kontextmenü. Klicken Sie mit der rechten Maustaste auf den Termin und nehmen Sie die gewünschte Änderung vor. Sie können den Termin auch durch Doppelklick öffnen.
 
-[[Datei:Termin Rechtemausmenü.png|300x100px|]]
-
-
+![Termin_Rechtemausmenü](https://github.com/elexis/elexis.github.io/assets/1553397/8770ddba-5152-4309-8bc4-9e09e813ca9d)
 
 Sie können per Mausklick den Status, eine Verkürzung oder Verlängerung beeinflussen. Ebenfalls lässt sich ein Termin mit einem Klick löschen.
 
@@ -435,15 +430,12 @@ Sie können per Mausklick den Status, eine Verkürzung oder Verlängerung beeinf
 
 In der Abo Mangagement Perspektive gibt es voreingestellt 3 Views.
 
-
 Account = Lizenzangaben
 
 Rechnugen = Übersicht der Abonnementsrechnungen
 
 Service Abo = Pluginliste
-
-[[Datei:Abomanagement Perspektive.png|1000x300px|]]
-
+![Abomanagement_Perspektive](https://github.com/elexis/elexis.github.io/assets/1553397/eb04787f-bb72-42de-9b1a-aceed469a350)
 
 ## View Account
 In der View "Account" finden Sie die Angaben zu Ihrer Lizenz und die Unternehmensdaten.
