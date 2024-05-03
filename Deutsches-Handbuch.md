@@ -218,7 +218,7 @@ Falls Sie einen Label-Printer für den Druck von Terminkarten einsetzen, wählen
 ![800px-Einstellungen_Agenda](https://github.com/elexis/elexis.github.io/assets/1553397/782e6b1b-69a4-4c4a-905c-7dd544185f44)
 
 
-Über die "Tageseinteilung" wird eingestellt, welche Zeiträume für jeden Wochentag standardmässig für die einzelnen Agendabereiche '''nicht''' planbar sind, was nachträglich separat pro Tag wieder geändert werden kann. Diese Zeiträume werden später mit dem Termintyp „gesperrt“ bezeichnet.
+Über die "Tageseinteilung" wird eingestellt, welche Zeiträume für jeden Wochentag standardmässig für die einzelnen Agendabereiche **nicht** planbar sind, was nachträglich separat pro Tag wieder geändert werden kann. Diese Zeiträume werden später mit dem Termintyp „gesperrt“ bezeichnet.
 
 ![Agenda_Tageseinteilung](https://github.com/elexis/elexis.github.io/assets/1553397/9aa86927-ef56-491d-ba77-52eb0883caf1)
 
@@ -232,31 +232,24 @@ Falls Sie einen Label-Printer für den Druck von Terminkarten einsetzen, wählen
 
 Die Darstellung der Agenda, insbesondere die Farben- und Icon-Wahl ist anwenderspezifisch und lässt sich für jeden Anwender unterschiedlich definieren. In der Rubrik „Agenda“ wählen Sie unter "Agenda-Ansicht" ob in der ersten Zeile eines Termineintrages in der kompakten Agenda der Grund angezeigt werden soll. Und ob die Spaltenbreite in der AgendaGross gespeichert werden sollen.
 
-[[Datei:Agenda-Ansicht.png|736x179px|]]
-
-
+![800px-Agenda-Ansicht](https://github.com/elexis/elexis.github.io/assets/1553397/4d8bee9d-8ea7-4711-bef3-fb54fdb71f3e)
 
 Die Farbeinstellungen für die Agenda werden im Bereich "Agenda-Farben" vorgenommen.
 
-[[Datei:1_Agendafarben.png|762x220px|]]
-
-
+![1_Agendafarben](https://github.com/elexis/elexis.github.io/assets/1553397/5e3a8a7f-753c-4bc0-a246-8added869adf)
 
 Durch einen Doppelklick auf einen Termintypen oder einen Terminstatus, öffnet sich das Fenster mit der Farbpalette. Sie können eine bereits vorhandene Grundfarbe wählen oder auch eigene Farben definieren. Legen Sie für den Termintyp „gesperrt“ eine dunkle Farbe fest, somit wird die
 Schrift in der jeweiligen Agenda-Ansicht umgekehrt angezeigt.
 
-[[Datei:Agenda-Farbpalette.png|214x313px|]]
-
-
+![Agenda-Farbpalette](https://github.com/elexis/elexis.github.io/assets/1553397/4df74777-3186-4a60-89df-db44eed4b321)
 
 In den Einstellungen "Agenda-Icons" können für die View Agenda, Icons zu den betreffenden Termingründen hinzugefügt werden, die dann in der View angezeigt werden.
 
-[[Datei:Agenda-Icons.png|532x323px|]]
+![Agenda-Icons](https://github.com/elexis/elexis.github.io/assets/1553397/fa6c8430-fe88-492d-a160-52b7b6f79fb8)
 
 ## Agenda Views
 
 Elexis besitzt 5 Views, welche mit der Agenda zusammenhängen. Wie bereits beschrieben,können Sie sich die einzelnen Views anzeigen.
-
 
 Agenda – meist für Ärzte (nur ein Bereich wird angezeigt)
 
@@ -268,56 +261,41 @@ Wochenanzeige – grafische Übersicht eines Bereiches über eine Woche
 
 Termine – zukünftige und vergangene Termine des aktuell gewählten Patienten 
 
-
 WICHTIG: In Elexis ist immer ein Patient angewählt. Alle Views aktualisieren sich auf diesen Patienten. Bei der Terminvergabe bedeutet das, dass Sie den Termin im Regelfall für den aktuell gewählten Patienten vergeben. 
-
 
 ### View Agenda
 
 Diese View ist für Ärzte gedacht. Sie ist klein und lässt sich problemlos in einer Perspektive unterbringen.
 
-[[Datei:View Agenda.png|269x434px|]]
-
-
+![View_Agenda](https://github.com/elexis/elexis.github.io/assets/1553397/6164f156-70ce-4f8b-a7d3-7bc14573c19b)
 
 Standardmässig wird Ihnen der aktuelle Tag der Agenda angezeigt. Über die Datums-Schaltfläche öffnet sich ein Kalender-Fenster, in welchem Sie den anzuzeigenden Tag wählen können. Mit den Schaltflächen '''"<"''' und '''">"''' wechseln Sie in der Ansicht tageweise vor, bzw. zurück.
 
-[[Datei:View Agenda Datum.png|225x286px|]]
+![View_Agenda_Datum](https://github.com/elexis/elexis.github.io/assets/1553397/c1e9d55f-abb6-491b-99d2-3f25cc96bb01)
 
+Über die Schaltfläche [[Datei:Heutiger-Tag-Icon.png]] gelangen Sie mit einem Klick sofort zurück zum aktuellen Tag. Um einen Tagesplan der Agenda auszudrucken wählen Sie das Druckersymbol [[Datei:Drucker-Icon.png]]. Weitere Funktionen stehen im Menü, welches durch das Symbol 
+![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/d8acbc1f-b13b-43d6-80f1-867621699ad2)
 
-
-Über die Schaltfläche [[Datei:Heutiger-Tag-Icon.png]] gelangen Sie mit einem Klick sofort zurück zum aktuellen Tag. Um einen Tagesplan der Agenda auszudrucken wählen Sie das Druckersymbol [[Datei:Drucker-Icon.png]]. Weitere Funktionen stehen im Menü, welches durch das Symbol [[Datei:Dropdown-Icon.png]] gekennzeichnet ist, zur Verfügung.
-
-[[Datei:Dropdown Agenda View.png|232x147px|]]
-
+![Dropdown_Agenda_View](https://github.com/elexis/elexis.github.io/assets/1553397/15e0027c-a581-408b-ad30-d506f99d07c3)
 
 Über den ersten Punkt wählen Sie den anzuzeigenden Bereich (bspw. Arzt, MPA, SP1, SP2, Notfall,
 o.ä.).
 
-[[Datei:Agenda Dropdown Bereich.png|379x154px|]]
-
-
+![Agenda_Dropdown_Bereich](https://github.com/elexis/elexis.github.io/assets/1553397/759dc3ef-36f0-4da9-bf16-d78b26712df0)
 
 Im zweiten Punkt definieren Sie für den gewählten Tag, die von der Vorgabe abweichenden Tagesgrenzen.
 
-[[Datei:Agenda Tagesgrenzen.png|612x287px|]]
-
-
+![Agenda_Tagesgrenzen](https://github.com/elexis/elexis.github.io/assets/1553397/16eeca1d-0b98-4a4b-8573-693186b0c155)
 
 Durch wählen des Menüpunktes "Neues Fenster" öffnet sich die View ‚Agenda‘ ein weiteres mal.
 
-
 Um die Termine eines Bereiches in eine andere Anwendung zu übergeben oder weiter zu verarbeiten, lassen sich diese über den Punkt "Agenda exportieren" an einem frei wählbaren Ort speichern.
 
-[[Datei:Agenda exportieren.png|612x287px|]]
-
-
+![Agenda_exportieren](https://github.com/elexis/elexis.github.io/assets/1553397/a4c192af-0998-41bb-91f7-90b2abe6762e)
 
 Auch der umgekehrte Weg, den Import von Terminen, lässt sich bewerkstelligen. Sie können Informationen aus einer iCal-Datei in Elexis übernehmen.
 
-[[Datei:Agenda Termine importieren.png|612x287px|]]
-
-
+![Agenda_Termine_importieren](https://github.com/elexis/elexis.github.io/assets/1553397/5106d20d-ca30-4f36-abc2-72d81b8c8e02)
 
 Um den Tagesplan auszudrucken, steht Ihnen neben der Schnelldruck-Schaltfläche auch der Menüpunkt "Tagesliste drucken" zur Verfügung.
 
@@ -327,87 +305,70 @@ Zu guter letzt lassen sich, über den Menüpunkt "Patienten-Termine drucken" die
 
 Mit diesem Symbol [[Datei:Tagesliste mit Barcode-Icon.png]] kann eine Tagesliste gedruckt werden mit den zugehörigen Barcodes.
 
-[[Datei:Tagesliste mit Barcode.png]]
-
+![Tagesliste_mit_Barcode](https://github.com/elexis/elexis.github.io/assets/1553397/bae4e88d-73ed-4ad5-b5d2-70b267e08495)
 
 In den Agenden können auch Serientermine erstellt werden. Mit dem Serientermin-Symbol [[Datei:Serientermine-Icon.png]] können die Einstellungen der Serientermine vorgenommen werden.
 
-
-[[Datei:Serientermine.png|512x431px|]]
+![Serientermine](https://github.com/elexis/elexis.github.io/assets/1553397/f1d9777f-1e13-447c-84f5-e407bf7ab9f0)
 
 ### View Agenda Gross
 
 Falls Sie z.B. beim Empfangsrechner eine Agenda-Ansicht bevorzugen, die mehr Informationen auf einen Blick liefert, verwenden Sie die View ‚Agenda gross‘. Diese View dient zur Terminvergabe und/oder Statusänderung.
 
-[[Datei:View AgendaGross.png|1350x231px|]]
-
-
+![View_AgendaGross](https://github.com/elexis/elexis.github.io/assets/1553397/cacb2ee0-88b5-41f8-9049-24a7e1cdfadb)
 
 Es sind alle Termine des angewählten Agendabereichs aufgeführt und können schnell gewechselt werden.
 
-[[Datei:AgendaGross Bereiche.png|1420x58px|]]
-
-
+![AgendaGross_Bereiche](https://github.com/elexis/elexis.github.io/assets/1553397/c3ab4e60-14b0-4af1-ab43-47022dec2cf6)
 
 Zusätzlich ist ein Kalender aufgeführt, über den das Datum schnell gewechselt werden kann. Das Menü bietet Ihnen die gleichen Funktionen wie in der View ‚Agenda‘. 
 
 Beachten Sie, wenn Sie beide Views gleichzeitig geöffnet haben, so verhält sich die Anzeige datumsmässig '''nicht''' parallel.
 
-
 ### View Parallelanzeige
 
 Die View Parallelanzeige bietet bei mehreren Agendabereichen schnellen Überblick über die einzelnen Termine der verschiedenen Bereiche.
 
-[[Datei:View Parallelanzeige.png|1000x433px|]]
-
-
+![View_Parallelanzeige](https://github.com/elexis/elexis.github.io/assets/1553397/87b07325-0be3-458d-8822-3e2fb3d1e8a7)
 
 Die Angabe, welche Bereiche in der Parallelanzeige zu sehen sind, erfolgt über das Symbol [[Datei:Agenda Bereichauswahl-Icon.png]].
 Treffen Sie im zugehörigen Fenster Ihre Wahl der anzuzeigenden Bereiche.
 
-[[Datei:Parallelanzeige Bereiche.png|612x287px|]]
-
-
+![Parallelanzeige_Bereiche](https://github.com/elexis/elexis.github.io/assets/1553397/98197ae8-c527-4e20-9a4d-d6e9b4083dcb)
 
 Die Wahl des anzuzeigenden Tages erfolgt analog der Möglichkeit in der View ‚Agenda‘ über die einzelnen Schaltflächen rechts oben im Fenster.
 
-[[Datei:View Agenda Datum.png|225x286px|]]
-
-
+![View_Agenda_Datum](https://github.com/elexis/elexis.github.io/assets/1553397/38df9fe2-7e22-4f40-883e-0884c349ee11)
 
 Zudem können Sie das Raster der Anzeige nach Ihren Bedürfnissen einstellen. Klicken Sie dazu auf die Lupe und wählen Sie den Zoomfaktor.
 
-[[Datei:Parallelanzeige Zoom.png]]
-
-
+![Parallelanzeige_Zoom](https://github.com/elexis/elexis.github.io/assets/1553397/56bd0874-f34b-4d6e-a9a7-c2d1d1ff5b88)
 
 Das Menü bietet Ihnen die gleichen Funktionen wie in der View ‚Agenda‘. 
 
-Beachten Sie, wenn Sie beide Views gleichzeitig geöffnet haben, so verhält sich die Anzeige datumsmässig '''nicht''' parallel.
+Beachten Sie, wenn Sie beide Views gleichzeitig geöffnet haben, so verhält sich die Anzeige datumsmässig **nicht** parallel.
 
 ### View Wochenanzeige
 
 Diese View zeigt die Wochenübersicht für den aktuellen Mandanten. Daraus sind freie Zeitfenster für die Terminvergabe am schnellsten ersichtlich.
 
-[[Datei:View Wochenanzeige.png|950x500px|]]
-
-
+![View_Wochenanzeige](https://github.com/elexis/elexis.github.io/assets/1553397/733f45d1-1ddb-4697-8191-c2aea3de3bcf)
 
 Die Wahl der anzuzeigenden Wochentage erfolgt über die Schaltfläche [[Datei:Agenda Bereichauswahl-Icon.png]].
 
-[[Datei:Wochenanzeige Tage.png|612x287px|]]
+![Wochenanzeige_Tage](https://github.com/elexis/elexis.github.io/assets/1553397/5061a8b0-47ec-4b28-9b13-e3716c37a68e)
 
 ### View Termine
 
 Diese View zeigt einen kurzen Überblick über die bereits eingetragenen und noch ausstehenden Termine eines Patienten. Hieraus ist schnell ersichtlich, wann der Patient den nächsten Termin hat.
 
-[[Datei:View Termine.png|303x299px|]]
+![View_Termine](https://github.com/elexis/elexis.github.io/assets/1553397/64f51118-1a77-4bca-bd2a-eb1f6c7c5836)
 
+In der Termin View können auch Serientermine erstellt werden 
+![Serientermine-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/9e6a54bd-4f2d-44a0-8b8d-1f7b38a17e24)
+. 
 
-
-In der Termin View können auch Serientermine erstellt werden [[Datei:Serientermine-Icon.png]]. 
-
-Mit den Sortierungs-Butoon [[Datei:Termin-Sortierungs-Icon.png]] kann die Terminliste auf- oder absteigend sortiert werden.
+Mit den Sortierungs-Butoon ![Termin-Sortierungs-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/82b01eb3-e5f6-4d5e-874c-d111665b4f24) kann die Terminliste auf- oder absteigend sortiert werden.
 
 ## Termine
 
@@ -415,37 +376,31 @@ Mit den Sortierungs-Butoon [[Datei:Termin-Sortierungs-Icon.png]] kann die Termin
 
 Um einen Termin einzutragen klicken Sie mit Rechts-/ oder Doppelklick auf einen freien Zeitraum und wählen Sie "Neuer Termin".
 
-[[Datei:Termin vergeben.png|615x127px|]]
-
-
+![Termin_vergeben](https://github.com/elexis/elexis.github.io/assets/1553397/488d6427-a379-4061-bd73-345ae13d88ec)
 
 Daraufhin öffnet sich folgendes Fenster:
 
-[[Datei:Termin eintragen.png|689x405px|]]
-
-
-
+![Termin_eintragen](https://github.com/elexis/elexis.github.io/assets/1553397/4154ff7d-fccd-48b8-8d28-d884c563a88c)
 
 1. Legen Sie Datum, Zeit und Dauer des Termines fest. Grundsätzlich werden die Daten vom gewählten freien Bereich übernommen. Nun können Sie, falls nötig, das Datum über den Kalender verändern. Die Startzeit definieren Sie entweder über das Feld, in welches Sie die Uhrzeit eintragen oder indem Sie den grauen Balkenbereich an die gewünschte Stelle verschieben.
 
 Die Dauer des Termines wird primär aus den Einstellungen zum entsprechenden Termintyp übernommen. Sie können jedoch einen Termin auch länger oder kürzer erfassen, indem Sie den Minuten-Wert im entsprechenden Feld verändern. Sie können dazu auch die Pfeil-Schaltflächen verwenden.
 
-[[Datei:Termin Zeiteinstellung.png|200x60px|]]
+![Termin_Zeiteinstellung](https://github.com/elexis/elexis.github.io/assets/1553397/3b35d30d-8879-4af8-ab71-adefd3503b15)
 
-[[Datei:Terminzeitraster 15min.png|630x50px|]]
-
-
+![Terminzeitraster_15min](https://github.com/elexis/elexis.github.io/assets/1553397/20d349bf-0a10-4e94-9c3c-4d3771868ba1)
 
 Tipp:
 Durch Klicken auf das "Lineal" lässt sich der Zeitraster für die Definition des Startzeitpunktes verändern.
 
-30min: [[Datei:Terminzeitraster 30min.png|630x50px|]]
+30min: ![Terminzeitraster_30min](https://github.com/elexis/elexis.github.io/assets/1553397/0bbdae6b-7d8c-4589-b426-90210952ed2f)
 
-15min: [[Datei:Terminzeitraster 15min.png|630x50px|]]
+15min: ![Terminzeitraster_15min](https://github.com/elexis/elexis.github.io/assets/1553397/8e09d599-45c0-4625-8dcc-fba233690ed3)
 
-10min: [[Datei:Terminzeitraster 10min.png|630x50px|]]
+10min: ![Terminzeitraster_10min](https://github.com/elexis/elexis.github.io/assets/1553397/b529d553-8f2a-49ab-88b3-fe4f9c68b72c)
 
-5min: [[Datei:Terminzeitraster 5min.png|630x50px|]]
+5min: ![Terminzeitraster_5min](https://github.com/elexis/elexis.github.io/assets/1553397/5ddcb3af-dfb7-4a81-b4de-a566541e18cb)
+
 
 
 
