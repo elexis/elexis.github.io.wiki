@@ -836,7 +836,8 @@ In dieser View sehen Sie alle Kontobewegungen eines bestimmten Patienten. Rechnu
 
 ![View-Konto](https://github.com/elexis/elexis.github.io/assets/1553397/d5be35a1-8685-48b7-8723-f933684a5bf0)
 
-Mit dem "neue Zeile-Symbol" [[Datei:neue Zeile-Icon.png]] können Sie eine manuelle Buchung eintragen.
+Mit dem "neue Zeile-Symbol" ![Neue_Zeile-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/138466e8-b3d1-4e1e-91be-51d21d8aa7df)
+ können Sie eine manuelle Buchung eintragen.
 
 ![Manuelle_Buchung_einfügen](https://github.com/elexis/elexis.github.io/assets/1553397/e8c53c67-1405-4671-ae87-4ee77b95ed74)
 
