@@ -499,7 +499,7 @@ In der ersten Spalte finden Sie immer den Namen des Plugins. Darauf folgen die S
 
 Im unteren Teil des Service Abos finden Sie die Service Infos, dort werden die Plugins kurz beschrieben.
 
-[[Datei:View Service Abo.png|500x500px|]]
+![View_Service_Abo](https://github.com/elexis/elexis.github.io/assets/1553397/15702fd0-7f55-4b65-9d48-d5fc4a0e78c3)
 
 ### Plugin abonnieren
 
@@ -528,24 +528,19 @@ Ein Plugin, das Sie bereits einmal gekündigt haben, können Sie selber nicht wi
 
 # Abrechnung
 
-
 Über die Noten gelangt man in die Abrechnungsübersicht.
 
-[[Datei:Rechnung öffnen Icon.png]]
-
+![Rechnung_öffnen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/91792d6d-7e31-4209-a1f9-1f6b8e070c3c)
 
 ## Konsultationen zum Verrechnen
 
 Diese View dient dazu, diejenigen Konsultationen auszuwählen, von welchen eine Rechnung erstellt werden soll. Es werden dabei nur die Konsultationen des aktuellen Mandanten angezeigt (je nach Berechtigung).
 
-
-[[Datei:Konsultationen zum Verrechnen.png|600x300px|]]
- 
+![Konsultationen_zum_Verrechnen](https://github.com/elexis/elexis.github.io/assets/1553397/aa8526b0-cd6a-4209-b3aa-a137d80ae10a)
 
 ::(1)	Links werden alle offenen Behandlungen angezeigt.
 
 ::(2)	Rechts werden die ausgewählten Behandlungen nochmals zur Kontrolle angezeigt, bevor sie als Rechnung erstellt werden.
-
 
 Die Behandlungen können von der linken Seite hinüber gezogen werden mit Drag&Drop oder auf der rechten Seite (1) im Rechnungs-Vorschlag über ein Kriterien-Menü automatisch ausgewählt werden.
 
@@ -559,23 +554,17 @@ Sie können nachträglich weitere Elemente zufügen, oder Sie können mit Rechts
 
 Wenn Sie die Auswahl fertig erstellt haben, können Sie auf "Rechnungen erstellen" klicken (1), dann werden Rechnungen für alle in der Auswahl befindlichen Elemente erstellt. Dabei werden immer alle Konsultationen, die zu einem Fall gehören, zusammengefasst. Wenn von einem Patienten also mehrere Fälle in der Auswahl sind, werden auch mehrere Rechnungen erstellt. 
 
-[[Datei:Rechnung erstellen Icon.png]]
-
-
+![Rechnung_erstellen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/1bb66ea4-7550-4438-a013-57d0966b4234)
 
 **Automatischer Rechnungsvorschlag**
 
 Die Einstellungen für einen automatischen Rechnungsvorschlag lassen sich über den Zauberstab öffnen.
 
-
-[[Datei:Behandlungen zum Verrechnen automatisch auswählen.png|380x180px|]]
-
-
+![Behandlungen_zum_Verrechnen_automatisch_auswählen](https://github.com/elexis/elexis.github.io/assets/1553397/70b8da50-4804-4232-b68d-01723d2155cb)
 
 In nachfolgendem Einstellungsfenster, können verschiedene Kriterie ausgewählt werden.
 
-[[Datei:Rechnung erstellen Automatik.png|600x200px|]]
-
+![Rechnung_erstellen_Automatik](https://github.com/elexis/elexis.github.io/assets/1553397/af387abd-4a66-4bf0-b629-a43375fbdf9c)
 
 * **Fälle vorschlagen, die zum Abrechnen vorgemerk sind:**
 : Wenn Sie diese Checkbox anklicken werden die Konsultationen jener Fälle ausgewählt, bei denen Sie ein Abrechnungsdatum im Fall-Detail spezifiziert hatten.
@@ -592,22 +581,17 @@ In nachfolgendem Einstellungsfenster, können verschiedene Kriterie ausgewählt 
 * **Behandlungsserien vorschlagen, vom Abrechnungssystem...:**
 : Alle Konsultationen des gewählten Abrechnungssystems werden angezeigt.
 
-
 Alle diese Punkte werden kombiniert. Das heisst es müssen alle gewählten Kriterien zu treffen.
 
 Je nach Auswahl erscheinen die gewünschten Patienten.
 
-
-
 Mit den beiden "Pfeilen" wird die Liste aktualisiert.
 
-[[Datei:Aktualisierungs Icon.png]]
-
+![Aktualisierungs_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/728683e1-6d7a-4f2e-8d93-07be9c7ec8bf)
 
 Mit dem "Drucker-Symbol" kann eine Liste mit den Patienten im Rechnungs-Vorschlag gedruckt werden.
 
-[[Datei:Drucker-Icon.png]]
-
+![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/e6fe02c2-b3eb-4f48-99f5-382d8c415a62)
 
 Mit dem "grünen Minus" kann die gesamte Liste gelöscht werden.
 
@@ -616,25 +600,21 @@ Mit dem "grünen Minus" kann die gesamte Liste gelöscht werden.
 
 Mit dem "Rechnung erstellen Icon" (1) werden die Rechnungen auf Fehler geprüft und bei Korrektheit in die Rechnungsliste verschoben. 
 
-[[Datei:Rechnung erstellen Icon.png]]
-
-
+![Rechnung_erstellen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/ab666679-c10a-4edf-b07f-aad3a704f28e)
 
 Bei Fehlern erscheint eine Fehlermeldung (2)
 
-[[Datei:Fehlerhafte Falldefinition.png]]
+![Fehlerhafte_Falldefinition](https://github.com/elexis/elexis.github.io/assets/1553397/83f524c1-c3c7-4ac5-9b7f-3e1c1e9e4374)
 
 ## Rechnungsliste
 
 In dieser View sehen Sie alle erstellten Rechnungen. 
 
-
 **Rechnungsstatus**
 
 In der Rechnungsliste kann der Status (1) ausgewählt werden.
 
-
-[[Datei:Rechnungsliste Status.png|350x450px|rechts]]
+![Rechnungsliste_Status](https://github.com/elexis/elexis.github.io/assets/1553397/23dc9338-b6db-493e-a018-01c8dab59980)
 
 * **Alle**
 : Zeigt alle Rechnungen egal welchen Status sie haben.
@@ -675,8 +655,6 @@ In der Rechnungsliste kann der Status (1) ausgewählt werden.
 * **zurückgewiesen**
 : Hier finden Sie Rechnungen die von z.B. Medidata zurückgewiesen wurden.
 
-
-
 * Die Rechnungsliste kann nach bestimmten Kriterien selektiert werden. Um die Liste mit den geänderten Optionen neu einzulesen, klicken Sie jeweils auf das "Aktualisierungs-Icon" [[Datei:Reset-Knopf.png]]. Um die Rechnungen mit einem bestimmten Status anzuzeigen, wählen Sie diesen Status in der Combox links oben aus (1).
 
 * Um nur die Rechnungen eines bestimmten Patienten anzuzeigen, klicken Sie auf die blaue Schrift Patient. Es öffnet sich die bekannte Kontaktauswahl-Dialogbox. Wählen Sie dort einen Patienten aus und klicken Sie ok, oder klicken Sie auf Abbrechen, um wieder alle Patienten anzuzeigen.
@@ -687,24 +665,17 @@ In der Rechnungsliste kann der Status (1) ausgewählt werden.
 
 * Um Rechnungen mit einem bestimmten Betrag zu suchen (z.B. um eine unklare Zahlung zuzuordnen), geben Sie den Betrag ein und drücken die Eingabetaste.
 
-
-[[Datei:Rechnungsliste Abrechnungssystem.png|550x250px|]]
-
-
+![Rechnungsliste_Abrechnungssystem](https://github.com/elexis/elexis.github.io/assets/1553397/d87bedfd-57f5-4337-b22e-e0ac4dcc2fb3)
 
 Wenn Sie auf das "Filter-Symbol" [[Datei:Filter-Icon.png]] klicken, erhalten Sie weitere Darstellungsoptionen.
-
 
 * Die Felder Betrag von/bis dienen dazu, Rechnungen mit einem bestimmten Betrag auszufiltern. Sie können auch nur eins der beiden Felder eingeben, damit wird das Andere zur offenen Grenze.
 * Die Felder Rechnungsdatum von und Rechnungsdatum bis dienen dazu, nur Rechnungen auszuwählen, welche zwischen diesen Daten erstellt wurden.
 * Im Unterschied dazu dienen die Felder Statusdatum von/bis dazu, Rechnungen auszufiltern, deren letzte Statusänderung zwischen den genannten Daten lag. Auch hier können Sie jeweils nur eins der beiden Daten eingeben und das Andere offen lassen.
 
-
 Wenn Sie den Dialog mit OK verlassen, wird die Liste anhand Ihrer Kriterien neu eingelesen. Solange der Filter-Knopf eingerastet ist, sind alle folgenden Einlese-Operationen mit dem Filter UND-Verknüpft. Wenn Sie also beispielsweise Statusdatum bis 30.10.2007 gefiltert haben, und dann das Statusfeld auf "2. Mahnung gedruckt" setzen und neu einlesen, dann werden Ihnen alle Rechnungen angezeigt, welche vor dem 30.10.2007 auf den Status "2. Mahnung gedruckt" gesetzt wurden. Unten sehen Sie jeweils die Zahl der mit diesen Kriterien vorhandenen Rechnungen, sowie die Summen.
 
-
-[[Datei:Rechnungsliste-Filter.png|650x270px|]]
-
+![Rechnungsliste-Filter](https://github.com/elexis/elexis.github.io/assets/1553397/4dd98422-ae84-499d-bc7c-a9f99c03514e)
 
 Mit dem "Zauberstab-Symbol" [[Datei:Zauberstab-Icon.png]] können Sie einen automatischen Mahnlauf starten.
 
@@ -717,8 +688,6 @@ Im "Dropdown" [[Datei:Dropdown-Icon.png]] finden Sie folgende Optionen:
 : Öffnet bzw. schliesst alle angezeigten Einträge.
 * **Liste drucken**
 : Dies druckt eine Liste aller im Moment in der Anzeige markierten Patienten bzw. Rechnungen. Hierzu muss eine System-Druckvorlage namens "Liste" vorhanden sein, die ein Platzhalter [Liste] enthält.
-
-
 
 Mit Rechtsklick auf eine Rechnung, haben Sie folgende Möglichkeiten:
 
@@ -734,9 +703,6 @@ Mit Rechtsklick auf eine Rechnung, haben Sie folgende Möglichkeiten:
 : Hier kann der Rechnungsstatus manuell geändert werden. Die meisten Statusänderungen erkennt Elexis automatisch. So werden z.B. beim Einlesen einer ESR-Datei von der Bank alle bezahlten Rechnungen automatisch auf bezahlt gesetzt etc. Manche Statusänderungen können aber nur manuell gemacht werden. Zum Beispiel kann Elexis den Unterschied zwischen Teilweise bezahlt und Teilverlust nicht automatisch erkennen, weil dies ja eine bewusste Entscheidung des Gläubigers ist. Dasselbe gilt für In Betreibung und Totalverlust. Von diesen Fällen abgesehen, sollten Sie aber vorsichtig sein mit manuellen Statusänderungen, da hierbei beispielsweise keine Buchungskorrekturen erfolgen.
 * **Stornieren**
 : Damit wird die markierte Rechnung storniert. Man hat dabei die Möglichkeit, Behandlungen wieder freizugeben (z.B. wenn die Rechnung fehlerhaft war und neu erstellt werden soll), oder blockiert zu lassen (Wenn diese Behandlungen definitiv nicht verrechnet werden sollen).
-
-
-
 
 **Rechnungen ausgeben**
 
