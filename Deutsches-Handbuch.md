@@ -849,13 +849,13 @@ Diese Liste zeigt alle Kontobewegungen insgesamt an.
 
 Diese View wird verwendet für das Einlesen von ESR-Dateien. 
 
-[[Datei:ESR-View.png|550x250px|]]
-
+![ESR-View](https://github.com/elexis/elexis.github.io/assets/1553397/64e4b8bf-42ac-4a61-acd6-a83bc77cd50d)
 
 Ihre Bank wird Ihnen, wenn Sie die entsprechende Vereinbarung unterzeichnet haben, ESR-Dateien zum Abholen per Internet bereitstellen. Diese ESR-Dateien enthalten die Zahlungseingänge zu Ihren Rechnungen. Elexis kann die ESR-Dateien einlesen und die bezahlten Beträge automatisch den entsprechenden Rechnungen gutschreiben.
 
 
-Mit dem "Import-Symbol" [[Datei:Import-Icon.png]] werden die ESR-Dateien eingelesen.
+Mit dem "Import-Symbol" ![Import-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/ff50ad84-6996-4ca4-a6ee-059aaac0b079)
+werden die ESR-Dateien eingelesen.
 
 Wenn Sie ESR-Dateien eingelesen haben, sehen Sie in dieser View eine Auflistung. Sie sehen wann die Datei eingelesen wurde, die Rechnungs-Nummer, den Betrag, den Patienten, etc.
 
@@ -901,8 +901,7 @@ In den Adressen sind sämtliche Kontakte gespeichert. Ein Kontakt ist jede Perso
 
 Es gibt verschiedene Suchfelder um nach bestimmten Kontakten zu suchen: Kürzel, Name oder Adresse. 
 
-[[Datei:Adressen Perspektive.png|800x443px|]]
-
+![Adressen_Perspektive](https://github.com/elexis/elexis.github.io/assets/1553397/b2694a46-5954-419c-b77d-b9036dd6bc40)
 
 Mit dem "Drucker-Symbol" [[Datei:Drucker-Icon.png]] werden die markierten Kontakte in einer Tabelle gedruckt. Dasselbe kann auch über das "Dropdown" [[Datei:Dropdown-Icon.png]] gemacht werden.
 
