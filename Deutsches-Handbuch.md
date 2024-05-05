@@ -867,7 +867,7 @@ Oben rechts können Sie den Zeitraum einstellen, falls Sie eine bestimmte Datei 
 Für das Verschicken von Rechnungen an [https://www.medidata.ch Medidata] gibt es zwei Plugins:
 
 * Das alte, von der MedShare 2015 als OpenSource veröffentliche [[ch.medshare.mediport.feature.feature.group|'''Mediport'''-Plugin]]
-* Das offene von Netzkonzept GmbH 
+* Das offene von Netzkonzept GmbH [Medidata Plugin](https://github.com/elexis/elexis-3-base/blob/master/bundles/at.medevit.ch.artikelstamm.elexis.common/whatisit.textile)
 * Das proprietäre von der Medelexis At.medevit.elexis.medidata.feature.feature.group
 
 Um Rechnungen an die Medidata verschicken zu können, muss jede Praxis von Medidata eine Lizenz bekommen.
