@@ -681,7 +681,8 @@ Wenn Sie den Dialog mit OK verlassen, wird die Liste anhand Ihrer Kriterien neu 
 
 ![Rechnungsliste-Filter](https://github.com/elexis/elexis.github.io/assets/1553397/4dd98422-ae84-499d-bc7c-a9f99c03514e)
 
-Mit dem "Zauberstab-Symbol" [[Datei:Zauberstab-Icon.png]] können Sie einen automatischen Mahnlauf starten.
+Mit dem "Zauberstab-Symbol" ![Zauberstab-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/7cef5611-c054-429f-8070-a93c3ea51d6f)
+können Sie einen automatischen Mahnlauf starten.
 
 Diese wählt Rechnungen anhand der im unten rechts angezeigten Feld aus, erhöht die Mahnstufe, fügt wie gewünscht Gebühren zu und fasst diese Rechnungen als zu drucken zusammen. 
 
