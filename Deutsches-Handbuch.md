@@ -669,7 +669,9 @@ In der Rechnungsliste kann der Status (1) ausgewählt werden.
 
 ![Rechnungsliste_Abrechnungssystem](https://github.com/elexis/elexis.github.io/assets/1553397/d87bedfd-57f5-4337-b22e-e0ac4dcc2fb3)
 
-Wenn Sie auf das "Filter-Symbol" [[Datei:Filter-Icon.png]] klicken, erhalten Sie weitere Darstellungsoptionen.
+Wenn Sie auf das "Filter-Symbol"
+![Filter-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/38eb082c-f9ed-43f7-a5c0-b5191451ae54)
+klicken, erhalten Sie weitere Darstellungsoptionen.
 
 * Die Felder Betrag von/bis dienen dazu, Rechnungen mit einem bestimmten Betrag auszufiltern. Sie können auch nur eins der beiden Felder eingeben, damit wird das Andere zur offenen Grenze.
 * Die Felder Rechnungsdatum von und Rechnungsdatum bis dienen dazu, nur Rechnungen auszuwählen, welche zwischen diesen Daten erstellt wurden.
