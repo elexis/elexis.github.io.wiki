@@ -597,8 +597,7 @@ Mit dem "Drucker-Symbol" kann eine Liste mit den Patienten im Rechnungs-Vorschla
 
 Mit dem "grünen Minus" kann die gesamte Liste gelöscht werden.
 
-[[Datei:Rechnungs Vorschlag Liste löschen Icon.png|Rechnungs Vorschlag Liste löschen Icon.png]]
-
+![Rechnungs_Vorschlag_Liste_löschen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/7f2bfe31-51be-4c34-9365-2cd931216e99)
 
 Mit dem "Rechnung erstellen Icon" (1) werden die Rechnungen auf Fehler geprüft und bei Korrektheit in die Rechnungsliste verschoben. 
 
