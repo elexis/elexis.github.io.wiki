@@ -687,7 +687,8 @@ können Sie einen automatischen Mahnlauf starten.
 Diese wählt Rechnungen anhand der im unten rechts angezeigten Feld aus, erhöht die Mahnstufe, fügt wie gewünscht Gebühren zu und fasst diese Rechnungen als zu drucken zusammen. 
 
 
-Im "Dropdown" [[Datei:Dropdown-Icon.png]] finden Sie folgende Optionen:
+Im "Dropdown" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/53e15326-885b-436d-8cc5-bb036d82fc82)
+finden Sie folgende Optionen:
 
 * **Alle expandieren und Alle einklappen**
 : Öffnet bzw. schliesst alle angezeigten Einträge.
