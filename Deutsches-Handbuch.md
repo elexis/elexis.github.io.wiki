@@ -866,29 +866,10 @@ Oben rechts können Sie den Zeitraum einstellen, falls Sie eine bestimmte Datei 
 
 Für das Verschicken von Rechnungen an [https://www.medidata.ch Medidata] gibt es zwei Plugins:
 
-* Das alte, von der MedShare 2015 als OpenSource veröffentliche [[ch.medshare.mediport.feature.feature.group|'''Mediport'''-Plugin]]
-* Das offene von Netzkonzept GmbH [Medidata Plugin](https://github.com/elexis/elexis-3-base/blob/master/bundles/at.medevit.ch.artikelstamm.elexis.common/whatisit.textile)
+* Das offene, von Netzkonzept GmbH publizierte [Medidata Plugin](https://github.com/elexis/elexis-3-base/blob/master/bundles/at.medevit.ch.artikelstamm.elexis.common/whatisit.textile)
 * Das proprietäre von der Medelexis At.medevit.elexis.medidata.feature.feature.group
 
 Um Rechnungen an die Medidata verschicken zu können, muss jede Praxis von Medidata eine Lizenz bekommen.
-
-Die Medidata vergibt für Elexis nur Lizenzen an, von Medelexis anerkannte OC (Operation Center). Eine Liste der Medelexis Supportpartner finden Sie unter https://www.medelexis.ch/index.php?id=121.
-
-Die Medelexis Operation Center sind vertraglich verpflichtet, Support nur an Arztpraxen zu leisten, welche Kunden von Medelexis sind.
-
-### Lizenzen für Benutzer der freien Elexis-Variante
-
-Mitte 2016 wurde vereinbart, dass 
-* die Medelexis auf Anfrage an Julian Kappis (julian - at - medelexis.ch) der Medidata das Okay gibt, einer Arztpraxis, welche die frei erhältliche Elexis-OpenSource Variante einsetzt, eine Lizenz zu erteilen.
-* Arztpraxen, welche die frei erhältliche Elexis-OpenSource Variante einsetzen, können von Niklaus Giger (niklaus.giger -at- member.fsf.org), welcher für die Medelexis AG als Release-Manager tätig ist, bezahlten Support zu branchenüblichen Tarifen für das Mediport Plugin erhalten.
-
-### Installation & Konfiguration des Mediport Communicators
-
-Dies ist eine Arbeit, welche im Normalfalll ein OperationCenter oder der Informatik-Unterstützer macht.
-
-Die manuelle Installation für Windows ist unter [[At.medevit.elexis.medidata.feature.feature.group|'''Medidata'''-Plugin]] oder [[ch.medshare.mediport.feature.feature.group|'''Mediport'''-Plugin]] dokumentiert.
-
-Eine automatische Installation für Linux-Server ist unter [[https://github.com/ngiger/salt-elexis/tree/master/saltstack/salt/mpc Salt für MPC]] dokumentiert.
 
 ## Curabill
 
