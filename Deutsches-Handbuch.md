@@ -273,7 +273,8 @@ Standardmässig wird Ihnen der aktuelle Tag der Agenda angezeigt. Über die Datu
 
 ![View_Agenda_Datum](https://github.com/elexis/elexis.github.io/assets/1553397/c1e9d55f-abb6-491b-99d2-3f25cc96bb01)
 
-Über die Schaltfläche [[Datei:Heutiger-Tag-Icon.png]] gelangen Sie mit einem Klick sofort zurück zum aktuellen Tag. Um einen Tagesplan der Agenda auszudrucken wählen Sie das Druckersymbol [[Datei:Drucker-Icon.png]]. Weitere Funktionen stehen im Menü, welches durch das Symbol 
+Über die Schaltfläche ![Heutiger-Tag-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/849cb653-7e61-483f-b4fd-d2cd2c35d91a)
+ gelangen Sie mit einem Klick sofort zurück zum aktuellen Tag. Um einen Tagesplan der Agenda auszudrucken wählen Sie das Druckersymbol ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/1326484d-39c5-454c-af96-addfb39b8402). Weitere Funktionen stehen im Menü, welches durch das Symbol 
 ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/d8acbc1f-b13b-43d6-80f1-867621699ad2)
 
 ![Dropdown_Agenda_View](https://github.com/elexis/elexis.github.io/assets/1553397/15e0027c-a581-408b-ad30-d506f99d07c3)
