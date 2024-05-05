@@ -358,7 +358,8 @@ Diese View zeigt die Wochenübersicht für den aktuellen Mandanten. Daraus sind 
 
 ![View_Wochenanzeige](https://github.com/elexis/elexis.github.io/assets/1553397/733f45d1-1ddb-4697-8191-c2aea3de3bcf)
 
-Die Wahl der anzuzeigenden Wochentage erfolgt über die Schaltfläche [[Datei:Agenda Bereichauswahl-Icon.png]].
+Die Wahl der anzuzeigenden Wochentage erfolgt über die Schaltfläche 
+![Agenda_Bereichauswahl-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/636e0904-4b50-4f87-848c-8044a58baf66).
 
 ![Wochenanzeige_Tage](https://github.com/elexis/elexis.github.io/assets/1553397/5061a8b0-47ec-4b28-9b13-e3716c37a68e)
 
