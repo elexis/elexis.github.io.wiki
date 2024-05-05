@@ -656,7 +656,8 @@ In der Rechnungsliste kann der Status (1) ausgewählt werden.
 * **zurückgewiesen**
 : Hier finden Sie Rechnungen die von z.B. Medidata zurückgewiesen wurden.
 
-* Die Rechnungsliste kann nach bestimmten Kriterien selektiert werden. Um die Liste mit den geänderten Optionen neu einzulesen, klicken Sie jeweils auf das "Aktualisierungs-Icon" [[Datei:Reset-Knopf.png]]. Um die Rechnungen mit einem bestimmten Status anzuzeigen, wählen Sie diesen Status in der Combox links oben aus (1).
+* Die Rechnungsliste kann nach bestimmten Kriterien selektiert werden. Um die Liste mit den geänderten Optionen neu einzulesen, klicken Sie jeweils auf das "Aktualisierungs-Icon" ![Reset-Knopf](https://github.com/elexis/elexis.github.io/assets/1553397/4ad3dbf0-cce7-4e2c-8041-f5bb4a3d2b36)
+. Um die Rechnungen mit einem bestimmten Status anzuzeigen, wählen Sie diesen Status in der Combox links oben aus (1).
 
 * Um nur die Rechnungen eines bestimmten Patienten anzuzeigen, klicken Sie auf die blaue Schrift Patient. Es öffnet sich die bekannte Kontaktauswahl-Dialogbox. Wählen Sie dort einen Patienten aus und klicken Sie ok, oder klicken Sie auf Abbrechen, um wieder alle Patienten anzuzeigen.
 
