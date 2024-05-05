@@ -714,13 +714,11 @@ Mit Rechtsklick auf eine Rechnung, haben Sie folgende Möglichkeiten:
 
 Mit dem „ausgewählte Rechnungen ausgeben Icon“(1) werden alle markierten Rechnungen ausgegeben. Es wird nicht die ganze Liste ausgegeben, sondern nur die markierten Rechnungen! Markieren können Sie die Rechnungen mit: Ctrl + A (alle), Ctrl + anklicken (mehrere gewünschte), Shift + anklicken (von markierter bis letzt angeklickte Rechnung).
 
-[[Datei:Rechnung ausgeben Icon.png]]
-
+![Rechnung_ausgeben_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/ff3455bb-e666-4681-9a02-c5305a35c739)
 
 Die möglichen Ziele der Rechnungsausgabe hängt von den installierten Abrechnungs-Plugins ab. Es kann zum Beispiel ein Drucker sein, der Tarmed-Rechnungen ausdruckt. Oder Schnittstellen zu Medidata, Ärztekasse, Curabill, ect.
 
-
-[[Datei:Rechnung Ausgabeziel.png|500x400px|]]
+![Rechnung_Ausgabeziel](https://github.com/elexis/elexis.github.io/assets/1553397/754fbc34-e809-4ce0-9124-03e637fb21fa)
 
 ## View-Rechnungskorrektur
 ### Rechnungskorrektur
@@ -728,31 +726,24 @@ Die möglichen Ziele der Rechnungsausgabe hängt von den installierten Abrechnun
 
 Über das Notensymbol gelangt man in die Abrechnungsübersicht.
 
-
-[[Datei:Rechnung öffnen Icon.png]]
+![Rechnung_öffnen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/f4feeb1b-d999-465b-91df-5f37581f8c39)
 
 </br></br>
-
-
 
 Wählen Sie in der Rechnungsliste die zu bearbeitende Rechnung aus(1).
 
-
-[[Datei:5 Rechnungskorrektur 2.png|550px]]
+![5_Rechnungskorrektur_2](https://github.com/elexis/elexis.github.io/assets/1553397/ce4bd65f-bad0-4bc3-8314-d06b63ee7d86)
 
 </br></br>
 
-
 Wechseln Sie in die View Rechnungskorrektur(2).
 
-
-[[Datei:6_Rechnungskorrektur.png|550px]]
+![6_Rechnungskorrektur](https://github.com/elexis/elexis.github.io/assets/1553397/5b6b7912-e57d-44c4-881e-f5aba1482e4d)
 
 </br></br>
 In den Rechnungsangaben kann man die Details der Rechnung einsehen.
 
-
-[[Datei:7_Rechnungsangaben_2.png|550px]]
+![7_Rechnungsangaben_2](https://github.com/elexis/elexis.github.io/assets/1553397/5780bd27-d6ea-419f-a599-766186e4ee5c)
 </br></br>
 
 ### Fallkorrektur
@@ -760,24 +751,19 @@ In den Rechnungsangaben kann man die Details der Rechnung einsehen.
 
 In den Fallangaben kann man die Abrechnungsmethode (1), die Bezeichnung (2), den Grund für die Versicherung (3), Start- und Enddatum dieses Falls (4), Rechnungsempfänger (5), Kostenträger (6), die Versicherungs- , Unfallnummer (7) und die bereits erfassten Daten (8) bearbeitet werden.
 
-
-[[Datei:6_Fall_2.png|350px]]
-
+![6_Fall_2](https://github.com/elexis/elexis.github.io/assets/1553397/c68f4e07-1473-4cb8-a800-2b53070769b0)
 
 Achtung beim Ändern der Abrechnungsmethode kann es zu Fehler in der Konsultation kommen. Nach dem Bearbeiten, Konsultation überprüfen.
 
-[[Datei:7_bezeichnung_2.png|250px]]
-
+![7_bezeichnung_2](https://github.com/elexis/elexis.github.io/assets/1553397/563b325c-f43f-4f99-94f4-2f75ed35b794)
 
 Die Bezeichnung kann manuell bearbeitet werden.
 
-[[Datei:8_GrundfürVersicherung.png|350px]]
-
+![8_GrundfürVersicherung](https://github.com/elexis/elexis.github.io/assets/1553397/7c63439c-fd26-450f-8820-d9effd46966b)
 
 Der Grund für die Versicherung kann in diesem Feld angepasst werden.
 
-[[Datei:9_Start_Enddatum.png|350px]]
-
+![120px-9_Start_Enddatum](https://github.com/elexis/elexis.github.io/assets/1553397/ec9998cf-044a-4031-8294-45cdcd461f4d)
 
 Start- und Enddatum können mithilfe der Kalender Einblendung, eingetragen werden.
 
@@ -786,25 +772,21 @@ Mit einem Klick auf die Blau eingefärbten Rechnungsempfänger oder Kostenträge
 Im Abschnitt Bezeichnung, kann der gewünschte Kontakt gesucht werden.
 Dies entscheidet auch, ob eine Tier Garant oder eine Tier Payant Abrechnung erstellt wird.
 
-
-[[Datei:10_Rechnungsemf_Kostentr.png|350px]]
-
+![10_Rechnungsemf_Kostentr](https://github.com/elexis/elexis.github.io/assets/1553397/7eb8884e-315d-404c-8b3d-81d5bc960ea5)
 
 TG --> Rechnungsempfänger ist der Patient, Kostenträger die Krankenkasse/ Versicherung
 
 TP --> Die Krankenkasse/ Versicherung ist Rechnungsempfänger und Kostenträger
 
-[[Datei:11_Garant_2.png|350px]]
+![11_Garant_2](https://github.com/elexis/elexis.github.io/assets/1553397/b47f1357-33ac-4bac-968c-463a8410d6fe)
 
 Die Vericherungs-, Unfallnummer kann manuell geändert werden.
 
-[[Datei:12_Versicherungsnummer.png|250px]]
+![12_Versicherungsnummer](https://github.com/elexis/elexis.github.io/assets/1553397/fb3b7c02-1d72-440f-9d62-a5f5930e7537)
 
 Falsch erfasste Daten können mit der Funktion Daten löschen, entfernt werden.
 
-
-[[Datei:13_Daten_löschen_2.png|550px]]
-
+![13_Daten_löschen_2](https://github.com/elexis/elexis.github.io/assets/1553397/3a1faf93-bec8-4153-a6e7-f9a69704c878)
 
 ### Konsultation bearbeiten
 
@@ -812,58 +794,51 @@ Hier können bestehende Behandlungsdiagnosen (1), Leistungen (2) und Information
 
 Mit einem Rechtsklick auf die Diagnose kann eine neue Diagnose hinzugefügt werden oder eine bestehende Diagnose gelöst werden.
 
-
-[[Datei:14_Diagnose_3.png|350px]]
-
+![14_Diagnose_3](https://github.com/elexis/elexis.github.io/assets/1553397/64d9a972-1d1b-4fed-a20c-6d161388bfff)
 
 Die Leistungen die in der entsprechenden Konsultation gespeichert sind, können durch einen Rechtsklick bearbeitet werden.
 
-[[Datei:15_Leistungen.png|550px]]
+![15_Leistungen](https://github.com/elexis/elexis.github.io/assets/1553397/444e07f2-5f00-4346-ad9b-4aeaa6cd5c53)
 
 Hier kann die Stückzahl und der Stückpreis manuell geändert werden oder Leistungen und Artikel hinzugefügt oder entfernt werden.
 
-Das Datum der Konsultation kann über das Kalender Icon geändert werden.[[Datei:15_Kalendericon.png]]
+Das Datum der Konsultation kann über das Kalender Icon geändert werden.![15_Kalendericon](https://github.com/elexis/elexis.github.io/assets/1553397/4d9b0a3a-f69c-46a1-9eae-849fb3ab8c07)
 
-Der Mandant kann über das Benutzer Icon angepasst werden. [[Datei:15_mandanticon.png]]
 
-Die Konsultation in einen anderen Fall verschieben. [[Datei:15_Fallkopierenicon.png]]
+Der Mandant kann über das Benutzer Icon angepasst werden. ![15_mandanticon](https://github.com/elexis/elexis.github.io/assets/1553397/4e297ab2-71b1-4dc2-91d4-877060eab373)
 
+
+Die Konsultation in einen anderen Fall verschieben. ![15_Fallkopierenicon](https://github.com/elexis/elexis.github.io/assets/1553397/d6ee81f5-436f-4ab4-9f0f-ca895282cad3)
 
 ### Korrektur bestätigen oder zurücksetzen
 
 
 Falls während der Bearbeitung ein Fehler unterlaufen ist oder falsch Informationen eingetragen wurden, kann mit der Taste Zurücksetzen, die Informationen die vor der Bearbeitung gespeichert waren, wieder hergestellt werden.
 
-[[Datei:16_Zurücksetzen.png|80px]]
+![16_Zurücksetzen](https://github.com/elexis/elexis.github.io/assets/1553397/ddbb1a4f-08d5-469b-a57d-f727bddb339d)
 
 Wenn Sie alle Informationen korrigiert haben, wird mit dem Befehl Rechnungskorrektur starten eine Auflistung erscheinen, mit den einzelnen Arbeitsschritten, die zur Korrektur benötigt werden, aufgelistet.
 
-[[Datei:17_Rechnungskorrektur_starten.png|150px]]
-
+![17_Rechnungskorrektur_starten](https://github.com/elexis/elexis.github.io/assets/1553397/a5a5eee1-e55d-4b84-8274-a6c2426b3c3a)
 
 Mit Rechnungskorrektur durchführen wird der Prozess in Gang gesetzt.
 
 
-[[Datei:18_Rechnungskorrekturdurchführen_2.png|550px]]
-
+![18_Rechnungskorrekturdurchführen_2](https://github.com/elexis/elexis.github.io/assets/1553397/cc1bdee3-84d2-4fef-b94d-63be62da0022)
 
 Nach Vollendung der Korrektur werden die Erfolgreich ausgeführten Positionen grün eingefärbt und in der Ausgabe erschient ein Auflistung, was erledigt wurde.
 
-
-[[Datei:19_Fertigstellen.png|550px]]
-
+![19_Fertigstellen](https://github.com/elexis/elexis.github.io/assets/1553397/5c817802-5da5-433a-89b9-9cdeacc24ecf)
 
 ## Konto-View
 
 In dieser View sehen Sie alle Kontobewegungen eines bestimmten Patienten. Rechnungen werden als negative, Zahlungen und Storno als positive Buchungen erfasst, so dass Sie einfach über mehrere Rechnungen und Zahlungen hinweg erkennen können, wo Sie finanziell mit dem betreffenden Klienten stehen.
 
-
-[[Datei:View-Konto.png|360x300px|]]
-
+![View-Konto](https://github.com/elexis/elexis.github.io/assets/1553397/d5be35a1-8685-48b7-8723-f933684a5bf0)
 
 Mit dem "neue Zeile-Symbol" [[Datei:neue Zeile-Icon.png]] können Sie eine manuelle Buchung eintragen.
 
-[[Datei:manuelle Buchung einfügen.png|600x270px|]]
+![Manuelle_Buchung_einfügen](https://github.com/elexis/elexis.github.io/assets/1553397/e8c53c67-1405-4671-ae87-4ee77b95ed74)
 
 ## Konto-Liste
 
