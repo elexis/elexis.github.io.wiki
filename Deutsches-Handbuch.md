@@ -2056,9 +2056,9 @@ In der View neue Pendenz eröffnen mit dem grünen Plus
 
 ![Pendenzen-erstellen-3 1](https://github.com/elexis/elexis.github.io/assets/1553397/a5f82a9f-8cdc-41be-bc1f-c82510d3e412)
 
-:: (1) Im Textfeld wird die Beschreibung eingetragen
+(1) Im Textfeld wird die Beschreibung eingetragen
 
-:: (2) Bei der "Aktion der Fälligkeit" kann eingerichtet werden wie die Pendenz angezeigt werden soll:
+(2) Bei der "Aktion der Fälligkeit" kann eingerichtet werden wie die Pendenz angezeigt werden soll:
 
 
 Anzeigen nur beim Patienten = Die Pendenz wird nur in der KG des Patienten angezeigt
