@@ -2127,10 +2127,7 @@ Die Pendenzen können in vier Gruppen eingeteilt werden. (1)
 Die restlichen Einstellungen sind gleich wie unter Pendenzen 3.0.25 und 3.1
 
 ### Neue Pendenz erstellen
-----
-Zuerst muss die View Pendenzen geöffnet werden. Über das „View-öffnen“ Icon. ![View-öffnen](https://github.com/elexis/elexis.github.io/assets/1553397/f901ff7b-90c7-4cb9-8f24-72c2589d83bd)
-
-Entweder bei (1) den Namen der View eingeben oder durch die gewünschten Ordner klicken.
+Zuerst muss die View Pendenzen geöffnet werden. Über das „View-öffnen“ Icon. ![View-öffnen](https://github.com/elexis/elexis.github.io/assets/1553397/f901ff7b-90c7-4cb9-8f24-72c2589d83bd) Entweder bei (1) den Namen der View eingeben oder durch die gewünschten Ordner klicken.
 
 ![Show_View_Pendenzen](https://github.com/elexis/elexis.github.io/assets/1553397/01e641ff-f773-4b83-ae8d-1bf880a31a45)
 
