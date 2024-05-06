@@ -2099,8 +2099,10 @@ Durch anwählen von ''Nur fällige'', ''Von mir erstellte'' und ''Fremde'' werde
 
 ----
 
-Mit Klick auf das „grüne Männchen“ ![Patient_aktivieren](https://github.com/elexis/elexis.github.io/assets/1553397/44737b85-aacb-49f9-931a-2ee7ad7896f2)
- über „rechter Mausklick“ in der Pendenzübersicht (1),wird der angewählte Patient aktiviert.
+Mit Klick auf das „grüne Männchen“ 
+![Patient_aktivieren](https://github.com/elexis/elexis.github.io/assets/1553397/44737b85-aacb-49f9-931a-2ee7ad7896f2)
+
+über „rechter Mausklick“ in der Pendenzübersicht (1),wird der angewählte Patient aktiviert.
 
 Das heisst man befindet sich danach in dessen KG.
 
