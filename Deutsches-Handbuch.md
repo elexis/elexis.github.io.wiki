@@ -2113,22 +2113,19 @@ Diese Anleitung bezieht sich auf die Darstellung der Pendenzen, die es ab der Ve
 Für 3.0.25 oder 3.1 finden Sie die Anleitung hier: [https://wiki.elexis.info/Arbeiten_mit_Elexis#Elexisversion_3.0.25_und_3.1 Elexisversion 3.0.25 und 3.1]
 
 ### Einstellungen zu den Pendenzen
+_Datei => Einstellungen => Anwender => Pendenzen_
 
-
-
-Datei => Einstellungen => Anwender => Pendenzen
 ![Pendenzgruppen](https://github.com/elexis/elexis.github.io/assets/1553397/cd150100-c5b1-4f2e-a852-e780e692ef5c)
 
 Die Pendenzen können in vier Gruppen eingeteilt werden. (1)
 
-*Offen                                                   
+* Offen                                                   
 
-*In Bearbeitung
+* In Bearbeitung
 
-*Fällig
+* Fällig
 
-*Überfällig
-
+* Überfällig
 
 Die restlichen Einstellungen sind gleich wie unter Pendenzen 3.0.25 und 3.1
 
