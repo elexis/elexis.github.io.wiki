@@ -2104,11 +2104,7 @@ Mit Klick auf das „grüne Männchen“
 ![Patient_aktivieren_Symbol](https://github.com/elexis/elexis.github.io/assets/1553397/4cb5a60c-dccf-4c43-8f52-d2a6e33f0b0d)
 
 ## Elexisversion 3.2
-
-Diese Anleitung bezieht sich auf die Darstellung der Pendenzen, die es ab der Version '''3.2.0''' gibt.
-
-Für 3.0.25 oder 3.1 finden Sie die Anleitung hier: [https://wiki.elexis.info/Arbeiten_mit_Elexis#Elexisversion_3.0.25_und_3.1 Elexisversion 3.0.25 und 3.1]
-
+Diese Anleitung bezieht sich auf die Darstellung der Pendenzen, die es ab der Version _3.2.0_ gibt.
 ### Einstellungen zu den Pendenzen
 _Datei => Einstellungen => Anwender => Pendenzen_
 
