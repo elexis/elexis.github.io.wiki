@@ -2114,7 +2114,7 @@ Für 3.0.25 oder 3.1 finden Sie die Anleitung hier: [https://wiki.elexis.info/Ar
 
 ### Einstellungen zu den Pendenzen
 
-----
+
 
 Datei => Einstellungen => Anwender => Pendenzen
 ![Pendenzgruppen](https://github.com/elexis/elexis.github.io/assets/1553397/cd150100-c5b1-4f2e-a852-e780e692ef5c)
