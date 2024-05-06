@@ -2146,9 +2146,7 @@ Die Pendenzen können in vier Gruppen eingeteilt werden. (1)
 Die restlichen Einstellungen sind gleich wie unter Pendenzen 3.0.25 und 3.1
 
 ### Neue Pendenz erstellen
-
 ----
-
 Zuerst muss die View Pendenzen geöffnet werden. Über das „View-öffnen“ Icon. ![View-öffnen](https://github.com/elexis/elexis.github.io/assets/1553397/f901ff7b-90c7-4cb9-8f24-72c2589d83bd)
 
 Entweder bei (1) den Namen der View eingeben oder durch die gewünschten Ordner klicken.
@@ -2163,75 +2161,35 @@ In der View neue Pendenz eröffnen mit dem grünen Plus
 
 ![Anzeige_Pendenz_auswählen](https://github.com/elexis/elexis.github.io/assets/1553397/841a420c-4b3b-4d6e-84b2-6277bc802ee3)
 
-::(1)	Im Betreff wird eine Kurzbeschreibung gemacht, im Feld darunter dann die genaue Beschreibung.
-
-::(2)	Auswählen wann die Pendenz angezeigt werden soll.
-
-
-Anzeigen nur beim Patienten = Die Pendenz wird nur in der KG des Patienten angezeigt
-
-Immer in Pendenzen eintragen = Pendenz wird in der Pendenzenliste aller Patienten angezeigt
-
-Popup beim Auswählen des Patienten = wird der Patient angewählt, erscheint ein Fenster mit der Erinnerung
-
-Popup beim Einloggen = Nach dem Einloggen im Elexis erscheint ein Fenster mit der Erinnerung
-
-
-
-::(3)	Status definieren
-
-Je nach Status werden die, in den Einstellungen gewählten Farben angezeigt.
-
-
-
-::(4)	Dringlichkeit wählen
-Die verschiedenen Dringlichkeitsstufen sortieren die Pendenzen nach Dringlichkeit und verändern wie folgt die Schrift der Pendenz:
-
-
-::Niedrig -> hellgrau
-
-::Normal -> normal
-
-::Hoch -> fett
-
+(1)	Im Betreff wird eine Kurzbeschreibung gemacht, im Feld darunter dann die genaue Beschreibung.
+(2)	Auswählen wann die Pendenz angezeigt werden soll.
+* Anzeigen nur beim Patienten = Die Pendenz wird nur in der KG des Patienten angezeigt
+* Immer in Pendenzen eintragen = Pendenz wird in der Pendenzenliste aller Patienten angezeigt
+* Popup beim Auswählen des Patienten = wird der Patient angewählt, erscheint ein Fenster mit der Erinnerung
+* Popup beim Einloggen = Nach dem Einloggen im Elexis erscheint ein Fenster mit der Erinnerung
+(3)	Status definieren
+* Je nach Status werden die, in den Einstellungen gewählten Farben angezeigt.
+(4)	Dringlichkeit wählen. Die verschiedenen Dringlichkeitsstufen sortieren die Pendenzen nach Dringlichkeit und verändern wie folgt die Schrift der Pendenz:
+* Niedrig -> hellgrau
+* Normal -> normal
+* Hoch -> fett
 ![Pendenz_Dringlichkeit](https://github.com/elexis/elexis.github.io/assets/1553397/36ee8be6-e5c3-43fb-84f1-fab6a2429263)
-
 ![Pendenz_Typ_auswählen](https://github.com/elexis/elexis.github.io/assets/1553397/7ae1942a-48e9-4816-a500-a698bffcc59c)
-
-::(5)	Pendenz-Typ einstellen
-
+(5)	Pendenz-Typ einstellen
 Mit den verschiedenen Pendenz-Typen können die Pendenzen mit Symbolen ergänzt werden.
-
 ![Pendenz-Typ_Icons](https://github.com/elexis/elexis.github.io/assets/1553397/df027165-509b-42f6-90bf-20bf174f5772)
-
-::(6)	Zuständigkeit auswählen
-
+(6)	Zuständigkeit auswählen
 Die Pendenz wird nur bei dem Zuständigen angezeigt. z.B. Ist sie der MPA zugewiesen, sieht kein Arzt die Pendenz in seiner Liste.
-
-
-
-::(7)	Kein Patientenbezug
+(7)	Kein Patientenbezug
 
 Es können auch Erinnerungen für die Ärzte und MPAs eingetragen werden die nichts mit einem Patienten zu tun haben. Dafür muss nur das Häckchen bei "Kein Patientenbezug" gesetzt werden. z.B. Briefkasten leeren.
 
-
-
-
 Mit „OK“ wird die Pendenz gespeichert.
-
-
 ### Pendenz öffnen
-
 ----
-
-
 In der View „Pendenzen“ kann die gewünschte Pendenz mit Doppelklick geöffnet und verändert werden.
-
-
 ![Pendenz_öffnen](https://github.com/elexis/elexis.github.io/assets/1553397/df8882fd-b0df-4ac2-bb6a-9874ef9661da)
-
-### Darstellung der Pendenzen
-
+## Darstellung der Pendenzen
 ----
 
 ![Darstellung_Pendenzen_ändern](https://github.com/elexis/elexis.github.io/assets/1553397/e9ff40e2-9cfd-4a04-8681-a26ec6881beb)
@@ -2243,18 +2201,10 @@ In der View „Pendenzen“ kann die gewünschte Pendenz mit Doppelklick geöffn
 Standardmässig werden alle Pendenzen angezeigt, durch anwählen der Pendenz-Typen (Symbole) werden sie ausgeblendet. 
 
 Nur fällige, Von mir erstellte und Fremde werden angezeigt sobald sie angewählt sind (genau umgekehrt).
-
-
-
-
-::(1)	Zum Beispiel Erinnerungen an Terminvereinbarungen sollen nicht angezeigt werden.
-
+(1)	Zum Beispiel Erinnerungen an Terminvereinbarungen sollen nicht angezeigt werden.
 
 ### Patient aktivieren
-
 ----
-
-
 Mit Klick auf das „grüne Männchen“ ![Patient_aktivieren_Symbol](https://github.com/elexis/elexis.github.io/assets/1553397/139a8eac-3627-4120-9048-38dbc54b295e)
  oder „rechter Mausklick“ in der Pendenzübersicht (1), wird der angewählte Patient aktiviert. 
 
@@ -2263,39 +2213,21 @@ Das heisst man befindet sich danach in dessen KG.
 ![Patient_aktivieren](https://github.com/elexis/elexis.github.io/assets/1553397/d455c283-3787-426d-9590-53264c01dd00)
 
 # Datenbankverbindung neu einrichten
-
 Im Elexis können Sie über _Datei - Verbindung_  eine neue Datenbank hinzufügen.
-
 Wenn das aus bestimmten Gründen nicht geht oder Sie die Verbindung komplett löschen wollen, folgen Sie der untenstehenden Anleitung.
-
-
 ## Windows
-
 Gehen Sie an den Rechner an dem die Datenbankverbindung neu eingerichtet werden soll. Ist der Rechner nicht vor Ort muss per Teamviewer darauf zugegriffen werden.
-
-
-
 Öffnen Sie „Windows ausführen“ indem Sie die Windows-Taste und R drücken und geben Sie ''regedit'' ein.
 
 ![Windows_ausführen_regedit](https://github.com/elexis/elexis.github.io/assets/1553397/3561bf71-5655-40c8-a04f-e31ead3ee096)
 
 ![Regedit_Verbindung](https://github.com/elexis/elexis.github.io/assets/1553397/5caeba54-96e6-417c-92ac-e0b01f559600)
 
-
-
-
-
 Die Verbindung wird in der Registry unter dem laufenden User gespeichert, daher:  ''HKEY_CURRENT_USER => Software => JavaSoft => Prefs => ch => elexis'', dort dann den ganzen Ordner "verbindung" löschen.
-
-
-
 
 Anschliessend Elexis starten und die Verbindung wiederherstellen:
 
-
-
 MySQL
-
 Datenbank: elexis
 
 User: elexisuser
