@@ -2043,10 +2043,7 @@ Mit den Pfeilen (2) können die Label hinzugefügt oder entfernt werden.
 
 ----
 
-Zuerst muss die View Pendenzen geöffnet werden. Über das „View-öffnen-Icon". ![View-öffnen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/6e0d97d3-d205-4087-91b4-d57c85fde0a7)
-
-
-Entweder bei (1) den Namen der View eingeben oder durch die gewünschten Ordner klicken.
+Zuerst muss die View Pendenzen geöffnet werden. Über das „View-öffnen-Icon". ![View-öffnen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/6e0d97d3-d205-4087-91b4-d57c85fde0a7) Entweder bei (1) den Namen der View eingeben oder durch die gewünschten Ordner klicken.
 
 ![Show_View_Pendenzen](https://github.com/elexis/elexis.github.io/assets/1553397/6f11447b-ca5b-4eed-a314-54595b09d032)
 
