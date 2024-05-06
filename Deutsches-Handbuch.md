@@ -1301,7 +1301,8 @@ In der View "Briefauswahl" sehen Sie alle erstellten Dokumente eines Patienten. 
 
 ![View-Briefauswahl](https://github.com/elexis/elexis.github.io/assets/1553397/5fe98185-e1e8-4c4f-b68a-a24b70a2b89d)
 
-Mit dem "grünen Plus-Symbol" [[Datei:neues Dokument-Icon.png]] können Sie einen neuen Brief erstellen. Es öffnet sich ein Fenster mit allen Vorlagen. Mit Doppelklick können Sie die gewünschte Vorlage auswählen.
+Mit dem "grünen Plus-Symbol" ![Neues_Dokument-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/647e9b2c-472e-498d-98e2-e18c8606685c)
+ können Sie einen neuen Brief erstellen. Es öffnet sich ein Fenster mit allen Vorlagen. Mit Doppelklick können Sie die gewünschte Vorlage auswählen.
 
 ![Brief_erstellen](https://github.com/elexis/elexis.github.io/assets/1553397/4f05f7ec-88b6-4e8c-a159-74e47c79a1ab)
 
