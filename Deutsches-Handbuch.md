@@ -2215,20 +2215,15 @@ Die verschiedenen Dringlichkeitsstufen sortieren die Pendenzen nach Dringlichkei
 
 ::Hoch -> fett
 
-[[Datei:Pendenz Dringlichkeit.png|520x50px|]]
+![Pendenz_Dringlichkeit](https://github.com/elexis/elexis.github.io/assets/1553397/36ee8be6-e5c3-43fb-84f1-fab6a2429263)
 
-[[Datei:Pendenz Typ auswählen.png|rechts|450x250px|]]
-
-
+![Pendenz_Typ_auswählen](https://github.com/elexis/elexis.github.io/assets/1553397/7ae1942a-48e9-4816-a500-a698bffcc59c)
 
 ::(5)	Pendenz-Typ einstellen
 
 Mit den verschiedenen Pendenz-Typen können die Pendenzen mit Symbolen ergänzt werden.
 
-
-[[Datei:Pendenz-Typ Icons.png|380x180px|]]
-
-
+![Pendenz-Typ_Icons](https://github.com/elexis/elexis.github.io/assets/1553397/df027165-509b-42f6-90bf-20bf174f5772)
 
 ::(6)	Zuständigkeit auswählen
 
@@ -2245,7 +2240,8 @@ Es können auch Erinnerungen für die Ärzte und MPAs eingetragen werden die nic
 
 Mit „OK“ wird die Pendenz gespeichert.
 
-=== Pendenz öffnen ===
+
+### Pendenz öffnen
 
 ----
 
@@ -2253,20 +2249,15 @@ Mit „OK“ wird die Pendenz gespeichert.
 In der View „Pendenzen“ kann die gewünschte Pendenz mit Doppelklick geöffnet und verändert werden.
 
 
-[[Datei:Pendenz öffnen.png|500x300px|]]
-
-
-
+![Pendenz_öffnen](https://github.com/elexis/elexis.github.io/assets/1553397/df8882fd-b0df-4ac2-bb6a-9874ef9661da)
 
 ### Darstellung der Pendenzen
 
 ----
 
-[[Datei:Darstellung Pendenzen ändern.png|rechts|2000x250px|]]
+![Darstellung_Pendenzen_ändern](https://github.com/elexis/elexis.github.io/assets/1553397/e9ff40e2-9cfd-4a04-8681-a26ec6881beb)
 
-[[Datei:Darstellung Pendenzen ändern Symbol.png]]
-
-
+![Darstellung_Pendenzen_ändern_Symbol](https://github.com/elexis/elexis.github.io/assets/1553397/cbc54846-2914-4df4-ac09-3d2739c3a218)
 
 Über das „Dreieck-Symbol“ oder „rechte Mausklick“ in den Pendenzen, kann die Darstellung geändert werden.
 
@@ -2285,12 +2276,12 @@ Nur fällige, Von mir erstellte und Fremde werden angezeigt sobald sie angewähl
 ----
 
 
-Mit Klick auf das „grüne Männchen“  [[Datei:Patient aktivieren Symbol.png]] oder „rechter Mausklick“ in der Pendenzübersicht (1), wird der angewählte Patient aktiviert. 
+Mit Klick auf das „grüne Männchen“ ![Patient_aktivieren_Symbol](https://github.com/elexis/elexis.github.io/assets/1553397/139a8eac-3627-4120-9048-38dbc54b295e)
+ oder „rechter Mausklick“ in der Pendenzübersicht (1), wird der angewählte Patient aktiviert. 
 
 Das heisst man befindet sich danach in dessen KG.
 
-
-[[Datei:Patient aktivieren.png|200x260px|]]
+![Patient_aktivieren](https://github.com/elexis/elexis.github.io/assets/1553397/d455c283-3787-426d-9590-53264c01dd00)
 
 # Datenbankverbindung neu einrichten
 
@@ -2307,10 +2298,10 @@ Gehen Sie an den Rechner an dem die Datenbankverbindung neu eingerichtet werden 
 
 Öffnen Sie „Windows ausführen“ indem Sie die Windows-Taste und R drücken und geben Sie ''regedit'' ein.
 
+![Windows_ausführen_regedit](https://github.com/elexis/elexis.github.io/assets/1553397/3561bf71-5655-40c8-a04f-e31ead3ee096)
 
-[[Datei:Windows_ausführen_regedit.png|400x200px|]]
+![Regedit_Verbindung](https://github.com/elexis/elexis.github.io/assets/1553397/5caeba54-96e6-417c-92ac-e0b01f559600)
 
-[[Datei:Regedit_Verbindung.png|250x550px|rechts]]
 
 
 
