@@ -2059,24 +2059,16 @@ In der View neue Pendenz eröffnen mit dem grünen Plus
 (1) Im Textfeld wird die Beschreibung eingetragen
 
 (2) Bei der "Aktion der Fälligkeit" kann eingerichtet werden wie die Pendenz angezeigt werden soll:
-
-
-Anzeigen nur beim Patienten = Die Pendenz wird nur in der KG des Patienten angezeigt
-
-Immer in Pendenzen eintragen = Pendenz wird in der Pendenzenliste aller Patienten angezeigt
-
-Popup beim Auswählen des Patienten = wird der Patient angewählt, erscheint ein Fenster mit der Erinnerung
-
-Popup beim Einloggen = Nach dem Einloggen im Elexis erscheint ein Fenster mit der Erinnerung 
-
-
-
-:: (3) Status definieren
+* Anzeigen nur beim Patienten = Die Pendenz wird nur in der KG des Patienten angezeigt
+* Immer in Pendenzen eintragen = Pendenz wird in der Pendenzenliste aller Patienten angezeigt
+* Popup beim Auswählen des Patienten = wird der Patient angewählt, erscheint ein Fenster mit der Erinnerung
+* Popup beim Einloggen = Nach dem Einloggen im Elexis erscheint ein Fenster mit der Erinnerung 
+(3) Status definieren
 
 Je nach Status werden die, in den Einstellungen gewählten Farben angezeigt.
 
 
-:: (4) Zuständigkeit auswählen
+(4) Zuständigkeit auswählen
 
 Die Pendenz wird nur bei dem Zuständigen angezeigt. z.B. Ist sie der MPA zugewiesen, sieht kein Arzt die Pendenz in seiner Liste.
 
