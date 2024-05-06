@@ -2153,10 +2153,14 @@ In der View neue Pendenz eröffnen mit dem grünen Plus
 * Hoch -> fett
 
 ![Pendenz_Dringlichkeit](https://github.com/elexis/elexis.github.io/assets/1553397/36ee8be6-e5c3-43fb-84f1-fab6a2429263)
+
 ![Pendenz_Typ_auswählen](https://github.com/elexis/elexis.github.io/assets/1553397/7ae1942a-48e9-4816-a500-a698bffcc59c)
+
 (5)	Pendenz-Typ einstellen
 Mit den verschiedenen Pendenz-Typen können die Pendenzen mit Symbolen ergänzt werden.
+
 ![Pendenz-Typ_Icons](https://github.com/elexis/elexis.github.io/assets/1553397/df027165-509b-42f6-90bf-20bf174f5772)
+
 (6)	Zuständigkeit auswählen
 Die Pendenz wird nur bei dem Zuständigen angezeigt. z.B. Ist sie der MPA zugewiesen, sieht kein Arzt die Pendenz in seiner Liste.
 (7)	Kein Patientenbezug
