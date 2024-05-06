@@ -2011,11 +2011,11 @@ _Datei => Einstellungen => Anwender => Pendenzen_
 
 Die Pendenzen können in drei Gruppen eingeteilt werden. (1)
 
-*Geplant
+* Geplant
 
-*Fällig
+* Fällig
 
-*Überfällig   
+* Überfällig   
 
 Mit Doppelklick auf die jeweilige Gruppe, können Farben hinterlegt werden. Die Pendenzen werden dann je nach Status in diesen Farben angezeigt.
 
