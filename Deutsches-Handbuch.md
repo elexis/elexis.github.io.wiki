@@ -2169,19 +2169,17 @@ Es können auch Erinnerungen für die Ärzte und MPAs eingetragen werden die nic
 
 Mit „OK“ wird die Pendenz gespeichert.
 ### Pendenz öffnen
-----
 In der View „Pendenzen“ kann die gewünschte Pendenz mit Doppelklick geöffnet und verändert werden.
+
 ![Pendenz_öffnen](https://github.com/elexis/elexis.github.io/assets/1553397/df8882fd-b0df-4ac2-bb6a-9874ef9661da)
+
 ## Darstellung der Pendenzen
-----
 
 ![Darstellung_Pendenzen_ändern](https://github.com/elexis/elexis.github.io/assets/1553397/e9ff40e2-9cfd-4a04-8681-a26ec6881beb)
 
 ![Darstellung_Pendenzen_ändern_Symbol](https://github.com/elexis/elexis.github.io/assets/1553397/cbc54846-2914-4df4-ac09-3d2739c3a218)
 
-Über das „Dreieck-Symbol“ oder „rechte Mausklick“ in den Pendenzen, kann die Darstellung geändert werden.
-
-Standardmässig werden alle Pendenzen angezeigt, durch anwählen der Pendenz-Typen (Symbole) werden sie ausgeblendet. 
+Über das „Dreieck-Symbol“ oder „rechte Mausklick“ in den Pendenzen, kann die Darstellung geändert werden. Standardmässig werden alle Pendenzen angezeigt, durch anwählen der Pendenz-Typen (Symbole) werden sie ausgeblendet. 
 
 Nur fällige, Von mir erstellte und Fremde werden angezeigt sobald sie angewählt sind (genau umgekehrt).
 (1)	Zum Beispiel Erinnerungen an Terminvereinbarungen sollen nicht angezeigt werden.
@@ -2222,9 +2220,7 @@ PW: elexis
 
 
 ## Mac
-
 Reset Elexis Preferences on OS X
-
 
 1.	Clean /Users/home/elexis/localCfg*
 
