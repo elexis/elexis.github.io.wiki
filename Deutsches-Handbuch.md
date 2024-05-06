@@ -2185,7 +2185,6 @@ Nur fällige, Von mir erstellte und Fremde werden angezeigt sobald sie angewähl
 (1)	Zum Beispiel Erinnerungen an Terminvereinbarungen sollen nicht angezeigt werden.
 
 ### Patient aktivieren
-----
 Mit Klick auf das „grüne Männchen“ ![Patient_aktivieren_Symbol](https://github.com/elexis/elexis.github.io/assets/1553397/139a8eac-3627-4120-9048-38dbc54b295e)
  oder „rechter Mausklick“ in der Pendenzübersicht (1), wird der angewählte Patient aktiviert. 
 
