@@ -1940,16 +1940,14 @@ In folgendem Link finden Sie eine Anleitung für das Omnivore direct. Abgesehen 
 Diese Anleitung stammt von einer älteren Elexisversion. Der Unterschied zu den neueren Elexisversionen sind vor allem die Symbole. z.b das grüne Plus war früher ein roter Stern. Ansonsten können Sie die Anleitung problemlos verwenden. [https://wiki.elexis.info/Ch.elexis.omnivoredirect.feature.feature.group https://wiki.elexis.info/Ch.elexis.omnivoredirect.feature.feature.group]
 
 # Perzentilen V2
-
-In der Perspektive "Perzentilen" können Sie Daten erfassen wie Gewicht, Grösse, etc. Sie können ein echeckliste ausfüllen und Sie sehen die Perzentilenkurven der Patienten.
+In der Perspektive _Perzentilen_ können Sie Daten erfassen wie Gewicht, Grösse, etc. Sie können ein echeckliste ausfüllen und Sie sehen die Perzentilenkurven der Patienten.
 
 ### Erfassung
-
-In der View "Perzentilen V2 Erfassung" sehen Sie das Alter des Patienten. Weiter können Sie die Grösse der Mutter und des Vaters des Kindes eintragen. 
+In der View _Perzentilen V2 Erfassung_ sehen Sie das Alter des Patienten. Weiter können Sie die Grösse der Mutter und des Vaters des Kindes eintragen. 
 
 ![Perzentilen_Erfassung](https://github.com/elexis/elexis.github.io/assets/1553397/fcda938a-f61c-4d20-9c8d-4999d892b968)
 
-Mit dem "grünen Plus" ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/11ee98d5-0db2-4de3-b36e-388ab159de50)] können Sie neue Messwerte eintragen, die dann unten in der Liste aufgeführt werden.
+Mit dem _grünen Plus_ ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/11ee98d5-0db2-4de3-b36e-388ab159de50)] können Sie neue Messwerte eintragen, die dann unten in der Liste aufgeführt werden.
 
 ![Neue_Perzentilendaten](https://github.com/elexis/elexis.github.io/assets/1553397/e2ad7ebc-566a-4638-80cb-da4c4df59633)
 
@@ -1967,17 +1965,16 @@ Weiter können Sie im Rechtsklick-Menü:
 * die Zuordnung zu Konsultationen löschen
 * und die ganze Fragebogen/Checkliste löschen
 
-Im "Dropdown" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/7e42d988-dd41-4971-9ff3-4fcc5ed096bf)] können Sie auch noch eine CSV-Datei importieren.
+Im _Dropdown_ ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/7e42d988-dd41-4971-9ff3-4fcc5ed096bf)] können Sie auch noch eine CSV-Datei importieren.
 
 ### Perzentilenkurven
-
 Auf der rechten Seite sehen Sie die Perzentilen-Kurven anhand der eingetragenen Messwerten.
 
 ![Perzentilen-Kurven](https://github.com/elexis/elexis.github.io/assets/1553397/87326d29-f146-4961-b3ae-d9b84e0c360a)
 
-Mit den "Männchen-Symbolen" oben rechts können Sie die Kurven für 0-60 Monate oder 1-18 Jahre anzeigen lassen.
+Mit den _Männchen-Symbolen_ oben rechts können Sie die Kurven für 0-60 Monate oder 1-18 Jahre anzeigen lassen.
 
-Um die Grafiken zu drucken klicken Sie auf das "Drucker-Symbol" ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/2044551f-c6f0-43bd-aa83-66dd826a63d9). Mit dem Symbol daneben können Sie die Grafik auch als png-Datei exportieren.
+Um die Grafiken zu drucken klicken Sie auf das _Drucker-Symbol_ ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/2044551f-c6f0-43bd-aa83-66dd826a63d9). Mit dem Symbol daneben können Sie die Grafik auch als png-Datei exportieren.
 
 # Reminder/Pendenzen
 Die Nutzung ist sehr vielfältig:
