@@ -954,8 +954,7 @@ Eigenartikel sind Artikel die Sie selber erstellen können, z.B Gehstöcke.
 
 Neue Eigenartikel können Sie in der "Artikel-Perspektive" erstellen.
 
-[[Datei:Reiter Eigenartikel.png|750x300px|]]
-
+![Reiter_Eigenartikel](https://github.com/elexis/elexis.github.io/assets/1553397/18f48da7-79f5-40ae-9f54-653369201fd2)
 
 Geben Sie dafür im Reiter "Eigenartikel" einen (frei wählbaren, aber eindeutigen) Namen für diesen Artikel ein und klicken Sie anschliessend auf "Neu erstellen" am unteren Rand der Liste. Auf der rechten Seite können Sie noch die Preise, die Lagerhaltung und den Liferanten eingeben.
 
@@ -963,10 +962,10 @@ Geben Sie dafür im Reiter "Eigenartikel" einen (frei wählbaren, aber eindeutig
 
 Ab Elexisversion 3.2 sieht die Erfassung der Eigenartikel etwas anders aus.
 
-[[Datei:Reiter Eigenartikel 3.2.png|800x250px|]]
+![Reiter_Eigenartikel_3 2](https://github.com/elexis/elexis.github.io/assets/1553397/eee9d6a2-6dd6-4b08-8d90-7ddc8b3a174b)
 
-
-In der Artikel Perspektive im Reiter "Eigenartikel" können mit dem "grünen Plus" [[Datei:grünes Plus.png]] die Artikel erfasst werden. Im Feld Namen können Sie einen Namen eingeben. Neu kann der Produkt-Typ definiert werden. Zudem kann ein ATC Code hinterlegt werden. Im mittleren Teil können Sie wieder die Angaben zum Produkt ausfüllen. Im unteren Teil können Sie den Artikel einem Lager zuweisen (ab 3.2 sind Mehrfachlager möglich), Standardmässig ist das Standardlager ausgewählt.
+In der Artikel Perspektive im Reiter "Eigenartikel" können mit dem "grünen Plus" ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/f46055dd-3065-436a-b789-27cfe6a64f61)
+ die Artikel erfasst werden. Im Feld Namen können Sie einen Namen eingeben. Neu kann der Produkt-Typ definiert werden. Zudem kann ein ATC Code hinterlegt werden. Im mittleren Teil können Sie wieder die Angaben zum Produkt ausfüllen. Im unteren Teil können Sie den Artikel einem Lager zuweisen (ab 3.2 sind Mehrfachlager möglich), Standardmässig ist das Standardlager ausgewählt.
 
 ### Elexisversion 3.4
 
@@ -991,7 +990,7 @@ Auf dieser Ansicht gibt es zwei grundsätzliche Modi die Eigenartikel darzustell
 da ausschliesslich Artikel verrechnet werden können. Zudem können auch bei der Fixmedikation Artikel (wie bisher) verwendet werden. Es ist also nicht zwingend notwendig im laufenden Betrieb Produkte zu berücksichtigen,
 für die Bearbeitung der Eigenartikel sind diese jedoch notwendig.
 
-[[Datei:EigenartikelKonfiguration.png|746x550px]]
+![EigenartikelKonfiguration](https://github.com/elexis/elexis.github.io/assets/1553397/99de836f-ac63-4c04-b2d5-1f708010867d)]
 
 **ACHTUNG** Wenn Sie auf die Ansicht "Nur Artikel" wechseln, werden alle Einträge, welche nur aus einem Produkt bestehen NICHT angezeigt. Ebenso ist es in dieser Ansicht nicht möglich die Produkte bzw. Artikel zu bearbeiten.
 
@@ -1011,7 +1010,7 @@ Sie können nun den Artikel ''Omas-Hühnersuppe 1 Teller'' als Eigenartikel verr
 Das Verrechnen von Eigenartikeln läuft wie gewohnt (ist also über Drag-and-Drop oder Doppelklick möglich), wenn als View-Option die "Nur Artikel" Sicht gewählt wurde. 
 Wird die Produkt-inkludierende Sicht gewählt muss berücksichtigt werden, dass Produkte keinen Preis haben, und dadurch NICHT in die Verrechnung gezogen werden können.
 
-[[Datei:EigenartikelArtikelVerrechnen.png]]
+![EigenartikelArtikelVerrechnen](https://github.com/elexis/elexis.github.io/assets/1553397/4ebd855b-c3d5-4f35-9093-f3f918dedea4)
 
 **Verschreiben von Eigenartikeln**
 
@@ -1023,7 +1022,8 @@ Die Mittel- und Gegenständeliste (MiGeL) regelt die Mittel und Gegenstände, di
 
 Die Medelexis konvertier von Zeit zu Zeit die Excel Migel-Daten in das von Elexis beherrschte CSV-Format. Siehe https://medelexis.ch/wp-content/uploads/MiGeL2018v2.csv und der Kommentar dazu unter https://medelexis.ch/?p=1445
 
-Die MiGel-Liste kann in der Perspektive "Artikel" im Dropdown [[Datei:Dropdown-Icon.png]] importiert werden. Dafür benötigen Sie aber die Liste als CSV-Datei.
+Die MiGel-Liste kann in der Perspektive "Artikel" im Dropdown ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/37ec9208-f32c-4de1-a47d-e842029ca43a)
+ importiert werden. Dafür benötigen Sie aber die Liste als CSV-Datei.
 
 ### Benötigte Anpassungen der vom BAG gelieferten Excel Date
 
@@ -1049,7 +1049,28 @@ Die Kolonnen müssen dem erwarteten Wert "Positions Nummer,Bezeichnung,Einheit,H
 
 Als weitere Arbeitserleichterung erlaubt Elexis auch, mehrere Leistungscodes, aus ganz unterschiedlichen Codesystemen, zu Blöcken zusammenzufassen, die dann komplett oder teilweise verrechnet werden können.
 
-Unter [[Tarmed_1.09_Bl%C3%B6cke]] finden Sie vordefinierte Blöcke für eine Hausarztpraxis (Tarmed 1.09), welche sie einfach importieren können.
+### Import
+um Einlesen gehen Sie wie folgt vor:
+
+* Speichern sie Definition der Blöcke [Tarmed_Blocks_109.txt](https://github.com/elexis/elexis.github.io/files/15218481/Tarmed_Blocks_109.txt)
+  in einem lokalen Verzeichnis ab
+* Wechseln Sie in die Perspektive Leistungen
+* öffnen Sie View ‘Codes’
+* Wählen Sie im Drop-Down-Menu "Import" aus
+* Wählen Sie die heruntergeladenen Datei aus
+* Damit wird der Import ausgelöst
+* Aktualisieren Sie die View mit einem Klick auf den blauen Pfeil
+* Die neuen Blöcke (z.B. arzt_Berichte (KVG) sollten nun auftauchen
+
+Bitte beachten Sie, dass die Blöcke jeweils (KVG) im Namen enthalten.
+
+* Nach dem Update auf Tarmed 1.0.9 muss für die Abrechnung bei jedem Mandanten eingestellt werden, ob es sich um einen Facharzt oder um einen praktischen Arzt handelt. Gehen Sie dazu wie folgt vor: Wählen Sie in Elexis Datei => Einstellungen => Abrechnungssysteme => Tarmed-Rechnungen
+
+![Tarmed_fachartz](https://github.com/elexis/elexis.github.io/assets/1553397/17aed084-92ff-4cea-9df9-d95078ad60c4)
+
+* Prüfen Sie, ob für jedes definierte Abrechnungssystem unter Elexis Datei => Einstellungen => Abrechnungssysteme, in den Details (via Doppelclick erreichbar), die Gesetze als "Fallkonstante" angelegt sind. In dem Beispiel für das Abrechnungssystem KVG die Fallkonstante Gesetz=KVG. Für andere Systeme, z.B. UVG -> Gesetz=UVG, sollten die Konstanten ebenfalls entsprechend vergeben werden.
+
+![Tarmed_Gesetz](https://github.com/elexis/elexis.github.io/assets/1553397/62f2b321-6c03-4d54-b540-90ed3f761c14)
 
 ### Verwendung
 
@@ -1062,15 +1083,14 @@ Beispiel:
 
 **"Notfallzuschläge"** wäre ein Beispiel für einen Block, der eher als Zusammenfassung ähnlicher Elemente (als Zeitersparnis beim Heraussuchen) gedacht ist, welche meist einzeln verrechnet werden. Hier zieht man einfach die einzelnen Unterelemente aus dem Block ins Verrechnungs-Fenster.
 
-
-[[Datei:Blöcke.png|746x550px|]]
-
+![Blöcke](https://github.com/elexis/elexis.github.io/assets/1553397/0266349c-f82f-4d33-8c5b-171f70dc80d9)
 
 ### neuen Block erstellen
 
 Einen neuen Block können Sie in der Perspektive "Leistungen" erstellen.
 
-Geben Sie dafür in der View "Codes" im Reiter "Blöcke" einen (frei wählbaren, aber eindeutigen) Namen für diesen Block ein und klicken Sie anschliessend auf das "grüne Plus" [[Datei:grünes Plus.png]]. Um Leistungen hinzuzufügen, wählen Sie unten rechts die Art der Leistung und anschliessend die gewünschten Leistungen aus. Sie können entweder vordefinierte Leistungen aus einem der installierten Codesysteme durch Drag&Drop hinzufügen, oder Sie können auch eigene Leistungen definieren. Hier müssen Sie auch Kosten und Preis in Rappen/Cents, sowie die für die Leistung budgetierte Zeit in Minuten angeben. 
+Geben Sie dafür in der View "Codes" im Reiter "Blöcke" einen (frei wählbaren, aber eindeutigen) Namen für diesen Block ein und klicken Sie anschliessend auf das "grüne Plus" ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/e894089c-36fb-4bed-8c41-740c8b8b55d1)
+. Um Leistungen hinzuzufügen, wählen Sie unten rechts die Art der Leistung und anschliessend die gewünschten Leistungen aus. Sie können entweder vordefinierte Leistungen aus einem der installierten Codesysteme durch Drag&Drop hinzufügen, oder Sie können auch eigene Leistungen definieren. Hier müssen Sie auch Kosten und Preis in Rappen/Cents, sowie die für die Leistung budgetierte Zeit in Minuten angeben. 
 
 Im oberen Teil sehen Sie den Name und können dem Block ein Makro geben oder ihn einem Mandanten zuweisen.
 
@@ -1078,8 +1098,7 @@ Im oberen Teil sehen Sie den Name und können dem Block ein Makro geben oder ihn
 
 Es wurde ein neues Code-System "Favoriten" eingeführt:
 
-[[Datei:Favoriten-Reiter.png|253x319px|]]
-
+![Favoriten-Reiter](https://github.com/elexis/elexis.github.io/assets/1553397/209dd656-de33-44d3-a932-41daa63129d6)
 
 Hier ist es möglich Favoriten aus verschiedenen Bereichen zu bündeln, also bswp. Medikamente, Tarmed-Blöcke, Laborblöcke etc. 
 Somit sind die häufigst gebrauchten Elemente alle an einem Ort.
@@ -1098,8 +1117,7 @@ Mit Rechtsklick auf einen Artikel mit einem ATC-Code, kann nach der ATC-Gruppe g
 
 Beim Filtern nach ATC-Codes werden hinter den Gruppeneinträgen die Anzahl der darin enthaltenen Medikamente angezeigt. In den Einstellungen kann eingerichtet werden, ob die ATC Gruppen ohne Artikel angezeigt werden sollen oder nicht.
 
-
-[[Datei:ATC Gruppenselektion.png|850x120px|]]
+![ATC_Gruppenselektion](https://github.com/elexis/elexis.github.io/assets/1553397/48fcab9a-8cce-4d9e-9660-8f3c5809a4ab)
 
 # Befunde
 
@@ -1109,36 +1127,33 @@ Einbindung textorientierter, datierter Befundserien (z.B. Gewicht, BZ, Quick, R�
 
 Wenn das Plugin installiert ist, finden Sie im Menu Datei-Einstellungen eine Rubrik "Befunde". Diese wird anfangs leer sein. Um einen neuen Befundparameter hinzuzufügen, klicken Sie auf Hinzufügen. Sie werden nach dem Namen dieses Parameters gefragt, wir wählen BD. 
 
-[[Datei:Einstellung Befunde.png|600x300px|]]
-
+![Einstellung_Befunde](https://github.com/elexis/elexis.github.io/assets/1553397/3ca62f80-1748-4b3e-83f3-46750220c72c)
 
 Danach erscheint eine Karteikarte mit diesem Parameter, die wir jetzt noch mit den einzutragenden Datenspalten versehen müssen. Klicken Sie nach jeder Zeile auf Apply. Wenn ein Feld mehrzeilig sein soll, klicken Sie die entsprechende Checkbox an.
 
-
 Werte können auch errechnet statt direkt eingegeben werden. Geben Sie hierzu einfach einen Ausdruck der Form Resultat=Formel ein, wobei Sie sich mit Fx auf andere Felder derselben Seite beziehen können. Im Beispiel links errechnen wir den BMI aus den eingegebenen Werten für Grösse und Gewicht. Das Resultat wird allerdings standardmässig auf 9 Stellen genau ausgegeben, deswegen runden wir es hier auf eine Stelle. 
 
-[[Datei:Befunde7.png]]
-
+![Befunde7](https://github.com/elexis/elexis.github.io/assets/1553397/d7ebfe83-5aaf-4dcd-b025-b1739b4f07fe)
 
 ## Verwendung
 
 In der View "Befunde" sehen Sie nun die Eingestellten Messparameter.
 
-[[Datei:View-Befunde.png|550x250px|]]
+![View-Befunde](https://github.com/elexis/elexis.github.io/assets/1553397/4c0c0168-7404-4857-9f0d-faeb64882dd0)
 
-
-Um eine neue Messung einzugeben, klicken Sie auf das "grüne Pluszeichen" [[Datei:neue Zeile-Icon.png]] rechts oben. 
+Um eine neue Messung einzugeben, klicken Sie auf das "grüne Pluszeichen" ![Neue_Zeile-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/4fcd5d1f-974f-4ba5-910f-dcc6b7ba76b1)
+ rechts oben. 
 
 Sie sehen jetzt, Ihre bei der Konfiguration angegebenen Messwerte, ein- oder mehrzeilig. Mit Klick auf OK wird der neue Eintrag übernommen. 
 
 Mit Doppelklick oder dem Bleistift-Symbol  können Sie ihn wieder öffnen. Im Fall eines berechneten Wertes können Sie die Rechnung durch Klicken auf den blauen Titel auslösen.
 
-[[Datei:neuer Befund eingeben.png|600x270px|]]
+![Neuer_Befund_eingeben](https://github.com/elexis/elexis.github.io/assets/1553397/08fa9552-6838-43c6-8827-c077be2e1fca)
 
+Mit dem Drucker-Symbol ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/8a9f27a7-328a-4963-a1b8-ed67cbc7ea6f)]] können Sie die Messwerte als Liste ausdrucken. Sie benötigen dafür aber eine Textvorlage namens Messwerte.
 
-Mit dem Drucker-Symbol [[Datei:Drucker-Icon.png]] können Sie die Messwerte als Liste ausdrucken. Sie benötigen dafür aber eine Textvorlage namens Messwerte.
-
-Mit dem roten X [[Datei:rotes X.png]] können Sie Einträge löschen.
+Mit dem roten X ![Rotes_X](https://github.com/elexis/elexis.github.io/assets/1553397/61b64187-42a7-442b-bc1e-d1810a95e88d)
+ können Sie Einträge löschen.
 
 # Bestellungen/Lager
 
@@ -1152,45 +1167,48 @@ Die View "Lager" ermöglicht Ihnen, Ihren Lagerbestand anzuschauen, zu veränder
 
 Nachdem Sie die View "Lager" via "Fenster..Ansicht..Other" geöffnen haben, wird Ihnen angezeigt, wie viele Artikel im Lager vorhanden sind. Siehe
 
-
-[[Datei:Lager_1.png|900x300px|]]
+![Lager_1](https://github.com/elexis/elexis.github.io/assets/1553397/1f2049d6-2d8e-406e-ba75-238141c165ab)
 
 Da das Ermitteln der exakten Lagerbeständen bei grossen Praxen und mehrjährigen Gebrauch, eine gewisse Zeit erfordert, müssen Sie das Icon zum Aktualisieren anwählen, damit Ihnen die unten stehenden Details angezeigt werden.
 
-[[Datei:Lager_2.png|900x300px|]]
+![Lager_2](https://github.com/elexis/elexis.github.io/assets/1553397/c56a10c7-cb84-486d-8dcd-3c3052620257)
 
 Rechts oben finden sie via Pull-Down-Menu die Möglichkeit, die aktuell angezeigte Liste als CSV-Datei zu exportieren.
 
 ## Bestellungen
 
-[[Datei:Perspektive Bestellung.png|900x300px|]]
-
+![Perspektive_Bestellung](https://github.com/elexis/elexis.github.io/assets/1553397/9202ac49-a438-4748-a530-cffed18d732e)
 
 Links finden Sie die schon bekannten Artikelauswahlfenster für alle Artikelkategorien, für die Sie Plugins haben. Rechts ist das Feld Bestellung, welches anfangs leer ist. 
 
 
 Sie haben nun folgende Möglichkeiten:
 
-* Mit dem "neue Zeile-Symbol" [[Datei:neue Zeile-Icon.png]] können Sie eine neue Bestellung erstellen. Es öffnet sich ein Fenster in dem, der Bestellung einen Namen gegeben werden kann. z.b das Datum.
-* Mit Klick auf das "Zauberstab-Symbol" [[Datei:Zauberstab-Icon.png]] werden automatisch diejenigen Artikel der Bestellung zugefügt, von welchen weniger als der Mindestbestand an Lager ist. Es werden jeweils soviele bestellt, dass der für diesen Artikel definierte Höchstbestand erreicht wird. Voraussetzung für die automatische Bestellung, ist das Führen eines korrekten Lagerbestandes.
+* Mit dem "neue Zeile-Symbol" ![Neue_Zeile-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/8154c06d-d0bb-4ad3-82b9-9ae162c190d0)
+können Sie eine neue Bestellung erstellen. Es öffnet sich ein Fenster in dem, der Bestellung einen Namen gegeben werden kann. z.b das Datum.
+* Mit Klick auf das "Zauberstab-Symbol" ![Zauberstab-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/5e18094b-1b41-4f32-933c-b5bfd8b0d009)
+werden automatisch diejenigen Artikel der Bestellung zugefügt, von welchen weniger als der Mindestbestand an Lager ist. Es werden jeweils soviele bestellt, dass der für diesen Artikel definierte Höchstbestand erreicht wird. Voraussetzung für die automatische Bestellung, ist das Führen eines korrekten Lagerbestandes.
 * Sie können die Bestellung erst mal abspeichern und später weiterbearbeiten mit dem "Speicher-Symbol".
-* Eine früher gespeicherte Bestellung kann mit dem "Pfeil in die Box" [[Datei:Import-Icon.png]] geöffnet werden.
-* Die Bestellung kann mit dem "Drucker-Symbol" [[Datei:Drucker-Icon.png]] ausgedruckt werden. Dafür ist eine System-Textvorlage namens "Bestellung" notwendig.
-* Falls Sie ein entsprechendes Plugin für Ihren Lieferanten haben, können Sie die Bestellung direkt via Internet oder Modem absenden [[Datei:Bestellübermittlungs-Icon.png]]. 
-* Ist das Plugin "Bestellung mittels IGM-Datei" vorhanden, können Sie die Bestellung über das "I mit Pfeil" [[Datei:IGM-Icon.png]] übermitteln.
-Die selben Funktionen haben Sie im Dropdown [[Datei:Dropdown-Icon.png]].
+* Eine früher gespeicherte Bestellung kann mit dem "Pfeil in die Box" ![Import-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/a787d5f8-e2f7-4098-a5aa-a9d518590f29)
+geöffnet werden.
+* Die Bestellung kann mit dem "Drucker-Symbol" ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/437f4d25-69c3-4c02-92d3-231535f9341e)
+ausgedruckt werden. Dafür ist eine System-Textvorlage namens "Bestellung" notwendig.
+* Falls Sie ein entsprechendes Plugin für Ihren Lieferanten haben, können Sie die Bestellung direkt via Internet oder Modem absenden ![Bestellübermittlungs-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/6b4e0611-d4ee-4108-ba18-14bce326b8ab).
 
+* Ist das Plugin "Bestellung mittels IGM-Datei" vorhanden, können Sie die Bestellung über das "I mit Pfeil" ![IGM-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/aab10929-50ec-4fa7-a54a-56f6b86aedf8)
+ übermitteln.
+Die selben Funktionen haben Sie im Dropdown ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/c54cc643-489b-4957-8ef4-323174548648)
+.
 * Wenn Sie die Bestellung nicht automatisch machen, können Sie aus einem der Fenster links, die Artikel in die Bestellung herüberziehen.
 * Mit der rechten Maustaste auf einen Artikel, können Sie den Artikel aus der Liste entfernen oder die Zahl ändern.
 
 
-Um die Lagerbestände nach Erhalt der Medikamente anzupassen, öffnen Sie die Bestellung und klicken auf das "grüne Häckchen" [[Datei:grünes Häckchen.png]].
+Um die Lagerbestände nach Erhalt der Medikamente anzupassen, öffnen Sie die Bestellung und klicken auf das "grüne Häckchen" ![Grünes_Häckchen](https://github.com/elexis/elexis.github.io/assets/1553397/89d47188-718b-4f87-b801-5ec0abcba03e)
+.
 
 Es öffnet sich ein Fenster mit allen Artikeln der Bestellung. Wenn Sie alle Artikel erhalten haben, können Sie auf "alles markieren" und anschliessend auf "Lagerbestände anpassen" klicken. 
 
-[[Datei:Bestellung einbuchen.png|550x350px|]]
-
-
+![Bestellung_einbuchen](https://github.com/elexis/elexis.github.io/assets/1553397/a9a402c0-f199-4b02-bce3-fa3a627fc38c)
 
 ## Plugins für Bestellungen
 
