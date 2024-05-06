@@ -1905,9 +1905,7 @@ In den Einstellungen unter ''Laborwerte - Roche Laborblatt'' können Sie diverse
 
 Diese View dient dazu, alle Laborwerte anzuzeigen, welche noch nicht als gesehen markiert worden sind, und erlaubt es auch gleich, sie als gesehen zu markieren.
 
-[[Datei:Labneu1.png]]
-
-
+![Labneu1](https://github.com/elexis/elexis.github.io/assets/1553397/04ed2fc9-6346-486f-baf3-095de675c2ad)
 
 * Werte ausserhalb des Referenzbereichs werden rot dargestellt. 
 * Man kann gesehene Werte mit einem Häkchen in der Checkbox links markieren. Nach einiger Zeit werden diese dann aus der Liste entfernt (Solange sie noch nicht entfernt sind, kann man die Markierung mit einem erneuten Klick wieder löschen). 
@@ -1922,9 +1920,7 @@ Diese View dient dazu, alle Laborwerte anzuzeigen, welche noch nicht als gesehen
 Die Medikationsliste zeigt die aktuelle Medikation des Patienten mit Fixmedikation, Reservemedikation und Symptomatika (Grippemittel etc). Symptomatika  werden 30 Tage nach Verordnung automatisch aus der Liste entfernt. <br />
 Die 'Historie' umfasst alle dem Patienten je abgegebenen/rezeptierten Medikamente.
 
-
 Die Medikationsliste ist ein separates Plugin und ab Elexisversion 3.1 erhältlich.
-
 
 Eine genaue Anleitung finden Sie separat unter: [https://wiki.elexis.info/Medikamentenliste Medikamentenliste]
 
@@ -1932,16 +1928,17 @@ Eine genaue Anleitung finden Sie separat unter: [https://wiki.elexis.info/Medika
 
 In der Fixmedikationsliste sind alle Fix- und Dauermedikationen eines Patienten ersichtlich.
 
-[[Datei:View-Fixmedikation.png|300x170px|]]
-
+![View-Fixmedikation](https://github.com/elexis/elexis.github.io/assets/1553397/69dbc7e6-d7f0-4556-b4e5-50775a10ede2)
 
 * Sie können Medikamente aus dem Artikel-Fenster oder aus einem Rezept in diese View ziehen oder auch Artikel aus der Fixmedikation in ein Rezept.
 * Mit Klick auf "Hinzu..." öffnen Sie die Artikel-View.
 * Mit Klick auf "Liste..." erstellen Sie eine Einnahmeliste für den Patienten. Dazu muss eine Textvorlage namens Einnahmeliste existieren, und diese muss an einer Stelle den Platzhalter [Medikamentenliste] enthalten.
 * Mit Klick auf "Rezept..." erstellen Sie ein Rezept mit der Dauermedikation. Hierzu muss ebenfalls eine Textvorlage namens Rezept existieren, welche an einer Stelle den Platzhalter [Rezeptzeilen] enthält. 
-* Um die Fixmedikation in die Zwischenablage zu speichern klicken Sie auf das "Kopier-Symbol" [[Datei:Kopier-Icon.png]].
-* Mit dem "Pillen-Symbol" [[Datei:Medikamenteninteraktions-Icon.png]] (nur vorhanden wenn Plugin abonniert) können Sie die Medikationen auf Interaktionen testen. (Mehr zum Plugin hier: [https://wiki.elexis.info/At.medevit.elexis.epha.interactions https://wiki.elexis.info/At.medevit.elexis.epha.interactions])
-* Mit dem "Swissmedic-Symbol" [[Datei:Swissmedic-Icon.png]] (nur vorhanden wenn Plugin abonniert) gelangen Sie auf die Swissmedic-Seite. (Mehr zu Swissmedic hier: [https://wiki.elexis.info/At.medevit.elexis.swissmedic https://wiki.elexis.info/At.medevit.elexis.swissmedic] oder hier: [https://wiki.elexis.info/At.medevit.elexis.decision.feature.feature.group https://wiki.elexis.info/At.medevit.elexis.decision.feature.feature.group])
+* Um die Fixmedikation in die Zwischenablage zu speichern klicken Sie auf das "Kopier-Symbol" ![Kopier-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/9d334210-0c3c-4560-8521-e64788d5a948).
+* Mit dem "Pillen-Symbol" ![Medikamenteninteraktions-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/8cbb2cf8-95bb-4837-9c1e-508ff93e3878)
+ (nur vorhanden wenn Plugin abonniert) können Sie die Medikationen auf Interaktionen testen. (Mehr zum Plugin hier: [https://wiki.elexis.info/At.medevit.elexis.epha.interactions https://wiki.elexis.info/At.medevit.elexis.epha.interactions])
+* Mit dem "Swissmedic-Symbol" ![Swissmedic-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/6e3fdf5a-5c1d-4a00-a4df-067db08f0807)
+ (nur vorhanden wenn Plugin abonniert) gelangen Sie auf die Swissmedic-Seite. (Mehr zu Swissmedic hier: [https://wiki.elexis.info/At.medevit.elexis.swissmedic https://wiki.elexis.info/At.medevit.elexis.swissmedic] oder hier: [https://wiki.elexis.info/At.medevit.elexis.decision.feature.feature.group https://wiki.elexis.info/At.medevit.elexis.decision.feature.feature.group])
 
 ## Impfliste (F.Marty)
 
@@ -1971,21 +1968,18 @@ In der Perspektive "Perzentilen" können Sie Daten erfassen wie Gewicht, Grösse
 
 In der View "Perzentilen V2 Erfassung" sehen Sie das Alter des Patienten. Weiter können Sie die Grösse der Mutter und des Vaters des Kindes eintragen. 
 
-[[Datei:Perzentilen Erfassung.png|400x270px|]]
+![Perzentilen_Erfassung](https://github.com/elexis/elexis.github.io/assets/1553397/fcda938a-f61c-4d20-9c8d-4999d892b968)
 
+Mit dem "grünen Plus" ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/11ee98d5-0db2-4de3-b36e-388ab159de50)] können Sie neue Messwerte eintragen, die dann unten in der Liste aufgeführt werden.
 
-Mit dem "grünen Plus" [[Datei:grünes Plus.png]] können Sie neue Messwerte eintragen, die dann unten in der Liste aufgeführt werden.
-
-[[Datei:neue Perzentilendaten.png|300x300px|]]
+![Neue_Perzentilendaten](https://github.com/elexis/elexis.github.io/assets/1553397/e2ad7ebc-566a-4638-80cb-da4c4df59633)
 
 ### Checkliste
 
-[[Datei:Perzentilen Checkliste.png|220x550px|rechts]]
+![Perzentilen_Checkliste](https://github.com/elexis/elexis.github.io/assets/1553397/78e1d673-6a90-4bb7-bf24-22f2fd1be6a9)
 
-In der View "Perzentilen V2 Checkliste" können Sie mit dem "grünen Plus" [[Datei:grünes Plus.png]] eine neue Checkliste eröffnen. Mit dieser Liste haben sie eine To Do-Liste mit Sachen die Sie noch machen müssen.
-
-
-
+In der View "Perzentilen V2 Checkliste" können Sie mit dem "grünen Plus" ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/e9e48d65-8da2-4bc4-80d9-d0456a9120f8)
+ eine neue Checkliste eröffnen. Mit dieser Liste haben sie eine To Do-Liste mit Sachen die Sie noch machen müssen.
 
 Mit Klick auf eine Zeile können Sie die Pendenz erfolgreich abhacken. Mit einem weiteren Klick wird der Punkt als nicht bestanden markiert. Mit der rechten Maustaste können Sie noch eine Bemerkung hinzufügen, z.B. wie die Pendenz ausgeführt wurde: hat noch Mühe mit..., etc.
 
@@ -1997,18 +1991,18 @@ Weiter können Sie im Rechtsklick-Menü:
 * und die ganze Fragebogen/Checkliste löschen
 
 
-Im "Dropdown" [[Datei:Dropdown-Icon.png]] können Sie auch noch eine CSV-Datei importieren.
+Im "Dropdown" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/7e42d988-dd41-4971-9ff3-4fcc5ed096bf)
+] können Sie auch noch eine CSV-Datei importieren.
 
 ### Perzentilenkurven
 
 Auf der rechten Seite sehen Sie die Perzentilen-Kurven anhand der eingetragenen Messwerten.
 
-[[Datei:Perzentilen-Kurven.png|700x486px|]]
-
+![Perzentilen-Kurven](https://github.com/elexis/elexis.github.io/assets/1553397/87326d29-f146-4961-b3ae-d9b84e0c360a)
 
 Mit den "Männchen-Symbolen" oben rechts können Sie die Kurven für 0-60 Monate oder 1-18 Jahre anzeigen lassen.
 
-Um die Grafiken zu drucken klicken Sie auf das "Drucker-Symbol" [[Datei:Drucker-Icon.png]]. Mit dem Symbol daneben können Sie die Grafik auch als png-Datei exportieren.
+Um die Grafiken zu drucken klicken Sie auf das "Drucker-Symbol" ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/2044551f-c6f0-43bd-aa83-66dd826a63d9). Mit dem Symbol daneben können Sie die Grafik auch als png-Datei exportieren.
 
 # Reminder/Pendenzen
 
@@ -2034,12 +2028,10 @@ Die Anleitung für 3.2 finden Sie unter [https://wiki.elexis.info/Arbeiten_mit_E
 
 
 _Datei => Einstellungen => Anwender => Pendenzen_
-[[Datei:Pendenzgruppen 3.1.png|rechts|400x300px|]]
+![Pendenzgruppen_3 1](https://github.com/elexis/elexis.github.io/assets/1553397/112a6fce-4077-4035-b615-b20d28858f5f)
 
 
 Die Pendenzen können in drei Gruppen eingeteilt werden. (1)
-
-
 
 *Geplant
 
@@ -2047,23 +2039,13 @@ Die Pendenzen können in drei Gruppen eingeteilt werden. (1)
 
 *Überfällig   
 
-
-
-
-
 Mit Doppelklick auf die jeweilige Gruppe, können Farben hinterlegt werden. Die Pendenzen werden dann je nach Status in diesen Farben angezeigt.
 
-
-[[Datei:Pendenzen Farbe ändern.png|300x270px]]
-
-
+![Pendenzen_Farbe_ändern](https://github.com/elexis/elexis.github.io/assets/1553397/9c094452-9fec-472c-a086-e7d983675b01)
 
 Das Häckchen bei ''"Patienten-Wechsel bezogene Reminder immer anzeigen"'' führt dazu, dass Popup-Meldungen auch angezeigt werden, wenn die "Pendenzen-View" geschlossen ist.
 
-
 Es kann zudem gewählt werden, wie die Pendenz angezeigt wird. Zur Auswahl stehen:
-
-
 
 *Name
 
@@ -2071,36 +2053,29 @@ Es kann zudem gewählt werden, wie die Pendenz angezeigt wird. Zur Auswahl stehe
 
 *Patienten Nummer
 
-
-
 Mit den Pfeilen (2) können die Label hinzugefügt oder entfernt werden.
 
+*Name:![Pendenz_Name](https://github.com/elexis/elexis.github.io/assets/1553397/3babd5ab-55b6-43ae-a603-035a648d8fd3)
 
-*Name:[[Datei:Pendenz Name.png]]
+*Name, Vorname, PatientNr.: ![Pendenz_Name_Vorname_Nr](https://github.com/elexis/elexis.github.io/assets/1553397/6fb73fb3-2cd2-4db3-b319-b85ddb186ce2)
 
-
-*Name, Vorname, PatientNr.:[[Datei:Pendenz Name Vorname Nr.png]]
 
 ### Neue Pendenz erstellen
 
 ----
 
-Zuerst muss die View Pendenzen geöffnet werden. Über das „View-öffnen-Icon". [[Datei:View-öffnen Icon.png]]
+Zuerst muss die View Pendenzen geöffnet werden. Über das „View-öffnen-Icon". ![View-öffnen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/6e0d97d3-d205-4087-91b4-d57c85fde0a7)
+
 
 Entweder bei (1) den Namen der View eingeben oder durch die gewünschten Ordner klicken.
 
-[[Datei:Show View Pendenzen.png|300x150px]]
-
-
+![Show_View_Pendenzen](https://github.com/elexis/elexis.github.io/assets/1553397/6f11447b-ca5b-4eed-a314-54595b09d032)
 
 In der View neue Pendenz eröffnen mit dem grünen Plus
 
-[[Datei:neue Pendenz eröffnen 3.1.png|500x23px|]]
+![Neue_Pendenz_eröffnen_3 1](https://github.com/elexis/elexis.github.io/assets/1553397/b21d62ab-f165-44de-beda-5595ac8ad8fa)
 
-
-[[Datei:Pendenzen-erstellen-3.1.png|500x300px|]]
-
-
+![Pendenzen-erstellen-3 1](https://github.com/elexis/elexis.github.io/assets/1553397/a5f82a9f-8cdc-41be-bc1f-c82510d3e412)
 
 :: (1) Im Textfeld wird die Beschreibung eingetragen
 
