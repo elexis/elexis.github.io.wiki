@@ -2117,16 +2117,16 @@ Mit „OK“ wird die Pendenz gespeichert.
 
 In der View „Pendenzen“ kann die gewünschte Pendenz mit Doppelklick geöffnet und verändert werden.
 
-
-[[Datei:Pendenz öffnen 3.1.png|500x300px|]]
+![Pendenz_öffnen_3 1](https://github.com/elexis/elexis.github.io/assets/1553397/c32414a0-54d1-4c7d-ac21-62c9a272b549)
 
 ### Darstellung Pendenzen
 
 ----
 
-[[Datei:Darstellung Pendenzen ändern 3.1.png|rechts|200x120px|]]
+![Darstellung_Pendenzen_ändern_3 1](https://github.com/elexis/elexis.github.io/assets/1553397/ddca6f92-b90a-4e2b-b821-251753eec0fd)
 
-Über das „Dropdown-Symbol“ [[Datei:Dropdown-Icon.png]], kann die Darstellung geändert werden.
+Über das „Dropdown-Symbol“ ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/96bb7567-9561-4ded-ab0b-2e52254aea8b)
+ , kann die Darstellung geändert werden.
 
 Durch anwählen von ''Nur fällige'', ''Von mir erstellte'' und ''Fremde'' werden die Pendenzen entsprechend angezeigt.
 
@@ -2138,7 +2138,7 @@ Mit Klick auf das „grüne Männchen“ [[Datei:Patient aktivieren Symbol.png]]
 
 Das heisst man befindet sich danach in dessen KG.
 
-[[Datei:Darstellung Pendenzen ändern 3.1.png|200x120px|]]
+![Patient_aktivieren_Symbol](https://github.com/elexis/elexis.github.io/assets/1553397/4cb5a60c-dccf-4c43-8f52-d2a6e33f0b0d)
 
 ## Elexisversion 3.2
 
@@ -2151,11 +2151,9 @@ Für 3.0.25 oder 3.1 finden Sie die Anleitung hier: [https://wiki.elexis.info/Ar
 ----
 
 Datei => Einstellungen => Anwender => Pendenzen
-[[Datei:Pendenzgruppen.png|rechts|400x300px]]
+![Pendenzgruppen](https://github.com/elexis/elexis.github.io/assets/1553397/cd150100-c5b1-4f2e-a852-e780e692ef5c)
 
 Die Pendenzen können in vier Gruppen eingeteilt werden. (1)
-
-
 
 *Offen                                                   
 
@@ -2172,26 +2170,19 @@ Die restlichen Einstellungen sind gleich wie unter Pendenzen 3.0.25 und 3.1
 
 ----
 
-
-Zuerst muss die View Pendenzen geöffnet werden. Über das „View-öffnen“ Icon. [[Datei:View-öffnen Icon.png]]
+Zuerst muss die View Pendenzen geöffnet werden. Über das „View-öffnen“ Icon. ![View-öffnen](https://github.com/elexis/elexis.github.io/assets/1553397/f901ff7b-90c7-4cb9-8f24-72c2589d83bd)
 
 Entweder bei (1) den Namen der View eingeben oder durch die gewünschten Ordner klicken.
 
-[[Datei:Show View Pendenzen.png|300x150px]]
-
-
+![Show_View_Pendenzen](https://github.com/elexis/elexis.github.io/assets/1553397/01e641ff-f773-4b83-ae8d-1bf880a31a45)
 
 In der View neue Pendenz eröffnen mit dem grünen Plus
 
-[[Datei:neue Pendenz eröffnen.png|500x23px|]]
+![Neue_Pendenz_eröffnen](https://github.com/elexis/elexis.github.io/assets/1553397/94607197-f78b-432a-9189-93aba6f1ea85)
 
+![Pendenz_erstellen](https://github.com/elexis/elexis.github.io/assets/1553397/48ae8b0e-62e2-4b53-a623-3b11184bbc99)
 
-[[Datei:Pendenz erstellen.png|500x300px|]]
-[[Datei:Anzeige Pendenz auswählen.png|rechts|450x250px||]]
-
-
-
-
+![Anzeige_Pendenz_auswählen](https://github.com/elexis/elexis.github.io/assets/1553397/841a420c-4b3b-4d6e-84b2-6277bc802ee3)
 
 ::(1)	Im Betreff wird eine Kurzbeschreibung gemacht, im Feld darunter dann die genaue Beschreibung.
 
