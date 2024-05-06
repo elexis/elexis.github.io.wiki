@@ -885,17 +885,21 @@ Es gibt verschiedene Suchfelder um nach bestimmten Kontakten zu suchen: Kürzel,
 
 ![Adressen_Perspektive](https://github.com/elexis/elexis.github.io/assets/1553397/b2694a46-5954-419c-b77d-b9036dd6bc40)
 
-Mit dem "Drucker-Symbol" [[Datei:Drucker-Icon.png]] werden die markierten Kontakte in einer Tabelle gedruckt. Dasselbe kann auch über das "Dropdown" [[Datei:Dropdown-Icon.png]] gemacht werden.
+Mit dem "Drucker-Symbol" ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/2fd66785-3810-46c1-9a4d-acc33efc364c)
+werden die markierten Kontakte in einer Tabelle gedruckt. Dasselbe kann auch über das "Dropdown" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/ad6faf66-e6d3-4af9-9d4e-a94220f16eec)
+ gemacht werden.
 
-Mit dem "grünen Plus" [[Datei:grünes Plus.png]] wird ein neuer Kontakt erstellt.
+Mit dem "grünen Plus" ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/01261545-0ff4-4aad-903f-5bda51768c24)
+wird ein neuer Kontakt erstellt.
 
 ## Neuen Kontakt erstellen
 
-Um einen neuen Kontakt zu erstellen, geben Sie in die Suchfelder den Namen ein. Anschliessend klicken Sie auf das "grüne Plus" [[Datei:grünes Plus.png]] und ergänzen die Kontaktdaten.
+Um einen neuen Kontakt zu erstellen, geben Sie in die Suchfelder den Namen ein. Anschliessend klicken Sie auf das "grüne Plus" ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/904984ac-aa93-4c6c-b120-f1805e8ca7d2)
+ und ergänzen die Kontaktdaten.
 
 **Wichtig:** In der ersten Zeile muss angegeben werden, was erfasst wird: Patient, Anwender, Labor, usw.
 
-[[Datei:Kontakt erfassen.png|512x386px|]]
+![Kontakt_erfassen](https://github.com/elexis/elexis.github.io/assets/1553397/99924588-654e-4dd0-a5b9-f6964a57e9d0)
 
 ## Kontakt-Detail
 
@@ -909,11 +913,9 @@ Ist ein Kontakt angewählt, erscheinen im unteren Teil der Perspektive die genau
 
 * Das Feld "Externe ID" dient dazu eine im Prinzip beliebig grosse Anzahl von extern vergebenen Identifikationen (XID) festzuhalten. Durch Klick auf das blaue "Externe ID" öffnet sich ein Dialog in dem alle eingetragenen XID’s dargestellt werden. Beispiele für XID’s sind etwa EAN, BAG-Nummer, Sozialversicherungsnummer/AHV-Nummer etc.
 
-[[Datei:Adressen extIDs.png|512x216px|]]
-
+![Adressen_extIDs](https://github.com/elexis/elexis.github.io/assets/1553397/3d34ed78-335d-4825-b07f-3422aae2106c)
 
 * In der untersten Zeile steht die Postanschrift des betreffenden Kontakts. Dies ist die Adresse, wie sie beispielsweise im Adressfeld von Briefen oder Rechnungen oder auf Adressetiketten erscheinen soll. Mit Klick auf das blaue Wort Anschrift öffnet sich die Anschrifteingabe-Dialogbox ,wo Sie beliebigen Text eingeben können. (Klick auf den Button Postanschrift erstellt eine Standard-Anschrift aus den vorhandenen Adressangaben)
-
 
 Mit dem Briefumschlag-Symbol rechts können Sie eine Adressetikette für den betreffenden Kontakt ausdrucken.
 
@@ -942,7 +944,7 @@ Alles was eingekauft, gelagert, abgegeben oder rezeptiert werden kann, ist ein A
 
 Der Artikelstamm erlaubt es auf einfache Art, anhand der in der Schweiz öffentlich zugänglichen Daten für Medikamente, alle zugelassenen Medikamente, MiGel und einige andere Produkte in Elexis einzubinden und verrechnen zu können.
 
-Genaueres finden Sie hier: [https://wiki.elexis.info/At.medevit.ch.artikelstamm https://wiki.elexis.info/At.medevit.ch.artikelstamm]
+Genaueres finden Sie unter [at.medevit.ch.artikelstamm](https://github.com/elexis/elexis-3-base/blob/master/bundles/at.medevit.ch.artikelstamm/readme.md)
 
 ## Eigenartikel
 
