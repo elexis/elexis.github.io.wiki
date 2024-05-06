@@ -1230,8 +1230,6 @@ In Elexis gibt es diverse Plugins für die Medikamenten-Bestellung bei den Herst
 
 Briefe können in der Perspektive "Briefe" erstellt werden.
 
-
-
 ## Einstellung Textverarbeitungssystem
 
 Für das Erstellen von Briefen, Rezepten, Zeugnissen etc. muss Elexis auf ein Textprogramm zugreifen können. Zb. Word, OpenOffice, etc.
@@ -1241,16 +1239,13 @@ Im Abo Managment müssen Sie zuerst das gewünschte Plugin installieren. Unter "
 
 Nach dem Sie das Plugin installiert haben, finden Sie in den Einstellungen unter ''Textverarbeitung'' die zur Verfügung stehenden Programme. 
 
-[[Datei:Einstellung-Textverarbeitung.png|350x440px|]]
-
+![Einstellung-Textverarbeitung](https://github.com/elexis/elexis.github.io/assets/1553397/a7e52221-5e97-42b7-bfd8-207b19d12dd8)
 
 Wählen Sie das bevorzugte an. In den Untereinstellungen von Textverarbeitung finden Sie die Einstellungen für die einzelnen Programme. z.B. für das Word müssen keine weiteren Einstellungen vorgenommen werden, jedoch wenn Sie OpenOffice verwenden muss dieses noch mit dem Elexis verknüpft werden.
 
-
-[[Datei:Einstellung-OpenOffice.png|700x420px|]]
+![Einstellung-OpenOffice](https://github.com/elexis/elexis.github.io/assets/1553397/9f555bbf-cbbd-4535-a32d-f187477c5e16)
 
 Unter ''OpenOffice'' müssen Sie als erstes das Programm verknüpfen, klicken Sie dazu auf "Define". Es wird dann automatisch nach einem OpenOffice gesucht. Wenn es dann gefunden wurde, klicken Sie es im unteren Teil des Fensters an. Sie gelangen dann zum vorherigen Fenster zurück, wo Sie das Ganze nur noch mit ''Apply und Ok'' bestätigen müssen.
-
 
 Nach einem Neustart von Elexis sollte das Textprogramm dann zur Verfügung stehen.
 
@@ -1318,8 +1313,7 @@ Sie finden auf unserer Homepage auch Benutzervorlagen. Z.B Überweisungsschreibe
 Platzhalter werden als gewöhnlicher, in eckige Klammern gesetzter Text der Form [Datentyp.Feld] eingetragen, wie z.B. [Patient.Vorname].
 In der View "Platzhalter" finden Sie einen Grossteil der vorhandenen Platzhalter. 
 
-[[Datei:View-Platzhalter.png|300x340px|]]
-
+![View-Platzhalter](https://github.com/elexis/elexis.github.io/assets/1553397/ff65a10d-6718-4d13-8ed4-40ff919f0e80)
 
 Wenn Sie ein Dokument erstellen, können Sie die Platzhalter einfach per Drag&Drop hinüberziehen. '''Wichtig:''' Der Platzhalter muss mit den Klammern gleich formatiert sein. Wenn z.B. die letzte Klammer ''']''' '''fett''' geschrieben ist und der Rest nicht, funktioniert der Platzhalter nicht und wird dadurch nicht ausgefüllt.
 
@@ -1327,29 +1321,34 @@ Wenn Sie ein Dokument erstellen, können Sie die Platzhalter einfach per Drag&Dr
 
 In der View "Briefauswahl" sehen Sie alle erstellten Dokumente eines Patienten. Zu unterst können Sie die Dokumente sortieren.
 
-[[Datei:View-Briefauswahl.png|450x400px|]]
-
+![View-Briefauswahl](https://github.com/elexis/elexis.github.io/assets/1553397/5fe98185-e1e8-4c4f-b68a-a24b70a2b89d)
 
 Mit dem "grünen Plus-Symbol" [[Datei:neues Dokument-Icon.png]] können Sie einen neuen Brief erstellen. Es öffnet sich ein Fenster mit allen Vorlagen. Mit Doppelklick können Sie die gewünschte Vorlage auswählen.
 
-[[Datei:Brief erstellen.png|600x280px|]]
+![Brief_erstellen](https://github.com/elexis/elexis.github.io/assets/1553397/4f05f7ec-88b6-4e8c-a159-74e47c79a1ab)
 
-Nach dem Auswählen der Vorlage öffnet sich der Brief. Je nach Vorlage müssen Sie noch Änderungen vornehmen. Mit dem "Drucker-Symbol" [[Datei:Drucker-Icon.png]] können Sie den Brief drucken.
+Nach dem Auswählen der Vorlage öffnet sich der Brief. Je nach Vorlage müssen Sie noch Änderungen vornehmen. Mit dem "Drucker-Symbol"
+![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/b92ac25d-e4be-4f48-9b72-fc80d08629c8)
+können Sie den Brief drucken.
 
-Mit dem "Umbenennen-Symbol" [[Datei:Dokument umbenennen-Icon.png]] können Sie den Name des Briefes ändern.
+Mit dem "Umbenennen-Symbol" ![Dokument_umbenennen-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/94cddc9b-9882-481d-b898-9d4598bc654e)
+ können Sie den Name des Briefes ändern.
 
-Mit dem "Löschen-Symbol" [[Datei:Dokument löschen-Icon.png]] wird das Dokument gelöscht.
+Mit dem "Löschen-Symbol" ![Dokument_löschen-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/20e7263a-713a-4511-a8f7-42dd0494f3d6)
+ wird das Dokument gelöscht.
 
-
-Im "Dropdown" [[Datei:Dropdown-Icon.png]] finden Sie die selben Funktionen.
+Im "Dropdown" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/51e827da-0f2f-4b44-a421-b70449dc4dff)
+] finden Sie die selben Funktionen.
 
 ## Briefe-View
 
 In der Briefe-View wird der Brief angezeigt und kann auch verändert werden (Darstellung des Textprogramms).
 
-Im "Dropdown" [[Datei:Dropdown-Icon.png]] haben Sie verschiedene Möglichkeiten
+Im "Dropdown" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/9d9af7bc-5a01-4105-9830-810adf6844a7)
+ haben Sie verschiedene Möglichkeiten
 
-* [[Datei:grünes Plus.png]] Neues Dokument
+* ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/a54ed620-a88c-47b1-b992-69874c6eedf9)
+ Neues Dokument
 :Es wird ein leeres Dokument zum bearbeiten geöffnet.
 * Brief öffnen
 :Sämtliche Dokumente des Patienten werden aufgelistet und können mit einem Doppelklick geöffnet und angesehen werden.
@@ -1368,16 +1367,15 @@ Im "Dropdown" [[Datei:Dropdown-Icon.png]] haben Sie verschiedene Möglichkeiten
 
 Das neue Textvorlagenmanagement ermöglicht eine übersichtlichere Darstellung der vorhandenen und vom System benötigten Vorlagen. (ab Elexisversion 3.1.)
 
-[[Datei:Vorlagenmgmt.png]]
-
+![Vorlagenmgmt](https://github.com/elexis/elexis.github.io/assets/1553397/e8140d5c-4d19-4df5-b6c7-1d5831a416fb)
 
 In einer späteren Version wird der automatische Bezug von Medelexis-Vorlagen möglich sein.
-
 
 Im Vorlagen-Management ist in der ersten Spalte durch ein rotes Ausrufezeichen "!" gekennzeichnet, welche benötigten Systemvorlagen fehlen. Sind die Systemvorlagen vorhanden, erhalten sie ein blaues Zeichen. Vorlagen ohne Zeichen sind Benutzervorlagen. In der zweiten Spalte sehen Sie die Namen der Vorlagen. Weiter ist der Dokumenttyp und für welchen Mandanten die Vorlage ist, ersichtlich. In der Spalte der Adressabfrage kann eingestellt werden, ob beim Öffnen eines Briefes ein Fenster für die Kontaktauswahl für den Absender erscheinen soll. Unter Drucker und Schacht können Druckereinstellungen direkt pro Vorlage vorgenommen werden. Für die Vorlage können Drucker und Schacht eingerichtet werden. In der letzten Spalte wird beschrieben für was die Vorlage genutzt wird.
 
 
-Oben rechts können mit dem "Import-Symbol" [[Datei:Import-Icon.png]] neue Vorlagen importiert werden.
+Oben rechts können mit dem "Import-Symbol" ![Import-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/ef65f74d-a586-4155-aaf6-a9fbdbc2771a)
+ neue Vorlagen importiert werden.
 
 # ICPC
 
@@ -1403,7 +1401,6 @@ Diese Anleitung stammt von einer älteren Elexisversion. Der Unterschied zu den 
 
 In der Patienten-View befinden sich alle erfassten Patienten.
 
-
 Ein Patient kann nach verschiedenen Kriterie gesucht werden. Nach der PatientenNr, dem Namen, dem Vornamen oder dem Geburtsdatum.
 
 * Bei Namen und Vornamen gilt:
@@ -1416,29 +1413,24 @@ Ein Patient kann nach verschiedenen Kriterie gesucht werden. Nach der PatientenN
 
 In den Einstellungen unter ''Anwender - Ansicht'' können die anzuzeigenden Suchfelder eingerichtet werden. Mit Klick auf die Beschriftung der Suchfelder, wird die ganze Liste danach sortiert.
 
-
 ### Patient erfassen
 
 Geben Sie die Patientendaten in die Suchfelder ein und klicken Sie anschliessend auf das grüne Plus. Im nachfolgenden Feld können Sie die Patientendaten ergänzen.
 
-[[Datei:Patient erfassen.png|400x200px|]]
-
+![Patientendaten-erfassen](https://github.com/elexis/elexis.github.io/assets/1553397/5ddc3bf7-e803-475f-818f-7977e40916f0)
 
 Alternativ können sie auch alle Patientendaten erst nach dem Klick auf das grüne Plus eingeben.
 
-
 Je mehr Angaben erfasst werden, desto besser, es muss aber nicht zwingend alles ausgefüllt werden.
 
-
-[[Datei:Patientendaten erfassen.png|450x250px|]]
-
+![Patientendaten-erfassen](https://github.com/elexis/elexis.github.io/assets/1553397/9959da68-b9c4-4754-920f-1439ce2f7ceb)
 
 ### Filter
 
-Mit der Taste Filter [[Datei:Filter-Icon.png]] öffnen und schliessen Sie eine Filterbox, in der Sie bestimmte Kriterien eingeben können, nach denen die Liste gefiltert wird.
+Mit der Taste Filter ![Filter-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/56dea3f6-742a-46de-8ef3-1bcb827d4eff)
+ öffnen und schliessen Sie eine Filterbox, in der Sie bestimmte Kriterien eingeben können, nach denen die Liste gefiltert wird.
 
-
-[[Datei:Patienten Filter.png|220x130px|]]
+![Patienten_Filter](https://github.com/elexis/elexis.github.io/assets/1553397/a592a9df-5d6a-49b3-abcb-1e72acfa89a0)
 
 Sie können den Filter auf verschiedene Weise beeinflussen:
 
@@ -1473,16 +1465,13 @@ Mit der Covercard können Sie anhand der Krankenkasse Patienten erfassen.
 
 Klicken Sie dafür auf das Covercard-Symbol.
 
-[[Datei:Covercard-Symbol.png]]
-
+![Covercard-Symbol](https://github.com/elexis/elexis.github.io/assets/1553397/81a65c95-a097-4a43-b508-04d5e41df27f)
 
 Es öffnet sich der Dialog "Import von externen Daten", bitte setzen Sie nun die Covercard in den Leser ein. Die Abfrage erfolgt automatisch.
 
-[[Datei:Import von externen Daten.png|400x230px|]]
-
+![Import_von_externen_Daten](https://github.com/elexis/elexis.github.io/assets/1553397/d8995736-c7f0-48d8-a8af-301cf26c5674)
 
 Bitte beachten Sie, dass der HIN Client für die Abfrage eingeschaltet und aktiv sein muss.
-
 
 Die Patientendaten werden anhand des Namens, des Vornamens und des Geburtsdatums abgeglichen.
 
@@ -1497,10 +1486,7 @@ In den Einstellungen unter ''Datenaustausch - Covercard'' können Sie Server-Adr
 
 Um die eingetragenen Patientendaten zu ändern, kann mit Doppelklick auf den Patient, das Detailfenster geöffnet werden. Unter ''Adresse und Details'' können die Angaben angepasst werden.
 
-
-[[Datei:PatEigenschaften_Adresse.png|360x295px|]] [[Datei:PatEigenschaften_Details.png|360x295px|]]
-
-
+![PatEigenschaften_Adresse](https://github.com/elexis/elexis.github.io/assets/1553397/654a298c-c38f-41e2-ba9c-f1086dcce7a6)
 
 Als Alternative kann die Patienten Detail-View verwendet werden.
 
@@ -1508,11 +1494,9 @@ Als Alternative kann die Patienten Detail-View verwendet werden.
 
 Im Patienten Detail sind alle Angaben des Patienten ersichtlich. Neben Namen und Adresse werden auch die Diagnosen, persönliche Anamnese, Allergien, Fixmedikation und weiteres angezeigt. Um Änderungen vornehmen zukönnen, muss als erstes der Blattschutz aufgehoben werden.
 
-[[Datei:Patientendetail Blattschutz.png]]
-
+![Patientendetail_Blattschutz](https://github.com/elexis/elexis.github.io/assets/1553397/717a8da4-7092-4d12-8dec-faed9c30f537)
 
 Anschliessend können alle nötigen Felder bearbeitet werden.
-
 
 Die Zeile '''Anschrift''' zeigt die Postanschrift des Patienten an. Diese kann durch Klick auf den blauen Text "Anschrift" geändert werden. 
 
@@ -1530,26 +1514,25 @@ Ein Fall sammelt alle Konsultationen, die mit einem gemeinsamen Abrechnungssyste
 
 Die View "Fälle" listet alle für den aktuell selektierten Patienten existierenden Fälle auf.
 
-
 * Das Symbol links von der Fallbezeichnung gibt an, ob alle für die Verrechnung des Falles notwendigen Daten vorhanden sind: Wenn es grün ist, ist die Rechnungserstellung möglich, wenn es rot ist, fehlen noch eine oder mehrere Angaben. Welche Angaben mindestens notwendig sind, hängt vom Abrechnungssystem ab. So ist für Fälle, die nach dem KVG abgerechnet werden, die Angabe eines Rechnungsempfängers, eines Versicherers und der Versichertennummer notwendig. Bei Fällen, die nach UVG abgerechnet werden, muss eine Fallnummer vorhanden sein. Bei Privatrechnungen wird mindestens ein Rechnungsempfänger anzugeben sein. (Welche Angaben notwendig sind, kann in den Einstellungen eingerichtet werden. Beschreibung weiter unten.)
-* Klick auf das "Filtersymbol" [[Datei:Filter-Icon.png]] in der Titelzeile der View führt dazu, dass nur noch diejenigen Konsultationen in der Konsultationsliste angezeigt werden, welche zum gerade ausgewählten Fall gehören. Wenn ein anderer Fall angeklickt wird, wird die Liste erneut gefiltert. Erneuter Klick auf das Filter-Symbol schaltet den Filter wieder aus.
+* Klick auf das "Filtersymbol" ![Filter-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/ea263399-bcf7-4ed4-88d4-27efa93b533c)
+ in der Titelzeile der View führt dazu, dass nur noch diejenigen Konsultationen in der Konsultationsliste angezeigt werden, welche zum gerade ausgewählten Fall gehören. Wenn ein anderer Fall angeklickt wird, wird die Liste erneut gefiltert. Erneuter Klick auf das Filter-Symbol schaltet den Filter wieder aus.
 * Rechtsklick auf einen Fall öffnet dessen Kontextmenü. Dieses enthält die folgenden Punkte:
 :* **Fall löschen**
 ::Dies ist nur möglich, wenn Sie die dazu notwendigen Rechte haben, und wenn zu diesem Fall keine Konsultationen mehr existieren.
 :* **Fall bearbeiten**
 ::Dies öffnet eine weitere View, in der Details zum aktuell ausgewählten Fall eingegeben werden können. (Weitere Details unter "Fall ändern" weiter unten)
+
 :* **Fall wieder öffnen**
 ::Damit kann man einen bereits geschlossenen Fall wieder öffnen.
 :* **Rechnung erstellen**
 ::Hiermit lässt sich über alle unverrechneten Konsultationen des aktuellen Falls und des aktuellen Mandanten (je nach Berechtigung auch mehrere Mandanten) eine Rechnung erstellen. Dies ist eine Abkürzung des normalen Wegs der Rechnungserstellung und eignet sich vor allem für Sofortrechnungen einzelner Konsultationen oder Leistungen.
 
-
 ### Fall eröffnen
 
 Um einen neuen Fall zu eröffnen, klicken Sie in der Fälle-View auf das grüne Plus.
 
-[[Datei:Fall eröffnen.png]]
-
+![Fall_eröffnen](https://github.com/elexis/elexis.github.io/assets/1553397/57d7db5c-c716-402b-b57a-76e9c53ee901)
 
 Es öffnet sich die View "Fall".
 
@@ -1560,9 +1543,7 @@ Spätestens zur Rechnungsstellung müssen Rechnungsempfänger, Kostenträger und
 
 Sobald einmal eine Kons als Rechnung ausgegeben wurde, kann der Fall nicht mehr verändert werden.
 
-
-[[Datei:Neuer Fall.png]]
-
+![Neuer_Fall](https://github.com/elexis/elexis.github.io/assets/1553397/57b427f8-c938-4b18-8984-15f14c2af923)
 
 Blau unterstrichene Schriftzüge öffnen die Adressauswahl.
 Mit Ok wird der Fall bestätigt.
@@ -1571,8 +1552,7 @@ Mit Ok wird der Fall bestätigt.
 
 Ein Doppelklick auf einen Fall öffnet dessen Details in der View "Fall". Änderungen können solange gemacht werden, bis eine Rechnung erstellt wurde. Anschliessend können nur noch fakultative Felder geändert werden.
 
-[[Datei:View Fall.png]]
-
+![View_Fall](https://github.com/elexis/elexis.github.io/assets/1553397/5c53af2a-3b2d-48a3-9eb4-9731e8734661)
 
 ### Einstellungen Fälle
 
@@ -1581,14 +1561,12 @@ Unter ''Abrechnungssysteme'' werden die erfassten Abrechnungsgesetze angezeigt. 
 
 Wenn Sie neue Felder hinzufügen, achten Sie sich auf die Rechtschreibung. Ist zum Beispiel Versicherungsnummer falsch geschrieben, wird auf den Rechnungen dieses Abrechnungssystem die Versicherungsnummer nicht ausgefüllt.
 
-
-[[Datei:Abrechnungssystem.png|400x500px|]] [[Datei:Abrechnungssystem definieren.png|350x700px|]]
-
+![Abrechnungssystem](https://github.com/elexis/elexis.github.io/assets/1553397/5ff7db90-502b-4cdd-9017-47e37803fe59)
+![Abrechnungssystem_definieren](https://github.com/elexis/elexis.github.io/assets/1553397/6f3bfaa4-5c2d-4553-8277-434bf28a9d34)
 
 ### Fälle und Kons
 
 Diese View listet Fälle und dazugehörige Konsultationen (Nur Titel ohne Texte) auf.
-
 
 Wenn im oberen Bereich ein Fall angeklickt wird, werden im unteren Bereich die zu diesem Fall gehörenden Konsultationen angezeigt. Wenn eine Konsultation angeklickt wird, wird diese Konsultation in der Konsultations-View angezeigt.
 
@@ -1608,9 +1586,7 @@ Das Datum von heute wird angezeigt (2) und der aktuelle Fall (3).
 
 In dem grossen Feld kann nun der Konsultationstext eingegeben werden (4). 
 
-
-[[Datei:Kons eröffnen.png]]
-
+![Kons_eröffnen](https://github.com/elexis/elexis.github.io/assets/1553397/e78f7135-5372-47a7-908b-8d72e93a2e28)
 
 Wenn in der Konsultation immer ein gleich bleibendes Schema benutz wird, kann ein Makro dazu verwendet werden. 
 Beispiel: Damit ein Arzt nicht immer zuerst 
@@ -1628,16 +1604,15 @@ schreiben muss kann er ein Makro setzt. Dafür muss er einmalig den gewünschten
 
 Es können auch einige einfache Textauszeichnungen gemacht werden: Ein Wort am Anfang einer Zeile, welches von einem Doppelpunkt gefolgt ist, wird fett gedruckt. Ebenso ein Wort zwischen zwei *. Ein Wort zwischen zwei / wird kursiv geschrieben.
 
-
-[[Datei:Kons Rechtemausmenü.png]]
+![Kons_Rechtemausmenü](https://github.com/elexis/elexis.github.io/assets/1553397/29bac9b4-f848-4be5-a814-d88052aac3ac)
 
 Im Rechtsklickmenü der Kons kann auch direkt ein Labor verordnet, ein Bild eingefügt, eine Notiz gemacht oder ein Begriff in Wikipedia gesucht werden. 
 
 
-Weitere Funktionen stehen im Menü, welches durch das Symbol [[Datei:Dropdown-Icon.png]] gekennzeichnet ist, zur Verfügung.
+Weitere Funktionen stehen im Menü, welches durch das Symbol ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/f6ffd2bd-a4b9-450b-9e4a-f21c8b011e39)
+ gekennzeichnet ist, zur Verfügung.
 
-[[Datei:Dropdown Kons View.png]]
-
+![Dropdown_Kons_View](https://github.com/elexis/elexis.github.io/assets/1553397/432528cf-e902-4b9d-96b4-4fc7d96da82b)
 
 * Sobald eine Kons verändert wird, wird eine neue Revision erstellt. Mit ''nächste und vorherige Version'' kann zwischen den einzelnen Revisionen gewechselt werden. Somit kann nachvollzogen werden, was vor der letzten Änderung in der Kons stand.
 
@@ -1677,30 +1652,31 @@ In der View "Konsultationen" (ab Version 3.2 heisst die View "Verlauf") sind all
 
 In dieser Liste sehen Sie auch gleich den Status der Kons ob sie bereits abgerechnet ist, bezahlt oder ob eine Mahnung verschickt wurde.
 
-[[Datei:View-Konsultationen.png|250x480px|]]
+![View-Konsultationen](https://github.com/elexis/elexis.github.io/assets/1553397/6d7a92b5-c124-4e22-9d88-4d32fa7fa869)
 
+Klick auf das Filter-Symbol ![Filter-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/12b302c4-2657-4500-95b0-e08d4f4acf7f)
+ rechts oben öffnet den Filter-Dialog. Hier können Sie bestimmte Kriterien eingeben, nach denen die angezeigten Konsultationen gefiltert werden sollen (d.h. es werden nur noch diejenigen Konsultationen angezeigt, die den Filterbedingungen entsprechen). Im oberen Feld können Sie angeben, ob nur Konsultationen eines bestimmten Falls oder aller Fälle angezeigt werden sollen. Im unteren Feld können Sie Suchbegriffe eingeben, welche im Konsultationstext vorkommen müssen. Mehrere Suchbegriffe können mit AND, OR, NOT, AND NOT und OR NOT miteinander verknüpft werden. Ganz unten können Sie schliesslich noch angeben, ob Gross/Kleinschreibung beachtet werden soll, oder ob Suchbegriffe als reguläre Ausdrücke betrachtet werden sollen.
 
-Klick auf das Filter-Symbol [[Datei:Filter-Icon.png]] rechts oben öffnet den Filter-Dialog. Hier können Sie bestimmte Kriterien eingeben, nach denen die angezeigten Konsultationen gefiltert werden sollen (d.h. es werden nur noch diejenigen Konsultationen angezeigt, die den Filterbedingungen entsprechen). Im oberen Feld können Sie angeben, ob nur Konsultationen eines bestimmten Falls oder aller Fälle angezeigt werden sollen. Im unteren Feld können Sie Suchbegriffe eingeben, welche im Konsultationstext vorkommen müssen. Mehrere Suchbegriffe können mit AND, OR, NOT, AND NOT und OR NOT miteinander verknüpft werden. Ganz unten können Sie schliesslich noch angeben, ob Gross/Kleinschreibung beachtet werden soll, oder ob Suchbegriffe als reguläre Ausdrücke betrachtet werden sollen.
-
-
-[[Datei:Konsultations-Filter.png|611x235px|]]
+![Konsultations-Filter](https://github.com/elexis/elexis.github.io/assets/1553397/d2e8cec4-58a8-4c91-8374-0c91caab15c7)
 
 ## Kons nach Datum/ Heute
 
 Die View "Kons nach Datum oder Heute" dient dazu, Konsultationen eines bestimmten Zeitraums darzustellen.
 
-[[Datei:Heute.png|200x386px|]]
-
+![Heute](https://github.com/elexis/elexis.github.io/assets/1553397/163e4de5-c534-4228-80ee-b4617a65297a)
 
 * Sie gibt einen Überblick über Verrechnung und verrechnete Zeit jeder Konsultation einzeln und der Summe davon.
 * Durch anklicken der entsprechenden Checkbox können Sie angeben, ob offene oder abgerechnete Konsultationen (oder beides) angezeigt werden sollen.
 * Zudem kann auch nach dem Abrechnungssystem gefilter werden.
-* In den Datumsfeldern können Sie Start- und Enddatum des gewünschten Zeitraums angeben. Nach jeder Änderung müssen Sie auf den "Aktualisierungs"-Knopf  [[Datei:Reset-Knopf.png]] klicken, damit die Liste neu gezählt wird.
+* In den Datumsfeldern können Sie Start- und Enddatum des gewünschten Zeitraums angeben. Nach jeder Änderung müssen Sie auf den "Aktualisierungs"-Knopf ![Reset-Knopf](https://github.com/elexis/elexis.github.io/assets/1553397/0565d7c2-dce3-4abb-b648-9ff618ec3f2f)
+ klicken, damit die Liste neu gezählt wird.
 * Im unteren Abschnitt der View sehen Sie die Gesamtzahl der Konsultationen im gewählten Zeitraum, sowie die (vom Abrechnungssystem her vorgegebene) verrechnete Zeit und den verrechneten Betrag.
 * Im Feld darunter sehen Sie dieselben Angaben für die aktuell markierte Konsultation.
 Sie können diese View also auch verwenden, um Abends kurz die Konsultationen des Tages durchzugehen um unverrechnete oder falsch verrechnete zu korrigieren. 
-* Ausserdem erlaubt diese View einfache statistische Funktionen: Wenn Sie die Taste "Filter" [[Datei:Filter-Icon.png]] klicken, öffnet sich im oberen Teil der View eine Filterbox. Sie können aus einem Verrechnungsfenster diejenigen Positionen in diese Box ziehen, die Sie zählen wollen. Beim nächsten Einlesen zählt die View dann nur noch solche Konsultationen, bei denen eine der gewünschten Leistungen verrechnet wurde und listet dann (beim Ausdrucken), die Leistungen und Gesamtbeträge separat auf.
-*Im "Dropdow-Menü" [[Datei:Dropdown-Icon.png]] finden Sie die Option "Liste drucken". Dadurch öffnet sich ein Fenster mit einer Tabelle, welche die angezeigten Konsultationen auflistet und ausdrucken lässt.
+* Ausserdem erlaubt diese View einfache statistische Funktionen: Wenn Sie die Taste "Filter" ![Filter-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/0a47a06e-016e-4ca0-aba3-f8647b748e27)
+ klicken, öffnet sich im oberen Teil der View eine Filterbox. Sie können aus einem Verrechnungsfenster diejenigen Positionen in diese Box ziehen, die Sie zählen wollen. Beim nächsten Einlesen zählt die View dann nur noch solche Konsultationen, bei denen eine der gewünschten Leistungen verrechnet wurde und listet dann (beim Ausdrucken), die Leistungen und Gesamtbeträge separat auf.
+*Im "Dropdow-Menü" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/fc010d63-d59b-4996-8786-9246406c2180)
+ finden Sie die Option "Liste drucken". Dadurch öffnet sich ein Fenster mit einer Tabelle, welche die angezeigten Konsultationen auflistet und ausdrucken lässt.
 * Für detailliertere Statistiken können Sie ebenfalls im Dropdown-Menü die Option "Statistik" auswählen. Dies liefert eine Datei im CSV- Format, die mit anderen Programmen wie OpenOffice.org calc oder Microsoft Excel eingelesen und statistisch aufbereitet werden kann. Diese Datei enthält alle abgerechneten Positionen mit Häufigkeit, Kosten und Umsatz.
 
 ## Rezept
