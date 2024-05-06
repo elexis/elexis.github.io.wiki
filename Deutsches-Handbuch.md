@@ -2005,10 +2005,9 @@ Die Anleitung für 3.2 finden Sie unter [https://wiki.elexis.info/Arbeiten_mit_E
 
 ----
 
-
 _Datei => Einstellungen => Anwender => Pendenzen_
-![Pendenzgruppen_3 1](https://github.com/elexis/elexis.github.io/assets/1553397/112a6fce-4077-4035-b615-b20d28858f5f)
 
+![Pendenzgruppen_3 1](https://github.com/elexis/elexis.github.io/assets/1553397/112a6fce-4077-4035-b615-b20d28858f5f)
 
 Die Pendenzen können in drei Gruppen eingeteilt werden. (1)
 
