@@ -1926,14 +1926,11 @@ Mit dem Impfplan-Plugin können Impfungen eines Patienten eingetragen und nachge
 Eine genaue Anleitung zu der Impfliste von F. Marty finden Sie im nachfolgenden Link: [https://wiki.elexis.info/At.medevit.elexis.impfplan.feature.feature.group https://wiki.elexis.info/At.medevit.elexis.impfplan.feature.feature.group]
 
 ## Impfplan (G.Weirich)
-
 Dieses Plugin erfasst Impfungen, erinnert an Impfungen und lässt Impfdaten ausdrucken.
-
 Eine genaue Anleitung finden Sie hier: [https://wiki.elexis.info/Ch.elexis.impfplan https://wiki.elexis.info/Ch.elexis.impfplan]
 
 ## Omnivore
-
-Das ''Omnivore'' dient dazu, beliebige Dokumente und Dateien einem Patienten zuzuordnen. ''Omnivore direct'' ist eine Weiterentwicklung des Omnivore-Plugins.
+Das _Omnivore_ dient dazu, beliebige Dokumente und Dateien einem Patienten zuzuordnen. _Omnivore direct_ ist eine Weiterentwicklung des Omnivore-Plugins.
 
 In folgendem Link finden Sie eine Anleitung für das Omnivore direct. Abgesehen von der Scannmöglichkeit ist das Omnivore gleich zu bedienen. 
 
