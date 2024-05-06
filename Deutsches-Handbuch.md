@@ -2034,9 +2034,11 @@ Es kann zudem gewählt werden, wie die Pendenz angezeigt wird. Zur Auswahl stehe
 Mit den Pfeilen (2) können die Label hinzugefügt oder entfernt werden.
 
 * Name:
+
 ![Pendenz_Name](https://github.com/elexis/elexis.github.io/assets/1553397/3babd5ab-55b6-43ae-a603-035a648d8fd3)
 
 * Name, Vorname, PatientNr.:
+
 ![Pendenz_Name_Vorname_Nr](https://github.com/elexis/elexis.github.io/assets/1553397/6fb73fb3-2cd2-4db3-b319-b85ddb186ce2)
 
 ### Neue Pendenz erstellen
