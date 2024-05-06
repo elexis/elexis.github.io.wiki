@@ -454,36 +454,14 @@ In der Beschreibung sehen Sie das Plugin, welches verrechnet wurde inkl. der Ang
 
 ### Anzahl Mandanten (Faktor)
 
-{| class="wikitable" border="1"
-|-
-! Anzahl
-! Rabatt
-! Total
-|-
-| 1. Arzt
-| 0 %
-| 100%
-|-
-| 2. Arzt
-| 30%
-| 170%
-|-
-| 3. Arzt
-| 40%
-| 230%
-|-
-| 4. Arzt
-| 40%
-| 270%
-|-
-| 5. Arzt
-| 50%
-| 280%
-|-
-| ab 5. Arzt
-| 50%
-| 330%
-|}
+| Anzahl    | Rabatt | Total | 
+| -------- | ------- | ----- |
+| 1. Arzt  | 0%      | 100%  |
+| 2. Arzt  | 30%      | 170%  |
+| 3. Arzt  | 40%      | 230%  |
+| 4. Arzt  | 40%      | 270%  |
+| 5. Arzt  | 50%      | 280%  |
+| ab 5. Arzt  | 50%      | 330%  |
 
 Sollte die Anzahl der Ärzte nicht stimmen, bitten wir Sie dies im [https://wfe.medelexis.ch/wfe/wfe Webfrontend] zu ändern und uns kurz zu benachrichtigen.
 
