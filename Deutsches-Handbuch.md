@@ -2081,20 +2081,13 @@ In der View „Pendenzen“ kann die gewünschte Pendenz mit Doppelklick geöffn
 ![Pendenz_öffnen_3 1](https://github.com/elexis/elexis.github.io/assets/1553397/c32414a0-54d1-4c7d-ac21-62c9a272b549)
 
 ### Darstellung Pendenzen
-
-----
-
 ![Darstellung_Pendenzen_ändern_3 1](https://github.com/elexis/elexis.github.io/assets/1553397/ddca6f92-b90a-4e2b-b821-251753eec0fd)
 
-Über das „Dropdown-Symbol“ ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/96bb7567-9561-4ded-ab0b-2e52254aea8b)
- , kann die Darstellung geändert werden.
+Über das „Dropdown-Symbol“ ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/96bb7567-9561-4ded-ab0b-2e52254aea8b), kann die Darstellung geändert werden.
 
-Durch anwählen von ''Nur fällige'', ''Von mir erstellte'' und ''Fremde'' werden die Pendenzen entsprechend angezeigt.
+Durch anwählen von _Nur fällige_, _Von mir erstellte_ und _Fremde_ werden die Pendenzen entsprechend angezeigt.
 
 ### Patient aktivieren
-
-----
-
 Mit Klick auf das „grüne Männchen“ 
 
 ![Patient_aktivieren](https://github.com/elexis/elexis.github.io/assets/1553397/44737b85-aacb-49f9-931a-2ee7ad7896f2)
