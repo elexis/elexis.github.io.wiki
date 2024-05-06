@@ -2068,11 +2068,10 @@ In der View neue Pendenz eröffnen mit dem grünen Plus
 Je nach Status werden die in den Einstellungen gewählten Farben angezeigt.
 
 (4) Zuständigkeit auswählen
-Die Pendenz wird nur bei dem Zuständigen angezeigt. z.B. Ist sie der MPA zugewiesen, sieht kein Arzt die Pendenz in seiner Liste.
+* Die Pendenz wird nur bei dem Zuständigen angezeigt. z.B. Ist sie der MPA zugewiesen, sieht kein Arzt die Pendenz in seiner Liste.
 
 (5) Kein Patientenbezug
-
-Es können auch Erinnerungen für die Ärzte und MPAs eingetragen werden die nichts mit einem Patienten zu tun haben. Dafür muss nur das Häckchen bei "Kein Patientenbezug" gesetzt werden. z.B. Briefkasten leeren. 
+* Es können auch Erinnerungen für die Ärzte und MPAs eingetragen werden die nichts mit einem Patienten zu tun haben. Dafür muss nur das Häckchen bei "Kein Patientenbezug" gesetzt werden. z.B. Briefkasten leeren. 
 
 Mit „OK“ wird die Pendenz gespeichert.
 
