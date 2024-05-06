@@ -1954,14 +1954,12 @@ Mit dem "grünen Plus" ![Grünes_Plus](https://github.com/elexis/elexis.github.i
 ![Neue_Perzentilendaten](https://github.com/elexis/elexis.github.io/assets/1553397/e2ad7ebc-566a-4638-80cb-da4c4df59633)
 
 ### Checkliste
-
 ![Perzentilen_Checkliste](https://github.com/elexis/elexis.github.io/assets/1553397/78e1d673-6a90-4bb7-bf24-22f2fd1be6a9)
 
-In der View "Perzentilen V2 Checkliste" können Sie mit dem "grünen Plus" ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/e9e48d65-8da2-4bc4-80d9-d0456a9120f8)
+In der View _Perzentilen V2 Checkliste_ können Sie mit dem _grünen Plus_ ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/e9e48d65-8da2-4bc4-80d9-d0456a9120f8)
  eine neue Checkliste eröffnen. Mit dieser Liste haben sie eine To Do-Liste mit Sachen die Sie noch machen müssen.
 
 Mit Klick auf eine Zeile können Sie die Pendenz erfolgreich abhacken. Mit einem weiteren Klick wird der Punkt als nicht bestanden markiert. Mit der rechten Maustaste können Sie noch eine Bemerkung hinzufügen, z.B. wie die Pendenz ausgeführt wurde: hat noch Mühe mit..., etc.
-
 
 Weiter können Sie im Rechtsklick-Menü:
 
@@ -1969,9 +1967,7 @@ Weiter können Sie im Rechtsklick-Menü:
 * die Zuordnung zu Konsultationen löschen
 * und die ganze Fragebogen/Checkliste löschen
 
-
-Im "Dropdown" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/7e42d988-dd41-4971-9ff3-4fcc5ed096bf)
-] können Sie auch noch eine CSV-Datei importieren.
+Im "Dropdown" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/7e42d988-dd41-4971-9ff3-4fcc5ed096bf)] können Sie auch noch eine CSV-Datei importieren.
 
 ### Perzentilenkurven
 
@@ -1984,20 +1980,17 @@ Mit den "Männchen-Symbolen" oben rechts können Sie die Kurven für 0-60 Monate
 Um die Grafiken zu drucken klicken Sie auf das "Drucker-Symbol" ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/2044551f-c6f0-43bd-aa83-66dd826a63d9). Mit dem Symbol daneben können Sie die Grafik auch als png-Datei exportieren.
 
 # Reminder/Pendenzen
-
 Die Nutzung ist sehr vielfältig:
 Zum Beispiel: zu erledigende Terminaufgebote, Erinnerungen an ein Telefonat, wichtige Hinweise bei der Terminvergabe (immer 30min einschreiben), usw.
 Aber auch Erinnerungen die keinen Zusammenhang mit einem Patienten haben.
 
-
 In den Pendenzen können diverse Erinnerungen in der KG des Patienten eingerichtet werden. Die Art der Erinnerung kann selbst definiert werden. Von sehr aufdringlich, wie ein Popup nach dem Einloggen, bis zu Erinnerungen die nur ersichtlich sind beim Öffnen der KG des betroffenen Patienten.
-
 
 Diese Anleitung finden Sie auch separat unter: [https://wiki.elexis.info/Pendenzen_im_Elexis Pendenzen im Elexis]
 
 ## Elexisversion 3.0.25 und 3.1
 
-Diese Anleitung bezieht sich auf die Darstellung der Pendenzen, die es in '''3.0.25''' und '''3.1''' gibt.
+Diese Anleitung bezieht sich auf die Darstellung der Pendenzen, die es in **3.0.25** und **3.1** gibt.
 
 Die Anleitung für 3.2 finden Sie unter [https://wiki.elexis.info/Arbeiten_mit_Elexis#Elexisversion_3.2 Elexisversion 3.2].
 
@@ -2039,9 +2032,6 @@ Mit den Pfeilen (2) können die Label hinzugefügt oder entfernt werden.
 ![Pendenz_Name_Vorname_Nr](https://github.com/elexis/elexis.github.io/assets/1553397/6fb73fb3-2cd2-4db3-b319-b85ddb186ce2)
 
 ### Neue Pendenz erstellen
-
-----
-
 Zuerst muss die View Pendenzen geöffnet werden. Über das „View-öffnen-Icon". ![View-öffnen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/6e0d97d3-d205-4087-91b4-d57c85fde0a7) Entweder bei (1) den Namen der View eingeben oder durch die gewünschten Ordner klicken.
 
 ![Show_View_Pendenzen](https://github.com/elexis/elexis.github.io/assets/1553397/6f11447b-ca5b-4eed-a314-54595b09d032)
@@ -2072,10 +2062,6 @@ Je nach Status werden die in den Einstellungen gewählten Farben angezeigt.
 Mit „OK“ wird die Pendenz gespeichert.
 
 ### Pendenz öffnen
-
-----
-
-
 In der View „Pendenzen“ kann die gewünschte Pendenz mit Doppelklick geöffnet und verändert werden.
 
 ![Pendenz_öffnen_3 1](https://github.com/elexis/elexis.github.io/assets/1553397/c32414a0-54d1-4c7d-ac21-62c9a272b549)
