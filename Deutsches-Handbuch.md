@@ -2209,11 +2209,9 @@ Die Verbindung wird in der Registry unter dem laufenden User gespeichert, daher:
 Anschliessend Elexis starten und die Verbindung wiederherstellen:
 
 MySQL
-Datenbank: elexis
-
-User: elexisuser
-
-PW: elexis
+* Datenbank: elexis
+* User: elexisuser
+* PW: elexis
 ## Mac
 Reset Elexis Preferences on OS X
 
