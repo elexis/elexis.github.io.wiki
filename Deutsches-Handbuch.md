@@ -1685,14 +1685,16 @@ In der "Rezept"-View haben Sie alle, bisher ausgestellten Rezepte, auf einen Bli
 
 ### Rezept erstellen
 
-Über das "grüne +" [[Datei:grünes Plus.png]] wird ein neues Datum in der Liste notiert.
+Über das "grüne +" ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/bd09cd2a-b7c7-41b4-8843-11fd88b7d63a)
+ wird ein neues Datum in der Liste notiert.
 
-Die Medikamente können mit Klick auf das "neue Zeile-Icon" [[Datei:neue Zeile-Icon.png]] im Artikelstamm gesucht und mit Doppelklick oder Drag&Drop hinzugefügt werden.
+Die Medikamente können mit Klick auf das "neue Zeile-Icon" ![Neue_Zeile-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/2fe2f2a4-6550-4cf1-84cd-621dc3a6df5f)
+ im Artikelstamm gesucht und mit Doppelklick oder Drag&Drop hinzugefügt werden.
 
-[[Datei:View Rezepte.png|420x170px|]]
+![View_Rezepte](https://github.com/elexis/elexis.github.io/assets/1553397/4564b3a4-b211-4527-beaf-2fe616e95e4d)
 
-
-Um das Rezept zu drucken, muss es über das Datum markiert werden und dann das Drucker-Symbol [[Datei:Drucker-Icon.png]] angewählt werden. Voraussetzung für das Drucken des Rezeptes, ist eine Textvorlage mit dem Namen "Rezept".
+Um das Rezept zu drucken, muss es über das Datum markiert werden und dann das Drucker-Symbol ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/635a2f9e-783e-4eaf-a3fa-6be3fee1cbfb)
+ angewählt werden. Voraussetzung für das Drucken des Rezeptes, ist eine Textvorlage mit dem Namen "Rezept".
 
 Es öffnet sich das Rezept um nochmals alles zu kontrollieren. Erneutes Auswählen des Drucker-Symbols, druckt das Rezept.
 
@@ -1703,7 +1705,8 @@ Um das Rezept zu ändern, kann eifach das Datum erneut angewählt werden und die
 Soll es nochmals gedruckt werden, erscheint eine Rückfrage: ''"Wollen Sie dieses Rezept wirklich neu erstellen? Das bereits erstellte Rezept wird dann überschrieben"''. Mit Klick auf neu erstellen wird das Rezept zum drucken, geöffnet.
 
 
-Mit dem "roten X" [[Datei:rotes X.png]] kann das Rezept gelöscht werden.
+Mit dem "roten X" ![Rotes_X](https://github.com/elexis/elexis.github.io/assets/1553397/81197784-fe54-4e65-b4c0-6a8fdc27d4e6)
+ kann das Rezept gelöscht werden.
 
 ### Plugins für Rezeptübermittlung
 
@@ -1719,23 +1722,18 @@ Es gibt folgende Plugins für die direkte Rezeptübermittlung mit Wiki-Seite:
 
 In der View "AUF" werden alle bisher ausgestellten Arbeitsunfähigkeitszeugnisse dargestellt.
 
-
 ### neues AUF erstellen
 
-Um ein neues AUF zu erstellen, klicken Sie auf das grüne Plus. [[Datei:grünes Plus.png]]
-
-[[Datei:AUF erstellen.png]]
-
+Um ein neues AUF zu erstellen, klicken Sie auf das grüne Plus. ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/45e11428-df34-4a7b-9804-f5473f4b72c8)
 
 Es öffnet sich ein Fenster mit zwei Kalendern. Der linke Kalender für das Start- und der rechte für das Enddatum der AUF. Unter den Kalendern können Prozentsatz, Grund der AUF und zusätzliche Angaben eingegeben werden.
 
 Mit ok wird das Zeugnis erstellt.
 
+![AUF_ausfüllen](https://github.com/elexis/elexis.github.io/assets/1553397/1fc82b24-449f-432d-bd6d-aceccc8ec6cb)
 
-[[Datei:AUF ausfüllen.png]]
-
-
-Um das Arbeitsunfähigkeitszeugnis drucken zu können, klicken Sie auf das Druckersymbol [[Datei:Drucker-Icon.png]]. Für das Ausdrucken der AUF wird eine Textvorlage namens "AUF-Zeugnis" benötigt.
+Um das Arbeitsunfähigkeitszeugnis drucken zu können, klicken Sie auf das Druckersymbol ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/499644f2-1162-465c-b659-c996dd8d8a8d). 
+Für das Ausdrucken der AUF wird eine Textvorlage namens "AUF-Zeugnis" benötigt.
 
 Es öffnet sich das AUF um alle ausgefüllten Angaben nochmals kontrollieren zu können. Ist alles korrekt, kann das AUF mit erneutem Klicken auf den Drucker, ausgedruckt werden.
 
@@ -1743,44 +1741,45 @@ Es öffnet sich das AUF um alle ausgefüllten Angaben nochmals kontrollieren zu 
 
 Änderungen können durch Doppelklick auf das gewünschte AUF vorgenommen werden.
 
-Um ein AUF löschen zu können, muss dieses markiert und anschliessend mit dem "roten X" [[Datei:rotes X.png]] gelöscht werden.
+Um ein AUF löschen zu können, muss dieses markiert und anschliessend mit dem "roten X" ![Rotes_X](https://github.com/elexis/elexis.github.io/assets/1553397/cdbe9418-532d-40b5-86f5-18cd1a4c81df)
+ gelöscht werden.
 
 ## Labor
 
 In der Labor-View werden sowohl interne als auch externe Laborbefunde, sowohl automatisch eingelesene als auch manuell eigegebene Befunde in derselben Sicht angezeigt.
 
-[[Datei:View-Labor-Resultate.png|500x500px|]]
-
+![View-Labor-Resultate](https://github.com/elexis/elexis.github.io/assets/1553397/b4fbad25-012a-46a8-a1ba-fdf86ac65fe4)
 
 Je nach Geräteanbindungen und Plugins erscheinen oben in der Leiste mehr oder weniger Symbole.
 
-* Mit dem "Aktualisierungs-Symbol" [[Datei:Reset-Knopf.png]] kann das Laborblatt aktualisiert werden.
-* Das "grüne Plus" [[Datei:grünes Plus.png]] öffnet eine neue Spalte.
-* Mit dem "neue Zeile-Symbol" [[Datei:neue Zeile-Icon.png]] kann eine neue Verordnung erstellt werden.
+* Mit dem "Aktualisierungs-Symbol" ![Reset-Knopf](https://github.com/elexis/elexis.github.io/assets/1553397/3ecedc55-f958-4562-9d15-61c75a1ed9ed)
+ kann das Laborblatt aktualisiert werden.
+* Das "grüne Plus" ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/0d594394-141a-4a67-b06a-85a56d2068a3)
+ öffnet eine neue Spalte.
+* Mit dem "neue Zeile-Symbol" ![Neue_Zeile-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/de76e82f-638e-469f-a651-31416148de35)
+ kann eine neue Verordnung erstellt werden.
 * Mit den blauen Pfeilen nach links und rechts können die Spalten verschoben werden, um weitere Spalten anzuzeigen.
 * Mit den Pfeilen nach oben und unten können die einzelnen Geräte-Gruppen angezeigt oder eingeklappt werden.
-* Um ein Laborblatt auszudrucken, klicken Sie auf das "Drucker-Symbol" [[Datei:Drucker-Icon.png]] rechts oben. Voraussetzung ist eine Textvorlage namens Laborblatt mit dem Platzhalter [Laborwerte].
-* Für den Import verwenden Sie das "Import-Symbol" [[Datei:Import-Icon.png]].
-* Im "Dropdown" [[Datei:Dropdown-Icon.png]] kann zusätzlich noch das Laborblatt als XML exportiert werden [[Datei:Export-Icon.png]].
-
+* Um ein Laborblatt auszudrucken, klicken Sie auf das "Drucker-Symbol" ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/bd8365cb-6f1e-4c70-9636-7166bddb5a29)
+ rechts oben. Voraussetzung ist eine Textvorlage namens Laborblatt mit dem Platzhalter [Laborwerte].
+* Für den Import verwenden Sie das "Import-Symbol" ![Import-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/5eac82f5-3613-4b95-9c71-80611d6762f2)
+.
+* Im "Dropdown" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/0c002416-c481-4c6b-92ac-09b902344d46)
+ kann zusätzlich noch das Laborblatt als XML exportiert werden ![Export-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/01a87b3d-54dc-484b-98e1-79eb339eac71).
 
 * Wenn ein Laborparameter numerisch ist, und der eingegebene Wert ausserhalb des Referenzbereichs ist, wird der Wert in rot angezeigt. Sie können diese Anzeige auch manuell ein- und ausschalten, indem Sie den Wert mit der rechten Maustaste anklicken und das Häkchen vor pathologisch setzen oder löschen.
 * Im Rechtsklickmenü können Sie auch den Wert editieren oder ganz löschen.
-
 
 ### Verordnungen
 
 In den Verordnungen sehen Sie alle offenen und erledigten Verordnungen und wie die Werte übermittelt wurden, durch manuelle Eingabe oder Import.
 (Ab Elexisversion 3.2 werden die erledigten Verordnungen nicht mehr automatisch angezeigt um die Performence zu verbessern. Sie können aber manuell angezeigt werden.)
 
-[[Datei:View-Labor-Verordnungen.png|500x500px|]]
+![View-Labor-Verordnungen](https://github.com/elexis/elexis.github.io/assets/1553397/a31d4028-bed0-45f2-9741-cdf9b371bf4b)
 
+Um eine neue Verordnung zu erstellen, klicken Sie auf das "neue Zeile-Symbol" ![Neue_Zeile-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/75099ade-e098-424f-8202-45c3443abebf). Es öffnet sich ein Fenster mit allen Geräten und den dazugehörigen Laborparametern. 
 
-
-Um eine neue Verordnung zu erstellen, klicken Sie auf das "neue Zeile-Symbol" [[Datei:neue Zeile-Icon.png]]. Es öffnet sich ein Fenster mit allen Geräten und den dazugehörigen Laborparametern. 
-
-[[Datei:Labor-verordnen.png|530x500px|]]
-
+![Labor-verordnen](https://github.com/elexis/elexis.github.io/assets/1553397/e7d1d9c0-d0a2-4ad8-9c84-1e6b3a7d5d59)
 
 * Sie können die Parameter einzeln anwählen oder alle auf einmal wenn Sie den Gerätenamen anklicken.
 * Weiter können Sie die verantwortliche Person auswählen.
@@ -1829,13 +1828,11 @@ Im Elexis können diverse verschiedene Laborgeräte angeschlossen werden. In der
 
 ### Labor Import
 
-Elexis kann Laborwerte selbstverständlich auch automatisch einlesen. Hierfür dient das Dropdown [[Datei:Dropdown-Icon.png]].
+Elexis kann Laborwerte selbstverständlich auch automatisch einlesen. Hierfür dient das Dropdown ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/05018753-38bd-400d-b741-20a7b4a08e72).
 
 Klicken Sie auf Import und wählen Sie in der dann erscheinenden Dialogbox die Quelle für die einzulesenden Laborwerte aus. Was für Quellen hier angeboten werden, hängt von den vorhandenen Laborimport-Plugins ab. In Frage kommen Laborgeräte und verschiedene externe Labors. 
 
-
 Hier eine Auflistung der Laboranbindungen in Elexis mit den dazugehörigen Wiki-Seiten (wenn vorhanden):
-
 
 * Analytica: 
 :[https://wiki.elexis.info/Ch.elexis.laborimport.analytica.feature.feature.group https://wiki.elexis.info/Ch.elexis.laborimport.analytica.feature.feature.group]
@@ -1870,25 +1867,27 @@ Hier eine Auflistung der Laboranbindungen in Elexis mit den dazugehörigen Wiki-
 
 Die Funktionen des Laborblatt Roche sind im Prizip gleich wie das normale Laborblatt. Die Darstellung ist etwas anders und einzelne Funktionen fallen weg oder sind zusätzlich vorhanden.
 
-[[Datei:View-Labor-Roche.png|650x530px|]]
-
+![View-Labor-Roche](https://github.com/elexis/elexis.github.io/assets/1553397/65fd910e-d1b3-435f-a684-52470802aee9)
 
 Je nach Geräteanbindungen und Plugins erscheinen oben in der Leiste mehr oder weniger Symbole.
 
-* Mit dem "Aktualisierungs-Symbol" [[Datei:Reset-Knopf.png]] kann das Laborblatt aktualisiert werden.
-* Mit dem "neue Zeile-Symbol" [[Datei:neue Zeile-Icon.png]] kann eine neue Verordnung erstellt werden.
-* Mit dem "PDF-Symbol" [[Datei:PDF-Icon.png]] können Sie das Laborblatt als PDF erstellen und anschliessen drucken oder ablegen.
-* Mit dem "CSV-Symbol" [[Datei:CSV-Icon.png]] kann eine CSV-Datei der Laborwerte erstellt werden.
+* Mit dem "Aktualisierungs-Symbol" ![Reset-Knopf](https://github.com/elexis/elexis.github.io/assets/1553397/d95977bd-7f70-42d1-930c-84b023c98a0d)
+ kann das Laborblatt aktualisiert werden.
+* Mit dem "neue Zeile-Symbol" ![Neue_Zeile-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/030ed2f3-3c6a-4554-b5ae-126cfc3d3eb8)
+ kann eine neue Verordnung erstellt werden.
+* Mit dem "PDF-Symbol" ![PDF-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/7ede2bbb-91ca-4170-b755-47897125ea17)
+ können Sie das Laborblatt als PDF erstellen und anschliessen drucken oder ablegen.
+* Mit dem "CSV-Symbol" ![CSV-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/4fca6d45-ab21-4b37-a471-86ae0c7cbbdf)] kann eine CSV-Datei der Laborwerte erstellt werden.
 * Um ein Laborblatt auszudrucken, erstellen Sie ein PDF.
 
-
 * Mit den Datumsfeldern können Sie den Zeitraum, der anzuzeigenden Werte angeben.
-* Mit dem "Filter-Symbol" [[Datei:Filter-Icon.png]] können Sie nach verschiedenen Daten filtern.
+* Mit dem "Filter-Symbol" ![Filter-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/5bec1cf9-533a-49b9-94e8-f4e6be9389f4)
+ können Sie nach verschiedenen Daten filtern.
 * Mit den blauen Pfeilen nach links und rechts können die Spalten verschoben werden, um weitere Spalten anzuzeigen.
 * Mit den Pfeilen nach oben und unten können die einzelnen Geräte-Gruppen angezeigt oder eingeklappt werden.
-* Das "grüne Plus" [[Datei:grünes Plus.png]] öffnet eine neue Spalte.
-* Für den Import verwenden Sie das "Import-Symbol" [[Datei:Import-Icon.png]].
-
+* Das "grüne Plus" ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/b89bade7-b878-494a-b5d9-f8282f62d0b5)
+ öffnet eine neue Spalte.
+* Für den Import verwenden Sie das "Import-Symbol" ![Import-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/7092d60b-caa4-422d-abb1-f8f8b7a61903).
 
 * Wenn ein Laborparameter numerisch ist, und der eingegebene Wert ausserhalb des Referenzbereichs ist, wird der Wert in rot angezeigt. Sie können diese Anzeige auch manuell ein- und ausschalten, indem Sie den Wert mit der rechten Maustaste anklicken und das Häkchen vor pathologisch setzen oder löschen.
 * Im Rechtsklickmenü können Sie auch den Wert editieren oder ganz löschen.
