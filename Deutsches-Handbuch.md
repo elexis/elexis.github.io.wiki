@@ -2214,11 +2214,6 @@ Datenbank: elexis
 User: elexisuser
 
 PW: elexis
-
-
-
-
-
 ## Mac
 Reset Elexis Preferences on OS X
 
