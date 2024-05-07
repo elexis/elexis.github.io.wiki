@@ -1772,38 +1772,15 @@ Mit Rechtsklick können Sie die Verordnung entfernen.
 
 Im Elexis können diverse verschiedene Laborgeräte angeschlossen werden. In der nachfolgenden Liste finden Sie die Geräte und die dazugehörigen Wiki-Seiten (wenn vorhanden):
 
-* ABX Micros:
-:[https://wiki.elexis.info/Ch.elexis.connect.abxmicros.feature.feature.group https://wiki.elexis.info/Ch.elexis.connect.abxmicros.feature.feature.group]
+* [Afinion](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.connect.afinion.feature/doc/Ch.elexis.connect.afinion.feature.feature.group.mediawiki)
 
-* ABX Micros Emi:
-:[https://wiki.elexis.info/ABX_Micros_Emi https://wiki.elexis.info/ABX_Micros_Emi]
+* [Fuji Drichem 3500](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.connect.fuji.drichem3500.feature/doc/Ch.elexis.connect.fuji.drichem3500.feature.feature.group.mediawiki)
 
-* Afinion:
-:[https://wiki.elexis.info/Ch.elexis.connect.afinion https://wiki.elexis.info/Ch.elexis.connect.afinion]
+* [Mythic](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.connect.mythic.feature/doc/Ch.elexis.connect.mythic.feature.feature.group.mediawiki)
 
-* Cobas und Coagu Check:
-:[https://wiki.elexis.info/Ch.elexis.connect.rochebaseunit.feature.feature.group https://wiki.elexis.info/Ch.elexis.connect.rochebaseunit.feature.feature.group]
+* [Reflotron](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.connect.reflotron.v2.feature/doc/Ch.elexis.connect.reflotron.v2.feature.feature.group.mediawiki)
 
-* Fuji Drichem:
-:[https://wiki.elexis.info/Ch.elexis.connect.fuji.drichem3500.feature.feature.group https://wiki.elexis.info/Ch.elexis.connect.fuji.drichem3500.feature.feature.group]
-
-* Mythic:
-:[https://wiki.elexis.info/Ch.elexis.connect.mythic.feature.feature.group https://wiki.elexis.info/Ch.elexis.connect.mythic.feature.feature.group]
-
-* Reflotron:
-:[https://wiki.elexis.info/Ch.elexis.connect.reflotron.v2.feature.feature.group https://wiki.elexis.info/Ch.elexis.connect.reflotron.v2.feature.feature.group]
-
-* Swelab:
-:[https://wiki.elexis.info/Ch.elexis.connect.swelab.feature.feature.group https://wiki.elexis.info/Ch.elexis.connect.swelab.feature.feature.group]
-
-* Sysmex:
-:[https://wiki.elexis.info/Ch.elexis.connect.sysmex.feature.feature.group https://wiki.elexis.info/Ch.elexis.connect.sysmex.feature.feature.group]
-
-* Urilux:
-:[https://wiki.elexis.info/Ch.elexis.connect.urilux.feature.feature.group https://wiki.elexis.info/Ch.elexis.connect.urilux.feature.feature.group]
-
-* Urisys:
-:[https://wiki.elexis.info/At.medevit.elexis.connect.urisys1100.feature.feature.group https://wiki.elexis.info/At.medevit.elexis.connect.urisys1100.feature.feature.group]
+* [Sysmex](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.connect.sysmex.feature/doc/Ch.elexis.connect.sysmex.feature.feature.group.mediawiki)
 
 ### Labor Import
 
