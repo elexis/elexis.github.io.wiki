@@ -1811,15 +1811,18 @@ Elexis kann Laborwerte selbstverständlich auch automatisch einlesen. Hierfür d
 
 Klicken Sie auf Import und wählen Sie in der dann erscheinenden Dialogbox die Quelle für die einzulesenden Laborwerte aus. Was für Quellen hier angeboten werden, hängt von den vorhandenen Laborimport-Plugins ab. In Frage kommen Laborgeräte und verschiedene externe Labors. 
 
-Hier eine Auflistung der Laboranbindungen in Elexis mit den dazugehörigen Wiki-Seiten (wenn vorhanden):
+Folgende Laboranbindungen werden in Elexis unterstützt:
 
 * [Analytica](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport.analytica.feature/doc/Ch.elexis.laborimport.analytica.feature.feature.group.mediawiki)
 * [Bioanalytica](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport.bioanalytica.feature/doc/Ch.elexis.laborimport.bioanalytica.feature.feature.group.mediawiki)
+* [Eurolyser](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport.eurolyser.feature/doc/Ch.elexis.laborimport.eurolyser.feature.feature.group.mediawiki)
+* [HL7](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport.hl7.allg.feature/doc/Ch.elexis.laborimport.hl7.allg.feature.feature.group.mediawiki)
 * [Laptop](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport_labtop.feature/doc/Ch.elexis.laborimport_labtop.feature.feature.group.mediawiki)
 * [LG1](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport_lg1.feature/doc/Ch.elexis.laborimport_lg1.feature.feature.group.mediawiki)
 * [Medics](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport.medics.v2.feature/doc/Ch.elexis.laborimport.medics.v2.feature.feature.group.mediawiki)
 * [Risch Bern](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport_rischbern.feature/doc/Ch.elexis.laborimport_rischbern.feature.feature.group.mediawiki)
 * [Rothen](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport_rothen.feature/doc/Ch.elexis.laborimport_rothen.feature.feature.group.mediawiki)
+* Synlab
 * [Team W](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport.teamw.feature/doc/Ch.elexis.laborimport.teamw.feature.feature.group.mediawiki)
 * [Viollier](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport_viollier.feature/doc/Ch.elexis.laborimport_viollier.feature.feature.group.mediawiki)
 
