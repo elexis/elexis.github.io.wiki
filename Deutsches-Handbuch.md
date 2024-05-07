@@ -1626,7 +1626,7 @@ Haben Sie die gewünschte Diagnose gefunden können Sie diese mit Doppelklick od
 
 ## Konsultationen/Verlauf
 
-In der View "Konsultationen" (ab Version 3.2 heisst die View "Verlauf") sind alle bisherigen Konsultationen des aktuell selektierten Patienten, unabhängig vom jeweiligen Fall, aufgelistet. Zu jeder Konsultation wird der Text ohne Formatierungen angezeigt. Das Anwählen eines Konsdatums, öffnet die Kons in der Konsultations-View.
+In der View _Konsultationen_ (ab Version 3.2 heisst die View _Verlauf_) sind alle bisherigen Konsultationen des aktuell selektierten Patienten, unabhängig vom jeweiligen Fall, aufgelistet. Zu jeder Konsultation wird der Text ohne Formatierungen angezeigt. Das Anwählen eines Konsdatums, öffnet die Kons in der Konsultations-View.
 
 
 In dieser Liste sehen Sie auch gleich den Status der Kons ob sie bereits abgerechnet ist, bezahlt oder ob eine Mahnung verschickt wurde.
