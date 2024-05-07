@@ -1477,14 +1477,14 @@ Im Patienten Detail sind alle Angaben des Patienten ersichtlich. Neben Namen und
 
 Anschliessend können alle nötigen Felder bearbeitet werden.
 
-Die Zeile '''Anschrift''' zeigt die Postanschrift des Patienten an. Diese kann durch Klick auf den blauen Text "Anschrift" geändert werden. 
+Die Zeile _Anschrift_ zeigt die Postanschrift des Patienten an. Diese kann durch Klick auf den blauen Text _Anschrift_ geändert werden. 
 
 Die darunterstehenden Felder sind alle aufklappbar: Standardmässig ist nur der Titel sichtbar, durch Klick darauf öffnet sich das Feld. 
 
 
-* Das Feld '''Zusatzadressen''' dient dazu, Kontakte, die in irgendeiner Beziehung zum Patienten stehen, zu erfassen. Beispielsweise Angehörige, Ämter, weitere Ärzte etc. Klick auf "Hinzu" öffnet eine Kontaktauswahl-Box, aus der die gewünschte Person oder Organisation ausgewählt werden kann. Danach erscheint eine Eingabebox, in der die Beziehung des eben ausgewählten Kontakts zum Patienten beschrieben werden kann.
-* Die Felder '''Diagnose, Persönliche Anamnese, Allergien, Risiken''' und '''Bemerkungen''' können direkt beschrieben werden und werden wie gewohnt sofort beim Verlassen gespeichert.
-* Das Feld '''Fixmedikation''' entspricht der View Fixmedikation.
+* Das Feld _Zusatzadressen_ dient dazu, Kontakte, die in irgendeiner Beziehung zum Patienten stehen, zu erfassen. Beispielsweise Angehörige, Ämter, weitere Ärzte etc. Klick auf _Hinzu_ öffnet eine Kontaktauswahl-Box, aus der die gewünschte Person oder Organisation ausgewählt werden kann. Danach erscheint eine Eingabebox, in der die Beziehung des eben ausgewählten Kontakts zum Patienten beschrieben werden kann.
+* Die Felder _Diagnose, Persönliche Anamnese, Allergien, Risiken_ und _Bemerkungen_ können direkt beschrieben werden und werden wie gewohnt sofort beim Verlassen gespeichert.
+* Das Feld _Fixmedikation_ entspricht der View Fixmedikation.
 
 ## Fälle
 
