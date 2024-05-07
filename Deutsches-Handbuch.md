@@ -1297,26 +1297,24 @@ Wenn Sie ein Dokument erstellen, können Sie die Platzhalter einfach per Drag&Dr
 
 ## Briefauswahl-View
 
-In der View "Briefauswahl" sehen Sie alle erstellten Dokumente eines Patienten. Zu unterst können Sie die Dokumente sortieren.
+In der View _Briefauswahl_ sehen Sie alle erstellten Dokumente eines Patienten. Zu unterst können Sie die Dokumente sortieren.
 
 ![View-Briefauswahl](https://github.com/elexis/elexis.github.io/assets/1553397/5fe98185-e1e8-4c4f-b68a-a24b70a2b89d)
 
-Mit dem "grünen Plus-Symbol" ![Neues_Dokument-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/647e9b2c-472e-498d-98e2-e18c8606685c)
+Mit dem _grünen Plus-Symbol_ ![Neues_Dokument-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/647e9b2c-472e-498d-98e2-e18c8606685c)
  können Sie einen neuen Brief erstellen. Es öffnet sich ein Fenster mit allen Vorlagen. Mit Doppelklick können Sie die gewünschte Vorlage auswählen.
 
 ![Brief_erstellen](https://github.com/elexis/elexis.github.io/assets/1553397/4f05f7ec-88b6-4e8c-a159-74e47c79a1ab)
 
-Nach dem Auswählen der Vorlage öffnet sich der Brief. Je nach Vorlage müssen Sie noch Änderungen vornehmen. Mit dem "Drucker-Symbol"
+Nach dem Auswählen der Vorlage öffnet sich der Brief. Je nach Vorlage müssen Sie noch Änderungen vornehmen. Mit dem _Drucker-Symbol_
 ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/b92ac25d-e4be-4f48-9b72-fc80d08629c8)
 können Sie den Brief drucken.
 
-Mit dem "Umbenennen-Symbol" ![Dokument_umbenennen-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/94cddc9b-9882-481d-b898-9d4598bc654e)
- können Sie den Name des Briefes ändern.
+Mit dem _Umbenennen-Symbol_ ![Dokument_umbenennen-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/94cddc9b-9882-481d-b898-9d4598bc654e) können Sie den Name des Briefes ändern.
 
-Mit dem "Löschen-Symbol" ![Dokument_löschen-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/20e7263a-713a-4511-a8f7-42dd0494f3d6)
- wird das Dokument gelöscht.
+Mit dem _Löschen-Symbol_ ![Dokument_löschen-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/20e7263a-713a-4511-a8f7-42dd0494f3d6) wird das Dokument gelöscht.
 
-Im "Dropdown" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/51e827da-0f2f-4b44-a421-b70449dc4dff)
+Im _Dropdown_ ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/51e827da-0f2f-4b44-a421-b70449dc4dff)
 ] finden Sie die selben Funktionen.
 
 ## Briefe-View
