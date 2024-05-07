@@ -1358,10 +1358,9 @@ Oben rechts können mit dem "Import-Symbol" ![Import-Icon](https://github.com/el
 
 # ICPC
 
-ICPC-2, die '''I'''nternational '''C'''lassification of '''P'''rimary '''C'''are ist ein Codierungswerkzeug für die Bedürfnisse der Grundversorger und versucht deren Tätigkeit besser abzubilden, als dies mit Codierungssystemen wie ICD-10 möglich ist.
+ICPC-2, die _I_nternational _C_lassification of _P_rimary _C_are ist ein Codierungswerkzeug für die Bedürfnisse der Grundversorger und versucht deren Tätigkeit besser abzubilden, als dies mit Codierungssystemen wie ICD-10 möglich ist.
 
-
-Eine genaue Anleitung zu ICPC finden Sie hier: [https://wiki.elexis.info/Ch.elexis.icpc.feature.feature.group https://wiki.elexis.info/Ch.elexis.icpc.feature.feature.group]
+Eine genaue Anleitung zu ICPC finden Sie [hier](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.icpc.feature/doc/Ch.elexis.icpc.feature.feature.group.mediawiki)
 
 Diese Anleitung stammt von einer älteren Elexisversion. Der Unterschied zu den neueren Elexisversionen sind vor allem die Symbole. z.b das grüne Plus war früher ein roter Stern. Ansonsten können Sie die Anleitung problemlos verwenden.
 
