@@ -1054,12 +1054,11 @@ Bitte beachten Sie, dass die Blöcke jeweils (KVG) im Namen enthalten.
 
 Solche Blöcke können nebst vordefinierten Leistungscodes aller installierten Codesysteme auch selbstdefinierte Elemente enthalten. 
 
-
 Beispiel:
 
-**"k15"** ist ein Beispiel für einen Block, der üblicherweise als Ganzes verrechnet wird. Dies kann man machen, indem man den Block mit der Maus ins Verrechnungs-Fenster der Konsultation zieht oder wenn man im Konsultationstext den Namen des Blocks, gefolgt von der Makroauslösetaste eingibt. (weiteres zu Makros unter: [https://wiki.elexis.info/Arbeiten_mit_Elexis#neue_Konsultation_er.C3.B6ffnen Konsultation eröffnen])
+**_k15_** ist ein Beispiel für einen Block, der üblicherweise als Ganzes verrechnet wird. Dies kann man machen, indem man den Block mit der Maus ins Verrechnungs-Fenster der Konsultation zieht oder wenn man im Konsultationstext den Namen des Blocks, gefolgt von der Makroauslösetaste eingibt.
 
-**"Notfallzuschläge"** wäre ein Beispiel für einen Block, der eher als Zusammenfassung ähnlicher Elemente (als Zeitersparnis beim Heraussuchen) gedacht ist, welche meist einzeln verrechnet werden. Hier zieht man einfach die einzelnen Unterelemente aus dem Block ins Verrechnungs-Fenster.
+**_Notfallzuschläge_** wäre ein Beispiel für einen Block, der eher als Zusammenfassung ähnlicher Elemente (als Zeitersparnis beim Heraussuchen) gedacht ist, welche meist einzeln verrechnet werden. Hier zieht man einfach die einzelnen Unterelemente aus dem Block ins Verrechnungs-Fenster.
 
 ![Blöcke](https://github.com/elexis/elexis.github.io/assets/1553397/0266349c-f82f-4d33-8c5b-171f70dc80d9)
 
@@ -1067,21 +1066,20 @@ Beispiel:
 
 Einen neuen Block können Sie in der Perspektive "Leistungen" erstellen.
 
-Geben Sie dafür in der View "Codes" im Reiter "Blöcke" einen (frei wählbaren, aber eindeutigen) Namen für diesen Block ein und klicken Sie anschliessend auf das "grüne Plus" ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/e894089c-36fb-4bed-8c41-740c8b8b55d1)
-. Um Leistungen hinzuzufügen, wählen Sie unten rechts die Art der Leistung und anschliessend die gewünschten Leistungen aus. Sie können entweder vordefinierte Leistungen aus einem der installierten Codesysteme durch Drag&Drop hinzufügen, oder Sie können auch eigene Leistungen definieren. Hier müssen Sie auch Kosten und Preis in Rappen/Cents, sowie die für die Leistung budgetierte Zeit in Minuten angeben. 
+Geben Sie dafür in der View _Codes_ im Reiter _Blöcke_ einen (frei wählbaren, aber eindeutigen) Namen für diesen Block ein und klicken Sie anschliessend auf das _grüne Plus_ ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/e894089c-36fb-4bed-8c41-740c8b8b55d1). Um Leistungen hinzuzufügen, wählen Sie unten rechts die Art der Leistung und anschliessend die gewünschten Leistungen aus. Sie können entweder vordefinierte Leistungen aus einem der installierten Codesysteme durch Drag&Drop hinzufügen, oder Sie können auch eigene Leistungen definieren. Hier müssen Sie auch Kosten und Preis in Rappen/Cents, sowie die für die Leistung budgetierte Zeit in Minuten angeben. 
 
 Im oberen Teil sehen Sie den Name und können dem Block ein Makro geben oder ihn einem Mandanten zuweisen.
 
 ## Favoriten
 
-Es wurde ein neues Code-System "Favoriten" eingeführt:
+Es wurde ein neues Code-System _Favoriten_ eingeführt:
 
 ![Favoriten-Reiter](https://github.com/elexis/elexis.github.io/assets/1553397/209dd656-de33-44d3-a932-41daa63129d6)
 
 Hier ist es möglich Favoriten aus verschiedenen Bereichen zu bündeln, also bswp. Medikamente, Tarmed-Blöcke, Laborblöcke etc. 
 Somit sind die häufigst gebrauchten Elemente alle an einem Ort.
 
-Das Hinzufügen als globaler Favorit ist mit Rechtsklick auf das Element und dann "Favorisieren" möglich.
+Das Hinzufügen als globaler Favorit ist mit Rechtsklick auf das Element und dann _Favorisieren_ möglich.
 Im Reiter Favoriten können mit Rechtsklick "De Favorisieren" Artikel wieder entfernt werden.
 
 ## ATC Code
