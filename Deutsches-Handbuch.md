@@ -1815,29 +1815,13 @@ Hier eine Auflistung der Laboranbindungen in Elexis mit den dazugehörigen Wiki-
 
 * [Analytica](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport.analytica.feature/doc/Ch.elexis.laborimport.analytica.feature.feature.group.mediawiki)
 * [Bioanalytica](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport.bioanalytica.feature/doc/Ch.elexis.laborimport.bioanalytica.feature.feature.group.mediawiki)
-* Günter:
-:[https://wiki.elexis.info/Ch.elexis.laborimport.guentert.feature.feature.group https://wiki.elexis.info/Ch.elexis.laborimport.guentert.feature.feature.group]
-* Krech:
-:[https://wiki.elexis.info/Ch.elexis.laborimport_krech.feature.feature.group https://wiki.elexis.info/Ch.elexis.laborimport_krech.feature.feature.group]
-* Laptop
-* LG1
-* Logolab:
-:[https://wiki.elexis.info/Ch.elexis.laborimport.logolab.feature.feature.group https://wiki.elexis.info/Ch.elexis.laborimport.logolab.feature.feature.group]
-* MCL:
-:[https://wiki.elexis.info/At.medevit.elexis.laborimport.MCL.feature.feature.group https://wiki.elexis.info/At.medevit.elexis.laborimport.MCL.feature.feature.group]
-* Medica:
-:[https://wiki.elexis.info/Ch.elexis.laborimport.medica.feature.feature.group https://wiki.elexis.info/Ch.elexis.laborimport.medica.feature.feature.group]
-* Medics:
-:[https://wiki.elexis.info/Ch.elexis.laborimport.medics.v2.feature.feature.group https://wiki.elexis.info/Ch.elexis.laborimport.medics.v2.feature.feature.group]
-* Risch
-* Risch Bern
-* Rothen
-* Team W
-* Unilabs
-:[https://wiki.elexis.info/Ch.elexis.laborimport_unilabs.feature.feature.group https://wiki.elexis.info/Ch.elexis.laborimport_unilabs.feature.feature.group]
-* Unilabs Mittelland:
-:[https://wiki.elexis.info/Ch.elexis.laborimport_unilabs_mittelland.feature.feature.group https://wiki.elexis.info/Ch.elexis.laborimport_unilabs_mittelland.feature.feature.group]
-* Viollier
+* [Laptop](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport_labtop.feature/doc/Ch.elexis.laborimport_labtop.feature.feature.group.mediawiki)
+* [LG1](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport_lg1.feature/doc/Ch.elexis.laborimport_lg1.feature.feature.group.mediawiki)
+* [Medics](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport.medics.v2.feature/doc/Ch.elexis.laborimport.medics.v2.feature.feature.group.mediawiki)
+* [Risch Bern](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport_rischbern.feature/doc/Ch.elexis.laborimport_rischbern.feature.feature.group.mediawiki)
+* [Rothen](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport_rothen.feature/doc/Ch.elexis.laborimport_rothen.feature.feature.group.mediawiki)
+* [Team W](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport.teamw.feature/doc/Ch.elexis.laborimport.teamw.feature.feature.group.mediawiki)
+* [Viollier](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport_viollier.feature/doc/Ch.elexis.laborimport_viollier.feature.feature.group.mediawiki)
 
 ## Labor (Roche)
 
