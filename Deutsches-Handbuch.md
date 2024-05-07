@@ -1234,11 +1234,9 @@ In Elexis erstellte Dokumente basieren immer auf bestimmten Vorlagen. Eine Vorla
 
 Es gibt zwei Typen von Vorlagen:
 
-* Systemvorlagen
-::sind Vorlagen, die für bestimmte Programmfunktionen benötigt werden. So kann beispielsweise ein Rezept nur auf der Basis einer Systemvorlage namens Rezept gedruckt werden. Systemvorlagen müssen einen bestimmten Namen haben (eben z.B. Rezept), und meistens an einer Stelle einen speziellen Platzhalter enthalten, der angibt, wo der Inhalt eingefügt werden soll.
+* **Systemvorlagen** sind Vorlagen, die für bestimmte Programmfunktionen benötigt werden. So kann beispielsweise ein Rezept nur auf der Basis einer Systemvorlage namens Rezept gedruckt werden. Systemvorlagen müssen einen bestimmten Namen haben (eben z.B. Rezept), und meistens an einer Stelle einen speziellen Platzhalter enthalten, der angibt, wo der Inhalt eingefügt werden soll.
 
-* Benutzervorlagen
-::sind Vorlagen, die beliebig erstellt und benannt werden können, und die beliebige Felder (oder gar keine) enthalten können. Benutzervorlagen können beispielsweise für Konsiliarberichte, Zuweisungen etc. erstellt werden.
+* **Benutzervorlagen** sind Vorlagen, die beliebig erstellt und benannt werden können, und die beliebige Felder (oder gar keine) enthalten können. Benutzervorlagen können beispielsweise für Konsiliarberichte, Zuweisungen etc. erstellt werden.
 
 ### Systemvorlagen
 
