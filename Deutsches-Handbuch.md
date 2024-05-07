@@ -1369,8 +1369,7 @@ Diese Anleitung stammt von einer älteren Elexisversion. Der Unterschied zu den 
 
 Dieses Plugin dient dazu, beliebige nicht-patientenbezogene Informationen und Dokumente abzulegen. Diese können nach beliebigen Kriterien strukturiert und mit Stichwörtern versehen werden. Ausserdem können, falls in Elexis ein Scanservice vorhanden ist, Dokumente direkt eingescannt werden. 
 
-
-Eine genaue Anleitung zu den Notizen finden Sie hier: [https://wiki.elexis.info/Ch.elexis.notes.feature.feature.group https://wiki.elexis.info/Ch.elexis.notes.feature.feature.group]
+Eine genaue Anleitung zu den Notizen finden Sie [hier](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.notes.feature/doc/Ch.elexis.notes.feature.feature.group.mediawiki)
 
 Diese Anleitung stammt von einer älteren Elexisversion. Der Unterschied zu den neueren Elexisversionen sind vor allem die Symbole. z.b das grüne Plus war früher ein roter Stern. Ansonsten können Sie die Anleitung problemlos verwenden.
 
@@ -1383,14 +1382,13 @@ In der Patienten-View befinden sich alle erfassten Patienten.
 Ein Patient kann nach verschiedenen Kriterie gesucht werden. Nach der PatientenNr, dem Namen, dem Vornamen oder dem Geburtsdatum.
 
 * Bei Namen und Vornamen gilt:
-** Wenn Sie mindestens zwei Buchstaben eingeben, erscheinen in der Liste nur noch diejenigen Einträge, die mit diesen Buchstaben ''beginnen''.
-** Wenn Sie das Zeichen % und mindestens zwei weitere Buchstaben eingeben, dann erscheinen in der Liste diejenigen Einträge, die diese Zeichenfolge ''enthalten''.
+** Wenn Sie mindestens zwei Buchstaben eingeben, erscheinen in der Liste nur noch diejenigen Einträge, die mit diesen Buchstaben _beginnen_.
+** Wenn Sie das Zeichen % und mindestens zwei weitere Buchstaben eingeben, dann erscheinen in der Liste diejenigen Einträge, die diese Zeichenfolge _enthalten_.
 * Beim Geburtsdatum gilt:
-** Wenn Sie mindestens 3 aufeinanderfolgende Ziffern eingeben, dann wird die Zahl als Jahreszahl interpretiert und es werden diejenigen Patienten ausgewählt, die das entsprechende ''Geburtsjahr'' haben.
-** Wenn Sie zwei Ziffern, gefolgt von einem Punkt und ggf. weitere 2 Ziffern eingeben, dann werden diejenigen Patienten angezeigt, die den entsprechenden ''Geburtstag'' und ggf. ''Geburtsmonat'' haben. Beachten Sie bitte, dass Sie Tag und Monat zweistellig eingeben müssen, also z.B. 04.05. und nicht etwa 4.5.
+** Wenn Sie mindestens 3 aufeinanderfolgende Ziffern eingeben, dann wird die Zahl als Jahreszahl interpretiert und es werden diejenigen Patienten ausgewählt, die das entsprechende _Geburtsjahr_ haben.
+** Wenn Sie zwei Ziffern, gefolgt von einem Punkt und ggf. weitere 2 Ziffern eingeben, dann werden diejenigen Patienten angezeigt, die den entsprechenden _Geburtstag_ und ggf. _Geburtsmonat_ haben. Beachten Sie bitte, dass Sie Tag und Monat zweistellig eingeben müssen, also z.B. 04.05. und nicht etwa 4.5.
 
-
-In den Einstellungen unter ''Anwender - Ansicht'' können die anzuzeigenden Suchfelder eingerichtet werden. Mit Klick auf die Beschriftung der Suchfelder, wird die ganze Liste danach sortiert.
+In den Einstellungen unter _Anwender - Ansicht_ können die anzuzeigenden Suchfelder eingerichtet werden. Mit Klick auf die Beschriftung der Suchfelder, wird die ganze Liste danach sortiert.
 
 ### Patient erfassen
 
