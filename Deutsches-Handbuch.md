@@ -1414,56 +1414,51 @@ Mit der Taste Filter ![Filter-Icon](https://github.com/elexis/elexis.github.io/a
 Sie können den Filter auf verschiedene Weise beeinflussen:
 
 * Nach Klick auf "Feld…" öffnet sich eine Dialogbox. Sie können hier beliebige Datenbankfelder abfragen. 
-::Hierbei bedeutet "=": Der Ausdruck muss genau so sein, inklusive Gross/Kleinschrift.
-::"LIKE": Der Ausdruck muss so anfangen, Gross/Klein ist egal.
-::"REGEXP": Der Ausdruck soll als regulärer Ausdruck interpretiert werden. Eine Erläuterung dieses Konzepts würde hier aber zu weit führen.
-*Nach Klick auf "Sticker" öffnet sich eine Dialogbox, die alle im System definierten Sticker enthält. Sie können ein oder durch mehrfachen Aufruf auch mehrere auswählen.
+Hierbei bedeutet "=": Der Ausdruck muss genau so sein, inklusive Gross/Kleinschrift.
+"LIKE": Der Ausdruck muss so anfangen, Gross/Klein ist egal.
+"REGEXP": Der Ausdruck soll als regulärer Ausdruck interpretiert werden. Eine Erläuterung dieses Konzepts würde hier aber zu weit führen.
+* Nach Klick auf _Sticker_ öffnet sich eine Dialogbox, die alle im System definierten Sticker enthält. Sie können ein oder durch mehrfachen Aufruf auch mehrere auswählen.
 
 
 Die Filterbedingungen werden strikt von oben nach unten abgearbeitet. Also der als zweites eingegebene Filterausdruck wird überhaupt nur dann ausgewertet, wenn der erste passiert wurde. Um eine Filterbedingung wieder zu entfernen, können Sie sie rechts anklicken und "entfernen" klicken. Um alle zu entfernen, klicken Sie auf "leeren". Mit Klick auf das Filter-Zeichen können Sie die Filter wieder schliessen.
 
 ### Rechtsklick Menü
 
-
 * **Sticker…**
-:Sie können dem Patienten so einen Sticker zuweisen oder entfernen. (Weiteres zu Sticker finden Sie hier: [https://wiki.elexis.info/Doc_de#Sticker https://wiki.elexis.info/Doc_de#Sticker])
+Sie können dem Patienten so einen Sticker zuweisen oder entfernen. (Weiteres zu Sticker finden Sie hier: [https://wiki.elexis.info/Doc_de#Sticker https://wiki.elexis.info/Doc_de#Sticker])
 * **Patient löschen**
-:Damit löschen Sie einen Patienten. Ein Patient kann aber nur gelöscht werden, wenn er keinen Fall und keine Konsultationen hat.
+Damit löschen Sie einen Patienten. Ein Patient kann aber nur gelöscht werden, wenn er keinen Fall und keine Konsultationen hat.
 * **KG exportieren**
-:Falls ein Export-Plugin installiert ist, wird die KG des aktuell markierten Patienten über dieses Plugin exportiert. Falls mehrere Export-Plugins definiert sind, erscheint zunächst eine Dialogbox, mit der sie das gewünschte Ziel bzw. Format auswählen können.
+Falls ein Export-Plugin installiert ist, wird die KG des aktuell markierten Patienten über dieses Plugin exportiert. Falls mehrere Export-Plugins definiert sind, erscheint zunächst eine Dialogbox, mit der sie das gewünschte Ziel bzw. Format auswählen können.
 * **Patienten-Etikette mit Barcode drucken**
-:Öffnet ein Fenster um Etiketten mit Barcode zu drucken.
+Öffnet ein Fenster um Etiketten mit Barcode zu drucken.
 * **GeräteDatenTräger (GDT)**
-:Ist das GDT-Plugin installiert können darüber Aufträge an EKG, Röntgen, etc übermittelt werden.
+Ist das GDT-Plugin installiert können darüber Aufträge an EKG, Röntgen, etc übermittelt werden.
 * **Eigenschaften**
-:In diesem Fenster können Adresse und Patientendaten kontrolliert und geändert werden.
+In diesem Fenster können Adresse und Patientendaten kontrolliert und geändert werden.
 
 ### Patient mit Covercard erfassen
 
 Mit der Covercard können Sie anhand der Krankenkasse Patienten erfassen.
-
 Klicken Sie dafür auf das Covercard-Symbol.
 
 ![Covercard-Symbol](https://github.com/elexis/elexis.github.io/assets/1553397/81a65c95-a097-4a43-b508-04d5e41df27f)
 
-Es öffnet sich der Dialog "Import von externen Daten", bitte setzen Sie nun die Covercard in den Leser ein. Die Abfrage erfolgt automatisch.
+Es öffnet sich der Dialog _Import von externen Daten_, bitte setzen Sie nun die Covercard in den Leser ein. Die Abfrage erfolgt automatisch.
 
 ![Import_von_externen_Daten](https://github.com/elexis/elexis.github.io/assets/1553397/d8995736-c7f0-48d8-a8af-301cf26c5674)
 
 Bitte beachten Sie, dass der HIN Client für die Abfrage eingeschaltet und aktiv sein muss.
-
 Die Patientendaten werden anhand des Namens, des Vornamens und des Geburtsdatums abgeglichen.
-
 Ist der Patient bereits erfasst, öffnet sich ein Fenster wo der Patient ausgewählt werden kann.
 
 ### Einstellungen Covercard
 
-In den Einstellungen unter ''Datenaustausch - Covercard'' können Sie Server-Adresse/Name und Server-Port eingeben.
-
+In den Einstellungen unter _Datenaustausch - Covercard_ können Sie Server-Adresse/Name und Server-Port eingeben.
 
 ### Patientendaten ändern
 
-Um die eingetragenen Patientendaten zu ändern, kann mit Doppelklick auf den Patient, das Detailfenster geöffnet werden. Unter ''Adresse und Details'' können die Angaben angepasst werden.
+Um die eingetragenen Patientendaten zu ändern, kann mit Doppelklick auf den Patient, das Detailfenster geöffnet werden. Unter _Adresse und Details_ können die Angaben angepasst werden.
 
 ![PatEigenschaften_Adresse](https://github.com/elexis/elexis.github.io/assets/1553397/654a298c-c38f-41e2-ba9c-f1086dcce7a6)
 
@@ -1478,9 +1473,7 @@ Im Patienten Detail sind alle Angaben des Patienten ersichtlich. Neben Namen und
 Anschliessend können alle nötigen Felder bearbeitet werden.
 
 Die Zeile _Anschrift_ zeigt die Postanschrift des Patienten an. Diese kann durch Klick auf den blauen Text _Anschrift_ geändert werden. 
-
 Die darunterstehenden Felder sind alle aufklappbar: Standardmässig ist nur der Titel sichtbar, durch Klick darauf öffnet sich das Feld. 
-
 
 * Das Feld _Zusatzadressen_ dient dazu, Kontakte, die in irgendeiner Beziehung zum Patienten stehen, zu erfassen. Beispielsweise Angehörige, Ämter, weitere Ärzte etc. Klick auf _Hinzu_ öffnet eine Kontaktauswahl-Box, aus der die gewünschte Person oder Organisation ausgewählt werden kann. Danach erscheint eine Eingabebox, in der die Beziehung des eben ausgewählten Kontakts zum Patienten beschrieben werden kann.
 * Die Felder _Diagnose, Persönliche Anamnese, Allergien, Risiken_ und _Bemerkungen_ können direkt beschrieben werden und werden wie gewohnt sofort beim Verlassen gespeichert.
