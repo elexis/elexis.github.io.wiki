@@ -1923,12 +1923,8 @@ In der Fixmedikationsliste sind alle Fix- und Dauermedikationen eines Patienten 
 
 Mit dem Impfplan-Plugin können Impfungen eines Patienten eingetragen und nachgetragen werden. Die Darstellung der Impfliste orientiert sich dabei am schweizerischen Impfplan 2013 und kann bei Bedarf ausgedruckt werden.
 
-Eine genaue Anleitung zu der Impfliste von F. Marty finden Sie im nachfolgenden Link: [https://wiki.elexis.info/At.medevit.elexis.impfplan.feature.feature.group https://wiki.elexis.info/At.medevit.elexis.impfplan.feature.feature.group]
-
 ## Impfplan (G.Weirich)
 Dieses Plugin erfasst Impfungen, erinnert an Impfungen und lässt Impfdaten ausdrucken.
-
-
 
 ## Omnivore
 Das _Omnivore_ dient dazu, beliebige Dokumente und Dateien einem Patienten zuzuordnen. _Omnivore direct_ ist eine Weiterentwicklung des Omnivore-Plugins.
