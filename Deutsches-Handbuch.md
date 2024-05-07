@@ -1115,12 +1115,11 @@ Werte können auch errechnet statt direkt eingegeben werden. Geben Sie hierzu ei
 
 ## Verwendung
 
-In der View "Befunde" sehen Sie nun die Eingestellten Messparameter.
+In der View _Befunde_ sehen Sie nun die Eingestellten Messparameter.
 
 ![View-Befunde](https://github.com/elexis/elexis.github.io/assets/1553397/4c0c0168-7404-4857-9f0d-faeb64882dd0)
 
-Um eine neue Messung einzugeben, klicken Sie auf das "grüne Pluszeichen" ![Neue_Zeile-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/4fcd5d1f-974f-4ba5-910f-dcc6b7ba76b1)
- rechts oben. 
+Um eine neue Messung einzugeben, klicken Sie auf das _grüne Pluszeichen_ ![Neue_Zeile-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/4fcd5d1f-974f-4ba5-910f-dcc6b7ba76b1) rechts oben. 
 
 Sie sehen jetzt, Ihre bei der Konfiguration angegebenen Messwerte, ein- oder mehrzeilig. Mit Klick auf OK wird der neue Eintrag übernommen. 
 
@@ -1130,20 +1129,19 @@ Mit Doppelklick oder dem Bleistift-Symbol  können Sie ihn wieder öffnen. Im Fa
 
 Mit dem Drucker-Symbol ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/8a9f27a7-328a-4963-a1b8-ed67cbc7ea6f)]] können Sie die Messwerte als Liste ausdrucken. Sie benötigen dafür aber eine Textvorlage namens Messwerte.
 
-Mit dem roten X ![Rotes_X](https://github.com/elexis/elexis.github.io/assets/1553397/61b64187-42a7-442b-bc1e-d1810a95e88d)
- können Sie Einträge löschen.
+Mit dem roten X ![Rotes_X](https://github.com/elexis/elexis.github.io/assets/1553397/61b64187-42a7-442b-bc1e-d1810a95e88d) können Sie Einträge löschen.
 
 # Bestellungen/Lager
 
 Wann immer Sie einem Patienten einen Artikel verrechnen, wird dieser Artikel automatisch aus dem Lagerbestand ausgebucht. Sobald der Bestand eines Lagerartikels unter den von Ihnen definierten Mindestbestand fällt, weiss Elexis, dass dieser Artikel nachbestellt werden muss. 
 
-Nebst dieser automatischen Erkennung können Sie selbstverständlich Bestellungen auch manuell erstellen und/oder ändern. Diese Funktionen sind in der Perspektive "Bestellung" erreichbar.
+Nebst dieser automatischen Erkennung können Sie selbstverständlich Bestellungen auch manuell erstellen und/oder ändern. Diese Funktionen sind in der Perspektive _Bestellung_ erreichbar.
 
-Die View "Lager" ermöglicht Ihnen, Ihren Lagerbestand anzuschauen, zu verändern und (ab Elexis 3.4) als CSV-Datei exportieren.
+Die View _Lager_ ermöglicht Ihnen, Ihren Lagerbestand anzuschauen, zu verändern und (ab Elexis 3.4) als CSV-Datei exportieren.
 
 ## Lager
 
-Nachdem Sie die View "Lager" via "Fenster..Ansicht..Other" geöffnen haben, wird Ihnen angezeigt, wie viele Artikel im Lager vorhanden sind. Siehe
+Nachdem Sie die View _Lager_ via _Fenster..Ansicht..Other_ geöffnen haben, wird Ihnen angezeigt, wie viele Artikel im Lager vorhanden sind. Siehe
 
 ![Lager_1](https://github.com/elexis/elexis.github.io/assets/1553397/1f2049d6-2d8e-406e-ba75-238141c165ab)
 
