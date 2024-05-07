@@ -972,14 +972,14 @@ für die Bearbeitung der Eigenartikel sind diese jedoch notwendig.
 
 **ACHTUNG** Wenn Sie auf die Ansicht "Nur Artikel" wechseln, werden alle Einträge, welche nur aus einem Produkt bestehen NICHT angezeigt. Ebenso ist es in dieser Ansicht nicht möglich die Produkte bzw. Artikel zu bearbeiten.
 
-** Wie erzeuge ich einen gültigen verrechenbaren Eigenartikel?**
+* Wie erzeuge ich einen gültigen verrechenbaren Eigenartikel?**
 * Erzeugen Sie ein Produkt (grüner Plus-Knopf)
-** Benennen Sie dieses Produkt. Bspw. _Omas-Hühnersuppe_
-** Definieren Sie den Produkt-Typ; in diesem Fall _Magistralrezeptur_
-** Setzen Sie, falls vorhanden, einen ATC Code
+* Benennen Sie dieses Produkt. Bspw. _Omas-Hühnersuppe_
+* Definieren Sie den Produkt-Typ; in diesem Fall _Magistralrezeptur_
+* Setzen Sie, falls vorhanden, einen ATC Code
 * Erzeugen Sie einen Artikel zu diesem Produkt (grüner Knopf - Artikel hinzufügen)
-** Setzen Sie einen Verkaufspreis bspw. _1000_
-** Füllen Sie ggf. die anderen zugehörigen Felder ebenfalls aus bspw. Messgrößeneinheit _Teller_ sowie Stück pro Packung _1_
+* Setzen Sie einen Verkaufspreis bspw. _1000_
+* Füllen Sie ggf. die anderen zugehörigen Felder ebenfalls aus bspw. Messgrößeneinheit _Teller_ sowie Stück pro Packung _1_
 
 Sie können nun den Artikel _Omas-Hühnersuppe 1 Teller_ als Eigenartikel verrechnen, oder als Medikation verschreiben. Zudem können sie das Produkt _Omas-Hühnersuppe_ als Medikation verschreiben.
 
