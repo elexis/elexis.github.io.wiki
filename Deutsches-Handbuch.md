@@ -1288,12 +1288,12 @@ Sie finden auf unserer Homepage auch Benutzervorlagen. Z.B Überweisungsschreibe
 
 ### Platzhalter
 
-Platzhalter werden als gewöhnlicher, in eckige Klammern gesetzter Text der Form [Datentyp.Feld] eingetragen, wie z.B. [Patient.Vorname].
-In der View "Platzhalter" finden Sie einen Grossteil der vorhandenen Platzhalter. 
+Platzhalter werden als gewöhnlicher, in eckige Klammern gesetzter Text der Form **[Datentyp.Feld]** eingetragen, wie z.B. **[Patient.Vorname]**.
+In der View _Platzhalter_ finden Sie einen Grossteil der vorhandenen Platzhalter. 
 
 ![View-Platzhalter](https://github.com/elexis/elexis.github.io/assets/1553397/ff65a10d-6718-4d13-8ed4-40ff919f0e80)
 
-Wenn Sie ein Dokument erstellen, können Sie die Platzhalter einfach per Drag&Drop hinüberziehen. '''Wichtig:''' Der Platzhalter muss mit den Klammern gleich formatiert sein. Wenn z.B. die letzte Klammer ''']''' '''fett''' geschrieben ist und der Rest nicht, funktioniert der Platzhalter nicht und wird dadurch nicht ausgefüllt.
+Wenn Sie ein Dokument erstellen, können Sie die Platzhalter einfach per Drag&Drop hinüberziehen. **WICHTIG**: Der Platzhalter muss mit den Klammern gleich formatiert sein. Wenn z.B. die letzte Klammer **]** **fett** geschrieben ist und der Rest nicht, funktioniert der Platzhalter nicht und wird dadurch nicht ausgefüllt.
 
 ## Briefauswahl-View
 
