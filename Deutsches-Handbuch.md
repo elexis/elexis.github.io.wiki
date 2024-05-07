@@ -1159,30 +1159,23 @@ Rechts oben finden sie via Pull-Down-Menu die Möglichkeit, die aktuell angezeig
 
 Links finden Sie die schon bekannten Artikelauswahlfenster für alle Artikelkategorien, für die Sie Plugins haben. Rechts ist das Feld Bestellung, welches anfangs leer ist. 
 
-
 Sie haben nun folgende Möglichkeiten:
 
-* Mit dem "neue Zeile-Symbol" ![Neue_Zeile-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/8154c06d-d0bb-4ad3-82b9-9ae162c190d0)
+* Mit dem _neue Zeile-Symbol_ ![Neue_Zeile-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/8154c06d-d0bb-4ad3-82b9-9ae162c190d0)
 können Sie eine neue Bestellung erstellen. Es öffnet sich ein Fenster in dem, der Bestellung einen Namen gegeben werden kann. z.b das Datum.
-* Mit Klick auf das "Zauberstab-Symbol" ![Zauberstab-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/5e18094b-1b41-4f32-933c-b5bfd8b0d009)
+* Mit Klick auf das _Zauberstab-Symbol_ ![Zauberstab-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/5e18094b-1b41-4f32-933c-b5bfd8b0d009)
 werden automatisch diejenigen Artikel der Bestellung zugefügt, von welchen weniger als der Mindestbestand an Lager ist. Es werden jeweils soviele bestellt, dass der für diesen Artikel definierte Höchstbestand erreicht wird. Voraussetzung für die automatische Bestellung, ist das Führen eines korrekten Lagerbestandes.
-* Sie können die Bestellung erst mal abspeichern und später weiterbearbeiten mit dem "Speicher-Symbol".
-* Eine früher gespeicherte Bestellung kann mit dem "Pfeil in die Box" ![Import-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/a787d5f8-e2f7-4098-a5aa-a9d518590f29)
-geöffnet werden.
-* Die Bestellung kann mit dem "Drucker-Symbol" ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/437f4d25-69c3-4c02-92d3-231535f9341e)
-ausgedruckt werden. Dafür ist eine System-Textvorlage namens "Bestellung" notwendig.
+* Sie können die Bestellung erst mal abspeichern und später weiterbearbeiten mit dem _Speicher-Symbol_.
+* Eine früher gespeicherte Bestellung kann mit dem _Pfeil in die Box_ ![Import-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/a787d5f8-e2f7-4098-a5aa-a9d518590f29) geöffnet werden.
+* Die Bestellung kann mit dem _Drucker-Symbol_ ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/437f4d25-69c3-4c02-92d3-231535f9341e) ausgedruckt werden. Dafür ist eine System-Textvorlage namens _Bestellung_ notwendig.
 * Falls Sie ein entsprechendes Plugin für Ihren Lieferanten haben, können Sie die Bestellung direkt via Internet oder Modem absenden ![Bestellübermittlungs-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/6b4e0611-d4ee-4108-ba18-14bce326b8ab).
 
-* Ist das Plugin "Bestellung mittels IGM-Datei" vorhanden, können Sie die Bestellung über das "I mit Pfeil" ![IGM-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/aab10929-50ec-4fa7-a54a-56f6b86aedf8)
- übermitteln.
-Die selben Funktionen haben Sie im Dropdown ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/c54cc643-489b-4957-8ef4-323174548648)
+* Ist das Plugin _Bestellung mittels IGM-Datei_ vorhanden, können Sie die Bestellung über das _I mit Pfeil_ ![IGM-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/aab10929-50ec-4fa7-a54a-56f6b86aedf8) übermitteln. Die selben Funktionen haben Sie im Dropdown ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/c54cc643-489b-4957-8ef4-323174548648)
 .
 * Wenn Sie die Bestellung nicht automatisch machen, können Sie aus einem der Fenster links, die Artikel in die Bestellung herüberziehen.
 * Mit der rechten Maustaste auf einen Artikel, können Sie den Artikel aus der Liste entfernen oder die Zahl ändern.
 
-
-Um die Lagerbestände nach Erhalt der Medikamente anzupassen, öffnen Sie die Bestellung und klicken auf das "grüne Häckchen" ![Grünes_Häckchen](https://github.com/elexis/elexis.github.io/assets/1553397/89d47188-718b-4f87-b801-5ec0abcba03e)
-.
+Um die Lagerbestände nach Erhalt der Medikamente anzupassen, öffnen Sie die Bestellung und klicken auf das _grüne Häckchen_ ![Grünes_Häckchen](https://github.com/elexis/elexis.github.io/assets/1553397/89d47188-718b-4f87-b801-5ec0abcba03e)
 
 Es öffnet sich ein Fenster mit allen Artikeln der Bestellung. Wenn Sie alle Artikel erhalten haben, können Sie auf "alles markieren" und anschliessend auf "Lagerbestände anpassen" klicken. 
 
@@ -1193,15 +1186,7 @@ Es öffnet sich ein Fenster mit allen Artikeln der Bestellung. Wenn Sie alle Art
 In Elexis gibt es diverse Plugins für die Medikamenten-Bestellung bei den Herstellern. Hier eine Aufzählung der Plugins mit Wiki-Seite wenn vorhanden:
 (sind die Plugins installiert finden Sie unter _Datei - Einstellung - Datenaustausch_ oder mit dem Pluginnamen die Einstellungsseite für die Bestellung.)
 
-* Bestellung zur Rose
-* Bestellung PharmaPool
-* Bestellung mittels IGM Datei
-* Disposan Bestellung
-:[https://wiki.elexis.info/At.medevit.elexis.disposan.feature.feature.group https://wiki.elexis.info/At.medevit.elexis.disposan.feature.feature.group]
-* Galexis Bestellung
-:[https://wiki.elexis.info/Ch.medelexis.galexis.feature.feature.group https://wiki.elexis.info/Ch.medelexis.galexis.feature.feature.group]
-* Mepha Direktbestellung
-:[https://wiki.elexis.info/At.medevit.elexis.mepha.orders.feature.feature.group https://wiki.elexis.info/At.medevit.elexis.mepha.orders.feature.feature.group]
+* [Bestellung zur Rose](https://github.com/elexis/elexis-3-base/blob/master/features/org.iatrix.bestellung.rose.feature/doc/Org.iatrix.bestellung.rose.feature.feature.group.mediawiki)
 
 # Briefe 
 
