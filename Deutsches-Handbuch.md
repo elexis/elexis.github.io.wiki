@@ -905,8 +905,7 @@ Eine Anleitung dazu finden Sie hier unter: [https://wiki.elexis.info/At.medevit.
 
 # Archie Statistiken
 
-In der Archie Perspektive können diverse Statistiken gemacht werden. Je nach Plugin stehen Ihnen mehr oder weniger Statistiken zur Verfügung. Im Abo Managment finden Sie die verschiedenen Plugins unter "Statistik".
-
+In der Archie Perspektive können diverse Statistiken gemacht werden. Je nach Plugin stehen Ihnen mehr oder weniger Statistiken zur Verfügung. Im Abo Managment finden Sie die verschiedenen Plugins unter _Statistik_.
 
 In den nachfolgenden Links finden Sie zwei Plugins mit ähnlichen Statistiken zur Erklärung der Archie Perspektive:
 
@@ -934,7 +933,7 @@ Neue Eigenartikel können Sie in der "Artikel-Perspektive" erstellen.
 
 ![Reiter_Eigenartikel](https://github.com/elexis/elexis.github.io/assets/1553397/18f48da7-79f5-40ae-9f54-653369201fd2)
 
-Geben Sie dafür im Reiter "Eigenartikel" einen (frei wählbaren, aber eindeutigen) Namen für diesen Artikel ein und klicken Sie anschliessend auf "Neu erstellen" am unteren Rand der Liste. Auf der rechten Seite können Sie noch die Preise, die Lagerhaltung und den Liferanten eingeben.
+Geben Sie dafür im Reiter _Eigenartikel_ einen (frei wählbaren, aber eindeutigen) Namen für diesen Artikel ein und klicken Sie anschliessend auf _Neu erstellen_ am unteren Rand der Liste. Auf der rechten Seite können Sie noch die Preise, die Lagerhaltung und den Liferanten eingeben.
 
 ### Elexisversion 3.2
 
@@ -950,8 +949,7 @@ In der Artikel Perspektive im Reiter "Eigenartikel" können mit dem "grünen Plu
 Mit Version 3.4 wurden die Eigenartikel konzeptionell aufgetrennt. Es gibt nun, analog zum Artikelstamm, Artikel sowie Produkte. Was ist der Unterschied?
 
 **Produkt** 
-Ein Produkt ist die Definition eines Artikels. Bspw. Dafalgan 200 mg. Ein Produkt kann in der Medikations-Historie bzw. der Fixmedikation verwendet werden. Man kann als Produkt
-beispielsweise auch einen ausländischen Artikel erfassen (siehe weitere Ausführung in Artikel).
+Ein Produkt ist die Definition eines Artikels. Bspw. _Dafalgan 200 mg_. Ein Produkt kann in der Medikations-Historie bzw. der Fixmedikation verwendet werden. Man kann als Produkt beispielsweise auch einen ausländischen Artikel erfassen (siehe weitere Ausführung in Artikel).
 
 **Artikel**
 Ein Artikel ist eine real erhältliche Einheit eines Produktes  mit einer Packungsgröße, einer Anzahl Einheiten etc. Zum Beispiel sind die Packungen Dafalgan 200mg 50Stk. Tabletten oder Dafalgan 200mg 25Stk. Tabletten Artikel. 
