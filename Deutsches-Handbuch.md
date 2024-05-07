@@ -964,13 +964,11 @@ Eigenartikel können in der Ansicht Artikel/Eigenartikel angelegt,bearbeitet sow
 
 Bitte beachten Sie, dass dieses Anlegen nun aus zwei Stufen besteht. Um einen Artikel zu erzeugen muss zuerst ein Produkt angelegt werden, welches diesen Artikel definiert.
 
-Auf dieser Ansicht gibt es zwei grundsätzliche Modi die Eigenartikel darzustellen. Entweder nur die ''Artikel'' oder die ''Artikel und Produkte''. Nur die Artikel anzuzeigen macht bspw. bei der Verrechnung Sinn,
-da ausschliesslich Artikel verrechnet werden können. Zudem können auch bei der Fixmedikation Artikel (wie bisher) verwendet werden. Es ist also nicht zwingend notwendig im laufenden Betrieb Produkte zu berücksichtigen,
-für die Bearbeitung der Eigenartikel sind diese jedoch notwendig.
+Auf dieser Ansicht gibt es zwei grundsätzliche Modi die Eigenartikel darzustellen. Entweder nur die _Artikel_ oder die _Artikel und Produkte_. Nur die Artikel anzuzeigen macht bspw. bei der Verrechnung Sinn, da ausschliesslich Artikel verrechnet werden können. Zudem können auch bei der Fixmedikation Artikel (wie bisher) verwendet werden. Es ist also nicht zwingend notwendig im laufenden Betrieb Produkte zu berücksichtigen, für die Bearbeitung der Eigenartikel sind diese jedoch notwendig.
 
 ![EigenartikelKonfiguration](https://github.com/elexis/elexis.github.io/assets/1553397/99de836f-ac63-4c04-b2d5-1f708010867d)]
 
-**ACHTUNG** Wenn Sie auf die Ansicht "Nur Artikel" wechseln, werden alle Einträge, welche nur aus einem Produkt bestehen NICHT angezeigt. Ebenso ist es in dieser Ansicht nicht möglich die Produkte bzw. Artikel zu bearbeiten.
+**ACHTUNG** Wenn Sie auf die Ansicht _Nur Artikel_ wechseln, werden alle Einträge, welche nur aus einem Produkt bestehen NICHT angezeigt. Ebenso ist es in dieser Ansicht nicht möglich die Produkte bzw. Artikel zu bearbeiten.
 
 * Wie erzeuge ich einen gültigen verrechenbaren Eigenartikel?**
 * Erzeugen Sie ein Produkt (grüner Plus-Knopf)
