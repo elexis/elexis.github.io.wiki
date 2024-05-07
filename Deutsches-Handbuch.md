@@ -1928,76 +1928,7 @@ Eine genaue Anleitung zu der Impfliste von F. Marty finden Sie im nachfolgenden 
 ## Impfplan (G.Weirich)
 Dieses Plugin erfasst Impfungen, erinnert an Impfungen und lässt Impfdaten ausdrucken.
 
-**Konfiguration**
-Sie finden die Einstellungsseite unter “Klinische Hilfsmittel/Impfplan”. Diese Maske dient dazu, alle Impfungen, welche 
-bei Ihnen in Gebrauch sind, zu definieren.
 
-![Impfplan-1](https://github.com/elexis/elexis.github.io/assets/1553397/f690466a-3663-4a72-8e12-c159456b6548)
-
-Mit “Hinzu” können Sie eine Impfung erfassen (Dasselbe Fenster öffnet sich auch, wenn Sie auf eine bereits erfasste Impfung doppelklicken):
-
-![Impfplan-2](https://github.com/elexis/elexis.github.io/assets/1553397/a52f7faf-1b27-4e4c-9e86-fd34ef898076)
-
-Unter “Name” geben Sie den Namen der Impfung ein. Der Name kann von Ihnen frei gewählt werden, dient aber dem System dazu, gleichartige 
-Impfungen zu erkennen. Wenn Sie also Encepur™ und FSME-Immun™ beide mit dem Namen “FSME” bezeichnen, dann weiss das System, dass beide 
-Impfstoffe dieselbe Impfung betreffen und wird nicht beide vorschlagen. Unter “empfohlenes Alter” geben Sie ein Alter in Wochen, Monaten oder 
-Jahren an, für das Sie die Impfung empfehlen. Wenn eine Impfung nicht zu den von Ihnen empfohlenen gehört, lassen Sie dieses Feld leer oder 
-geben 0 ein. Wenn es für alle Altersgruppen empfohlen sein soll, geben Sie 0- ein. Die Abstände bezeichnen jeweils immer den Abstand zur vorherigen Injektion.
-
-### Zeitbezeichnungen
-Beim Alter und bei den Impfabständen können folgende Kennzeichnungen verwendet werden:
-
-Zeichen | Bedeutung
--- | --
-5y- | Ab 5 Jahren
-5y-20y | 5-20 Jahre
-5m | 5 Monate
-5w | 5 Wochen
--5y | bis 5 Jahren
-30d-90d | 30-90 Tage
-
-| Anzahl    | Rabatt | Total | 
-| -------- | ------- | ----- |
-| 1. Arzt  | 0%      | 100%  |
-| 2. Arzt  | 30%      | 170%  |
-| 3. Arzt  | 40%      | 230%  |
-| 4. Arzt  | 40%      | 270%  |
-| 5. Arzt  | 50%      | 280%  |
-| ab 5. Arzt  | 50%      | 330%  |
-
-
-<p>Wenn keine Suffix gesetzt wird, wird y angenommen. 5y-10y ist also 
-dasselbe wie 5-10. Statt y wird auch j und a als Jahr interpretiert, 
-statt w wird auch s als Woche interpretiert.
-</p>
-<h2><span class="mw-headline" id="Bedienung">Bedienung</span></h2>
-<p>Sie finden die Impfplan-View unter “Impfplan”. Im oberen Teil stehen 
-die Impfungen, die der aktuell ausgewählte Patient hatte, im unteren 
-Teil diejenigen, die empfohlen sind. Rechts oben finden Sie zwei Buttons
- zum Hinzufügen einer Impfung und zum Ausdrucken des Impfplans.
-</p>
-<div class="thumb tnone"><div class="thumbinner" style="width:580px;"><a href="file:///home/debenath/websites/Elexis.info.wiki/wiki.elexis.info/Datei_Impfplan-4.html" class="image"><img alt="Impfplan-4.png" src="file:///home/debenath/websites/Elexis.info.wiki/wiki.elexis.info/images/4/40/Impfplan-4.png" width="578" height="541" class="thumbimage" data-file-width="578" data-file-height="541"></a>  <div class="thumbcaption"></div></div></div>
-<p>Wenn Sie eine neue Impfung hinzufügen wollen, erscheint folgende 
-Dialogbox mit allen in “Einstellungen” definierten Impfungen. Wählen Sie
- im oben Teil die gewählte Impfung aus und geben Sie darunter ein Datum 
-ein (Sie können mit Klick auf das Dreieckssymbol auch einen Kalender 
-aufklappen). Wenn Sie das Datum nicht genau wissen, weil Sie z.B. eine 
-Impfanamnese aus der Erinnerung des Patienten erstellen, klicken Sie 
-auch das Feld “Datum nur ungefähr” an. Das System weiss dadurch z.B. in 
-obigem Beispiel, dass eine Tetanus-Grundimmunisierung irgendwann um 1970
- durchgeführt worden ist, und wird darum keine solche mehr vorschlagen. 
-Wenn Sie früher stattgefundne Impfungen dagegen nicht eintragen, würde 
-das System immer wieder auf die fehlende Grundimmunisierung hinweisen.
-</p>
-<div class="thumb tnone"><div class="thumbinner" style="width:537px;"><a href="file:///home/debenath/websites/Elexis.info.wiki/wiki.elexis.info/Datei_Impfplan-3.html" class="image"><img alt="Impfplan-3.png" src="file:///home/debenath/websites/Elexis.info.wiki/wiki.elexis.info/images/4/42/Impfplan-3.png" width="535" height="291" class="thumbimage" data-file-width="535" data-file-height="291"></a>  <div class="thumbcaption"></div></div></div>
-<h3><span class="mw-headline" id="Impfliste_ausdrucken">Impfliste ausdrucken</span></h3>
-<p>Sie können die Impfliste und die Impfempfehlungen auch ausdrucken. 
-Hierfür können Sie eine beliebig gestaltete Systemvorlage verwenden, die
- den Namen “Impfplan” tragen muss und die Platzhalter [Impfungen] und 
-[Vorschlag] enthalten kann. Weitere Platzhalter können natürlich wie 
-üblich ebenfalls eingesetzt werden.
-</p>
-<div class="thumb tnone"><div class="thumbinner" style="width:796px;"><a href="file:///home/debenath/websites/Elexis.info.wiki/wiki.elexis.info/Datei_Impfplan-5.html" class="image"><img alt="Impfplan-5.png" src="file:///home/debenath/websites/Elexis.info.wiki/wiki.elexis.info/images/f/fc/Impfplan-5.png" width="794" height="674" class="thumbimage" data-file-width="794" data-file-height="674"></a></div></div>
 
 ## Omnivore
 Das _Omnivore_ dient dazu, beliebige Dokumente und Dateien einem Patienten zuzuordnen. _Omnivore direct_ ist eine Weiterentwicklung des Omnivore-Plugins.
