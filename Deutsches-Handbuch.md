@@ -1529,14 +1529,14 @@ Mit Ok wird der Fall bestätigt.
 
 ### Fall ändern
 
-Ein Doppelklick auf einen Fall öffnet dessen Details in der View "Fall". Änderungen können solange gemacht werden, bis eine Rechnung erstellt wurde. Anschliessend können nur noch fakultative Felder geändert werden.
+Ein Doppelklick auf einen Fall öffnet dessen Details in der View _Fall_. Änderungen können solange gemacht werden, bis eine Rechnung erstellt wurde. Anschliessend können nur noch fakultative Felder geändert werden.
 
 ![View_Fall](https://github.com/elexis/elexis.github.io/assets/1553397/5c53af2a-3b2d-48a3-9eb4-9731e8734661)
 
 ### Einstellungen Fälle
 
-In den Einstellungen unter ''Fälle'' können diverse Standards gesetz werden.
-Unter ''Abrechnungssysteme'' werden die erfassten Abrechnungsgesetze angezeigt. Es können weitere Gesetze hinzugefügt oder gelöscht werden. Mit Doppelklick auf ein Gesetz kann unter anderem eingestellt werden, welche Felder in der View "Fall" ausgefüllt werden können. 
+In den Einstellungen unter _Fälle_ können diverse Standards gesetz werden.
+Unter _Abrechnungssysteme_ werden die erfassten Abrechnungsgesetze angezeigt. Es können weitere Gesetze hinzugefügt oder gelöscht werden. Mit Doppelklick auf ein Gesetz kann unter anderem eingestellt werden, welche Felder in der View _Fall_ ausgefüllt werden können. 
 
 Wenn Sie neue Felder hinzufügen, achten Sie sich auf die Rechtschreibung. Ist zum Beispiel Versicherungsnummer falsch geschrieben, wird auf den Rechnungen dieses Abrechnungssystem die Versicherungsnummer nicht ausgefüllt.
 
@@ -1549,9 +1549,7 @@ Diese View listet Fälle und dazugehörige Konsultationen (Nur Titel ohne Texte)
 
 Wenn im oberen Bereich ein Fall angeklickt wird, werden im unteren Bereich die zu diesem Fall gehörenden Konsultationen angezeigt. Wenn eine Konsultation angeklickt wird, wird diese Konsultation in der Konsultations-View angezeigt.
 
-
-Um einen neuen Fall zu erstellen, geben Sie einen Titel für diesen Fall ein und klicken dann auf ''neuer Fall''. Um eine neue Konsultation einzugeben, wählen Sie den dazugehörigen Fall aus und klicken auf ''Neue Konsultation''.
-
+Um einen neuen Fall zu erstellen, geben Sie einen Titel für diesen Fall ein und klicken dann auf _neuer Fall_. Um eine neue Konsultation einzugeben, wählen Sie den dazugehörigen Fall aus und klicken auf _Neue Konsultation_.
 
 Sie werden festgestellt haben, dass diese View und die vorher besprochene Fälle-View bis zu einem gewissen Punkt gleich sind. Sie können getrennte Views für Fälle und Konsultationen bevorzugen, oder eine View in der beides enthalten ist. In der Regel werden Sie nicht beide Konzepte anwenden, sondern dasjenige, welches Ihnen besser gefällt – Elexis lässt Ihnen die Wahl.
 
@@ -1587,19 +1585,18 @@ Es können auch einige einfache Textauszeichnungen gemacht werden: Ein Wort am A
 
 Im Rechtsklickmenü der Kons kann auch direkt ein Labor verordnet, ein Bild eingefügt, eine Notiz gemacht oder ein Begriff in Wikipedia gesucht werden. 
 
-
 Weitere Funktionen stehen im Menü, welches durch das Symbol ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/f6ffd2bd-a4b9-450b-9e4a-f21c8b011e39)
  gekennzeichnet ist, zur Verfügung.
 
 ![Dropdown_Kons_View](https://github.com/elexis/elexis.github.io/assets/1553397/432528cf-e902-4b9d-96b4-4fc7d96da82b)
 
-* Sobald eine Kons verändert wird, wird eine neue Revision erstellt. Mit ''nächste und vorherige Version'' kann zwischen den einzelnen Revisionen gewechselt werden. Somit kann nachvollzogen werden, was vor der letzten Änderung in der Kons stand.
+* Sobald eine Kons verändert wird, wird eine neue Revision erstellt. Mit _nächste und vorherige Version_ kann zwischen den einzelnen Revisionen gewechselt werden. Somit kann nachvollzogen werden, was vor der letzten Änderung in der Kons stand.
 
-* Mit ''Konsultation löschen'' kann die gesammte Kons gelöscht werden.
+* Mit _Konsultation löschen_ kann die gesammte Kons gelöscht werden.
 
-* Ist die Kons nicht von heute kann über ''Datum...'' der richtige Tag gewählt werden.
+* Ist die Kons nicht von heute kann über _Datum..._ der richtige Tag gewählt werden.
 
-* Über die Funktion "Sticker" können Sie Ihre erfassten Sticker hinzufügen. (Weiteres zu Sticker finden Sie hier: [https://wiki.elexis.info/Doc_de#Sticker https://wiki.elexis.info/Doc_de#Sticker])
+* Über die Funktion _Sticker_ können Sie Ihre erfassten Sticker hinzufügen. 
 
 ### Verrechnung
 
@@ -1607,19 +1604,17 @@ Die Verrechnung erfolgt entweder über ein Tastaturmakro oder per Maus. Durch Kl
 
 In dieser Ansicht finden Sie alle Leistungscodes, die verrechnet werden können. Diese werden einerseits von Plugins beigesteuert (z.B. Elexis-Arzttarife-Schweiz), andererseits durch von Ihnen selbst definierte Leistungsblöcke.
 
-
 Am unteren Rand des Fensters sehen Sie für jedes installierte Leistungscodesystem einen Reiter. Dieses Fenster erscheint jeweils dann, wenn Sie vom Konsultationsfenster aus Verrechnung anklicken. Der Aufbau ist für jedes Leistungscodesystem gleich: Im obersten Teilfenster stehen die von Ihnen am häufigsten angewendeten Codes dieses Leistungssystems, sind dadurch also im raschen Zugriff ohne suchen. Die Liste wird laufend aktualisiert, und je häufiger Sie einen bestimmten Code verwenden, desto weiter oben erscheint er beim nächsten Öffnen des Fensters.
 
 Im mittleren Teil erscheinen die bei diesem Patienten bisher am häufigsten verwendeten Codes, welche nach demselben Prinzip sortiert sind. 
 
 Im untersten Teilfenster schliesslich steht das gesamte Leistungscodesystem in der vorgegebenen Systematik zur Verfügung. 
 
-
 Um eine Leistung zu verrechnen, können Sie sie aus irgendeinem der drei Abschnitte ins Verrechnungs-Fenster ziehen, oder auch per Doppelklick anwählen. Manche Plugins können auch einen Optifier(Optimizer/Verifier) beinhalten, welcher Fehler erkennt bzw. Korrekturen anbringen kann. So wird etwa das Tarmed-Plugin einerseits z.B. die doppelte Verrechnung des Codes 00.0010 Konsultation erste 5 Minuten mit einer Fehlermeldung verweigern (Verifier), und andererseits wird es, wenn Sie den Code 00.0030 Konsultation letzte 5 Minuten abrechnen, automatisch auch den Code 00. 0010 dazunehmen, da 00.0030 ja immer mit 00.0010 kombiniert wird (Optimizer). Bei Artikeln, welche bei Direktabgabe auch von diesem Fenster aus verrechnet werden können, wird bei Verrechnung jeweils automatisch auch der Lagerbestand entsprechend nachgeführt.
 
 ### Diagnose eintragen
 
-Das Eintragen einer Diagnose funktioniert genau gleich wie das Verrechnen. Klicken Sie auf ''Behandlungsdiagnosen''. 
+Das Eintragen einer Diagnose funktioniert genau gleich wie das Verrechnen. Klicken Sie auf _Behandlungsdiagnosen_. 
 Es erscheint ein Fenster mit verschiedenen Reitern. Je nachdem welche Diagnosen Sie verwenden, stehen Ihnen die Reiter zur Verfügung. Sie können zwischen ICD-10, TI-Code (Tessiner-Code), ICPC und Eigendiagnosen wählen. 
 
 Haben Sie die gewünschte Diagnose gefunden können Sie diese mit Doppelklick oder Drap&Drop in das Konsfenster ziehen.
