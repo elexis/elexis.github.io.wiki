@@ -972,20 +972,20 @@ für die Bearbeitung der Eigenartikel sind diese jedoch notwendig.
 
 **ACHTUNG** Wenn Sie auf die Ansicht "Nur Artikel" wechseln, werden alle Einträge, welche nur aus einem Produkt bestehen NICHT angezeigt. Ebenso ist es in dieser Ansicht nicht möglich die Produkte bzw. Artikel zu bearbeiten.
 
-**Wie erzeuge ich einen gültigen verrechenbaren Eigenartikel?**
+** Wie erzeuge ich einen gültigen verrechenbaren Eigenartikel?**
 * Erzeugen Sie ein Produkt (grüner Plus-Knopf)
-** Benennen Sie dieses Produkt. Bspw. ''Omas-Hühnersuppe''
-** Definieren Sie den Produkt-Typ; in diesem Fall ''Magistralrezeptur''
+** Benennen Sie dieses Produkt. Bspw. _Omas-Hühnersuppe_
+** Definieren Sie den Produkt-Typ; in diesem Fall _Magistralrezeptur_
 ** Setzen Sie, falls vorhanden, einen ATC Code
 * Erzeugen Sie einen Artikel zu diesem Produkt (grüner Knopf - Artikel hinzufügen)
-** Setzen Sie einen Verkaufspreis bspw. ''1000''
-** Füllen Sie ggf. die anderen zugehörigen Felder ebenfalls aus bspw. Messgrößeneinheit ''Teller'' sowie Stück pro Packung ''1''
+** Setzen Sie einen Verkaufspreis bspw. _1000_
+** Füllen Sie ggf. die anderen zugehörigen Felder ebenfalls aus bspw. Messgrößeneinheit _Teller_ sowie Stück pro Packung _1_
 
-Sie können nun den Artikel ''Omas-Hühnersuppe 1 Teller'' als Eigenartikel verrechnen, oder als Medikation verschreiben. Zudem können sie das Produkt ''Omas-Hühnersuppe'' als Medikation verschreiben.
+Sie können nun den Artikel _Omas-Hühnersuppe 1 Teller_ als Eigenartikel verrechnen, oder als Medikation verschreiben. Zudem können sie das Produkt _Omas-Hühnersuppe_ als Medikation verschreiben.
 
 **Verrechnen von Eigenartikeln**
 
-Das Verrechnen von Eigenartikeln läuft wie gewohnt (ist also über Drag-and-Drop oder Doppelklick möglich), wenn als View-Option die "Nur Artikel" Sicht gewählt wurde. 
+Das Verrechnen von Eigenartikeln läuft wie gewohnt (ist also über Drag-and-Drop oder Doppelklick möglich), wenn als View-Option die _Nur Artikel_ Sicht gewählt wurde. 
 Wird die Produkt-inkludierende Sicht gewählt muss berücksichtigt werden, dass Produkte keinen Preis haben, und dadurch NICHT in die Verrechnung gezogen werden können.
 
 ![EigenartikelArtikelVerrechnen](https://github.com/elexis/elexis.github.io/assets/1553397/4ebd855b-c3d5-4f35-9093-f3f918dedea4)
@@ -998,10 +998,7 @@ Die Verschreibung von Eigenartikeln ist an sich unverändert. Es ist sowohl mög
 
 Die Mittel- und Gegenständeliste (MiGeL) regelt die Mittel und Gegenstände, die von der obligatorischen Krankenpflegeversicherung (OKP) übernommen werden; dabei handelt es sich um Mittel und Gegenstände, die von den Versicherten selbst oder einer nichtberuflich an der Untersuchung oder Behandlung mitwirkenden Person angewendet werden.
 
-Die Medelexis konvertier von Zeit zu Zeit die Excel Migel-Daten in das von Elexis beherrschte CSV-Format. Siehe https://medelexis.ch/wp-content/uploads/MiGeL2018v2.csv und der Kommentar dazu unter https://medelexis.ch/?p=1445
-
-Die MiGel-Liste kann in der Perspektive "Artikel" im Dropdown ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/37ec9208-f32c-4de1-a47d-e842029ca43a)
- importiert werden. Dafür benötigen Sie aber die Liste als CSV-Datei.
+Die MiGel-Liste kann in der Perspektive _Artikel_ im Dropdown ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/37ec9208-f32c-4de1-a47d-e842029ca43a) importiert werden. Dafür benötigen Sie aber die Liste als CSV-Datei.
 
 ### Benötigte Anpassungen der vom BAG gelieferten Excel Date
 
