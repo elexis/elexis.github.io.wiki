@@ -1103,7 +1103,7 @@ Einbindung textorientierter, datierter Befundserien (z.B. Gewicht, BZ, Quick, R�
 
 ## Einstellung
 
-Wenn das Plugin installiert ist, finden Sie im Menu Datei-Einstellungen eine Rubrik "Befunde". Diese wird anfangs leer sein. Um einen neuen Befundparameter hinzuzuf체gen, klicken Sie auf Hinzuf체gen. Sie werden nach dem Namen dieses Parameters gefragt, wir w채hlen BD. 
+Wenn das Plugin installiert ist, finden Sie im Menu Datei-Einstellungen eine Rubrik _Befunde_. Diese wird anfangs leer sein. Um einen neuen Befundparameter hinzuzuf체gen, klicken Sie auf Hinzuf체gen. Sie werden nach dem Namen dieses Parameters gefragt, wir w채hlen BD. 
 
 ![Einstellung_Befunde](https://github.com/elexis/elexis.github.io/assets/1553397/3ca62f80-1748-4b3e-83f3-46750220c72c)
 
