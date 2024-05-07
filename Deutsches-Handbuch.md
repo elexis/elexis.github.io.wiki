@@ -1244,41 +1244,27 @@ Es gibt zwei Typen von Vorlagen:
 
 Auf unserer Homepage finden Sie, von uns gestaltete Vorlagen zu allen Systemvorlagen. Sie können diese herunterladen, verändern und bei Ihnen importieren. Somit müssen Sie nicht die nötigen Platzhalter dafür suchen.
 
-Vorlagen Word: [https://medelexis.ch/index.php?id=153 https://medelexis.ch/index.php?id=153]
+* [Vorlagen Word](https://github.com/elexis/elexis-vorlagen/tree/master/msword)
 
-Vorlagen OpenOffice: [https://medelexis.ch/index.php?id=154 https://medelexis.ch/index.php?id=154]
+* [Vorlagen OpenOffice](https://github.com/elexis/elexis-vorlagen/tree/master/openoffice)
 
 
 Folgende Systemvorlagen werden im Basis-System genutzt (Plugins können ggf. auch eigene Systemvorlagen definieren): 
 
-* Rezept
-:Ein Rezept, meist auf A5 oder A6 gedruckt. Die Gestaltung erfolgt nach eigene Geschmack bzw. gemäss gesetzlichen Vorgaben, falls vorhanden. An der Stelle, wo später die Medikamente eingefügt werden soll, muss ein Platzhalter [Rezeptzeilen] stehen.
-* AUF-Zeugnis
-:Ein Arbeitsunfähigkeitszeugnis, ebenfalls gemäss örtlichem Usus frei gestaltbar. Die Eckdaten können mit den Platzhaltern [AUF.von], [AUF.bis], [AUF.Prozent], [AUF.Grund] und [AUF.Zusatz] eingetragen werden.
-* Laborblatt
-:Dies dient zum Ausdrucken der im System vorhandenen Laborwerte. Das Blatt ist frei gestaltbar, an einer Stelle muss der Platzhalter [Laborwerte] stehen.
-* Einnahmeliste
-:Eine Medikamentenliste für den Patienten. Frei gestaltbar, an einer Stelle muss der Platzhalter [Medikamentenliste] stehen.
-* Bestellung
-:Eine Bestellung zur Übermittlung per Brief, Fax oder Mail. Frei gestaltbar, an einer Stelle muss der Platzhalter [Bestellung] stehen.
-*AgendaListe
-:Ein Ausdruck der Agenda eines Bereiches für einen Tage. Frei gestaltbar, an einer Stelle muss der Platzhalter [Termine] stehen
-*Abrechnungsliste
-:Eine Liste aller in einem bestimmten Zeitraum erfolgten Abrechnungen. Frei gestaltbar, an einer Stelle muss der Platzhalter [Liste] stehen.
-*Terminkarte
-:Eine Liste der Termine eines Patienten. Frei gestaltbar, an einer Stelle muss der Platzhalter [Termine] stehen.
-* Tarmedrechnung_EZ
-:(Alle Tarmedrechnung_xx Vorlagen sind vom Arzttarife-Schweiz-Plugin beigesteuert) Rechnung mit Einzahlungsschein, meist der beim Patienten verbleibende Teil. Muss auf einem A4-Blatt sein. Die oberen zwei Drittel sind frei gestaltbar, an einer Stelle muss der Platzhalter [Leistungen] stehen. Das untere Drittel muss frei bleiben, dort wird der Einzahlungsschein gedruckt.
-*Tarmedrechnung_M1
-:Erste Mahnung mit Einzahlungsschein. Gestaltung s. Tarmedrechnung_EZ.
-*Tarmedrechnung_M2
-:Zweite Mahnung.
-*Tarmedrechnung_M3
-:Dritte Mahnung.
-* Tarmedrechnung_S1
-:Erste Seite des Tarmed-Formulars. Die Gestaltung ist fix vorgegeben, nur die persönlichen Daten können geändert werden (Dabei darf das Layout nicht verschoben werden).
-* Tarmedrechnung_S2
-:Folgeseite des Tarmed-Formulars. Die Gestaltung ist ebenfalls fix vorgegeben.
+* **Rezept:** Ein Rezept, meist auf A5 oder A6 gedruckt. Die Gestaltung erfolgt nach eigene Geschmack bzw. gemäss gesetzlichen Vorgaben, falls vorhanden. An der Stelle, wo später die Medikamente eingefügt werden soll, muss ein Platzhalter [Rezeptzeilen] stehen.
+* **AUF-Zeugnis:** Ein Arbeitsunfähigkeitszeugnis, ebenfalls gemäss örtlichem Usus frei gestaltbar. Die Eckdaten können mit den Platzhaltern [AUF.von], [AUF.bis], [AUF.Prozent], [AUF.Grund] und [AUF.Zusatz] eingetragen werden.
+* **Laborblatt:** Dies dient zum Ausdrucken der im System vorhandenen Laborwerte. Das Blatt ist frei gestaltbar, an einer Stelle muss der Platzhalter [Laborwerte] stehen.
+* **Einnahmeliste:** Eine Medikamentenliste für den Patienten. Frei gestaltbar, an einer Stelle muss der Platzhalter [Medikamentenliste] stehen.
+* **Bestellung:** Eine Bestellung zur Übermittlung per Brief, Fax oder Mail. Frei gestaltbar, an einer Stelle muss der Platzhalter [Bestellung] stehen.
+* **AgendaListe:** Ein Ausdruck der Agenda eines Bereiches für einen Tage. Frei gestaltbar, an einer Stelle muss der Platzhalter [Termine] stehen
+* **Abrechnungsliste:** Eine Liste aller in einem bestimmten Zeitraum erfolgten Abrechnungen. Frei gestaltbar, an einer Stelle muss der Platzhalter [Liste] stehen.
+* **Terminkarte:** Eine Liste der Termine eines Patienten. Frei gestaltbar, an einer Stelle muss der Platzhalter [Termine] stehen.
+* **Tarmedrechnung_EZ:** (Alle Tarmedrechnung_xx Vorlagen sind vom Arzttarife-Schweiz-Plugin beigesteuert) Rechnung mit Einzahlungsschein, meist der beim Patienten verbleibende Teil. Muss auf einem A4-Blatt sein. Die oberen zwei Drittel sind frei gestaltbar, an einer Stelle muss der Platzhalter [Leistungen] stehen. Das untere Drittel muss frei bleiben, dort wird der Einzahlungsschein gedruckt.
+* **Tarmedrechnung_M1:** Erste Mahnung mit Einzahlungsschein. Gestaltung s. Tarmedrechnung_EZ.
+* **Tarmedrechnung_M2:** Zweite Mahnung.
+* **Tarmedrechnung_M3:** Dritte Mahnung.
+* **Tarmedrechnung_S1:** Erste Seite des Tarmed-Formulars. Die Gestaltung ist fix vorgegeben, nur die persönlichen Daten können geändert werden (Dabei darf das Layout nicht verschoben werden).
+* **Tarmedrechnung_S2:** Folgeseite des Tarmed-Formulars. Die Gestaltung ist ebenfalls fix vorgegeben.
 
 ### Benutzervorlagen
 
