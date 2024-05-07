@@ -1016,12 +1016,12 @@ Das Runterladen und konvertieren kann unter Linux kann wie folgt erledigt werden
 * <code>wget https://www.bag.admin.ch/dam/bag/de/dokumente/kuv-leistungen/Mittel-%20und%20Gegenst%C3%A4ndeliste/mittel-und-gegenstaendeliste-01042018-excel.xlsx.download.xlsx/Mittel%20und%20Gegenst%C3%A4ndeliste%20vom%2001.04.2018%20in%20Excel-Format%20.xlsx</code>
 * <code>ssconvert -S Mittel\ und\ Gegenständeliste\ vom\ 01.04.2018\ in\ Excel-Format\ .xlsx migel_april_2018.csv</code>
 
-Die neu generierte Datei migel_april_2018.csv.0 enthält die deutsche Fassung.
-Die neu generierte Datei migel_april_2018.csv.1 enthält die französische Fassung.
-Die neu generierte Datei migel_april_2018.csv.2 enthält die italienische Fassung.
+* Die neu generierte Datei _migel_april_2018.csv.0_ enthält die deutsche Fassung.
+* Die neu generierte Datei _migel_april_2018.csv.1_ enthält die französische Fassung.
+* Die neu generierte Datei _migel_april_2018.csv.2_ enthält die italienische Fassung.
 
-Danach muss die gewünschte CSV von Hand bearbeitet werden und mit der Endung ".csv" gespeichert weren.
-Die Kolonnen müssen dem erwarteten Wert "Positions Nummer,Bezeichnung,Einheit,Höchstvergütungsbetrag,Kategorie,Unterkategorie" angepasst werde.. Die ab 2018 publizieren Daten des BAG enthalten jedoch Produktegruppe,Kategorie,"1. Unterkategorie","2. Unterkategorie","3. Unterkategorie","4. Unterkategorie","5. Unterkategorie",Positions-Nr.,L,Bezeichnung,Limitation,Menge/Einheit,HVB,"Gültig ab",Revision
+Danach muss die gewünschte CSV von Hand bearbeitet werden und mit der Endung _.csv_ gespeichert weren.
+Die Kolonnen müssen dem erwarteten Wert _Positions Nummer,Bezeichnung,Einheit,Höchstvergütungsbetrag,Kategorie,Unterkategorie_ angepasst werden. Die ab 2018 publizieren Daten des BAG enthalten jedoch Produktegruppe,Kategorie, _1. Unterkategorie_, _2. Unterkategorie_, _3. Unterkategorie_, _4. Unterkategorie_, _5. Unterkategorie_, _Positions-Nr._, _L_, _Bezeichnung_, _Limitation,Menge/Einheit_, _HVB_, _Gültig ab_, _Revision_
 
 ## Blöcke
 
