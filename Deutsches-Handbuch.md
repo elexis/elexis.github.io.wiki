@@ -1491,21 +1491,21 @@ Die darunterstehenden Felder sind alle aufklappbar: Standardmässig ist nur der 
 Jede Konsultation braucht einen Fall.
 Ein Fall sammelt alle Konsultationen, die mit einem gemeinsamen Abrechnungssystem erfasst werden. Ein Fall wird normalerweise nur geschlossen, wenn die Krankenkasse sich geändert hat. Ausnahme sind Fälle bei Unfall.
 
-Die View "Fälle" listet alle für den aktuell selektierten Patienten existierenden Fälle auf.
+Die View _Fälle_ listet alle für den aktuell selektierten Patienten existierenden Fälle auf.
 
 * Das Symbol links von der Fallbezeichnung gibt an, ob alle für die Verrechnung des Falles notwendigen Daten vorhanden sind: Wenn es grün ist, ist die Rechnungserstellung möglich, wenn es rot ist, fehlen noch eine oder mehrere Angaben. Welche Angaben mindestens notwendig sind, hängt vom Abrechnungssystem ab. So ist für Fälle, die nach dem KVG abgerechnet werden, die Angabe eines Rechnungsempfängers, eines Versicherers und der Versichertennummer notwendig. Bei Fällen, die nach UVG abgerechnet werden, muss eine Fallnummer vorhanden sein. Bei Privatrechnungen wird mindestens ein Rechnungsempfänger anzugeben sein. (Welche Angaben notwendig sind, kann in den Einstellungen eingerichtet werden. Beschreibung weiter unten.)
-* Klick auf das "Filtersymbol" ![Filter-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/ea263399-bcf7-4ed4-88d4-27efa93b533c)
+* Klick auf das _Filtersymbol_ ![Filter-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/ea263399-bcf7-4ed4-88d4-27efa93b533c)
  in der Titelzeile der View führt dazu, dass nur noch diejenigen Konsultationen in der Konsultationsliste angezeigt werden, welche zum gerade ausgewählten Fall gehören. Wenn ein anderer Fall angeklickt wird, wird die Liste erneut gefiltert. Erneuter Klick auf das Filter-Symbol schaltet den Filter wieder aus.
 * Rechtsklick auf einen Fall öffnet dessen Kontextmenü. Dieses enthält die folgenden Punkte:
-:* **Fall löschen**
-::Dies ist nur möglich, wenn Sie die dazu notwendigen Rechte haben, und wenn zu diesem Fall keine Konsultationen mehr existieren.
-:* **Fall bearbeiten**
-::Dies öffnet eine weitere View, in der Details zum aktuell ausgewählten Fall eingegeben werden können. (Weitere Details unter "Fall ändern" weiter unten)
+* **Fall löschen**
+Dies ist nur möglich, wenn Sie die dazu notwendigen Rechte haben, und wenn zu diesem Fall keine Konsultationen mehr existieren.
+* **Fall bearbeiten**
+Dies öffnet eine weitere View, in der Details zum aktuell ausgewählten Fall eingegeben werden können. (Weitere Details unter "Fall ändern" weiter unten)
 
-:* **Fall wieder öffnen**
-::Damit kann man einen bereits geschlossenen Fall wieder öffnen.
-:* **Rechnung erstellen**
-::Hiermit lässt sich über alle unverrechneten Konsultationen des aktuellen Falls und des aktuellen Mandanten (je nach Berechtigung auch mehrere Mandanten) eine Rechnung erstellen. Dies ist eine Abkürzung des normalen Wegs der Rechnungserstellung und eignet sich vor allem für Sofortrechnungen einzelner Konsultationen oder Leistungen.
+* **Fall wieder öffnen**
+Damit kann man einen bereits geschlossenen Fall wieder öffnen.
+* **Rechnung erstellen**
+Hiermit lässt sich über alle unverrechneten Konsultationen des aktuellen Falls und des aktuellen Mandanten (je nach Berechtigung auch mehrere Mandanten) eine Rechnung erstellen. Dies ist eine Abkürzung des normalen Wegs der Rechnungserstellung und eignet sich vor allem für Sofortrechnungen einzelner Konsultationen oder Leistungen.
 
 ### Fall eröffnen
 
@@ -1513,9 +1513,9 @@ Um einen neuen Fall zu eröffnen, klicken Sie in der Fälle-View auf das grüne 
 
 ![Fall_eröffnen](https://github.com/elexis/elexis.github.io/assets/1553397/57d7db5c-c716-402b-b57a-76e9c53ee901)
 
-Es öffnet sich die View "Fall".
+Es öffnet sich die View _Fall_.
 
-Wählen Sie als erstes das Abrechnungssystem aus (1). Der Fall kann frei beschriftet werden und der Grund für die Versicherung kann im Dropdown ausgewählt werden. Als Startdatum wird üblicherweise das Datum der ersten Konsultation, oder bei Unfällen, das Unfalldatum gesetzt. Enddatum wird erst ausgefüllt, wenn der Fall geschlossen wird. Der Fall wird dann als "Geschlossen" markiert. Zu einem Geschlossenen Fall, können keine weiteren Konsultationen mehr erstellt werden. Ein Fall wird in der Regel nur abgeschlossen, wenn es ein Unfall war, der abgeschlossen ist, oder wenn der Patient den Versicherer wechselt und die Abrechnungsdaten darum ändern.
+Wählen Sie als erstes das Abrechnungssystem aus (1). Der Fall kann frei beschriftet werden und der Grund für die Versicherung kann im Dropdown ausgewählt werden. Als Startdatum wird üblicherweise das Datum der ersten Konsultation, oder bei Unfällen, das Unfalldatum gesetzt. Enddatum wird erst ausgefüllt, wenn der Fall geschlossen wird. Der Fall wird dann als _Geschlossen_ markiert. Zu einem Geschlossenen Fall, können keine weiteren Konsultationen mehr erstellt werden. Ein Fall wird in der Regel nur abgeschlossen, wenn es ein Unfall war, der abgeschlossen ist, oder wenn der Patient den Versicherer wechselt und die Abrechnungsdaten darum ändern.
 Weiter kann der Rechnungsempfänger (2), der Kostenträger und die Versicherungsnummer (3) eingetragen werden und ob eine Kopie an den Patienten geschickt werden soll. Je nach Abrechnungssystem sind unterschiedliche Felder vorhanden.
 
 Spätestens zur Rechnungsstellung müssen Rechnungsempfänger, Kostenträger und Versicherungsnummer eingetragen sein. Sind alle notwendigen Daten eines Falls vorhanden, wird er in der Fälle-View mit einem grünen Punkt angezeigt. Rot bedeutet irgendetwas fehlt noch oder ist falsch.
