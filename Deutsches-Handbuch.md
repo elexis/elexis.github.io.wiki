@@ -1005,9 +1005,9 @@ Die MiGel-Liste kann in der Perspektive "Artikel" im Dropdown ![Dropdown-Icon](h
 
 ### Benötigte Anpassungen der vom BAG gelieferten Excel Date
 
-Dieser Schritt ist ''NICHT notwendigt'', wenn man mit einer von Medelexis gelieferten Datei arbeitet.
+Dieser Schritt ist _NICHT notwendigt_, wenn man mit einer von Medelexis gelieferten Datei arbeitet.
 
-Das BAG publiziert unter https://www.bag.admin.ch/bag/de/home/themen/versicherungen/krankenversicherung/krankenversicherung-leistungen-tarife/Mittel-und-Gegenstaendeliste.html die Mittel- & Geräteliste.
+Das BAG publiziert die [Mittel- & Geräteliste](https://www.bag.admin.ch/bag/de/home/versicherungen/krankenversicherung/krankenversicherung-leistungen-tarife/Mittel-und-Gegenstaendeliste.html).
 
 Dort kann man eine Excel-Liste runterladen. Elexis beherrscht jedoch nur den Import einer CSV-Datei, mit einem geänderten (alten) Kolonnenspezifikation.
 
