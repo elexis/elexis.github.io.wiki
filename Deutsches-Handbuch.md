@@ -1306,16 +1306,16 @@ Mit dem _grünen Plus-Symbol_ ![Neues_Dokument-Icon](https://github.com/elexis/e
 
 ![Brief_erstellen](https://github.com/elexis/elexis.github.io/assets/1553397/4f05f7ec-88b6-4e8c-a159-74e47c79a1ab)
 
-Nach dem Auswählen der Vorlage öffnet sich der Brief. Je nach Vorlage müssen Sie noch Änderungen vornehmen. Mit dem _Drucker-Symbol_
-![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/b92ac25d-e4be-4f48-9b72-fc80d08629c8)
+Nach dem Auswählen der Vorlage öffnet sich der Brief. Je nach Vorlage müssen Sie noch Änderungen vornehmen. 
+* Mit dem _Drucker-Symbol_ ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/b92ac25d-e4be-4f48-9b72-fc80d08629c8)
 können Sie den Brief drucken.
 
-Mit dem _Umbenennen-Symbol_ ![Dokument_umbenennen-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/94cddc9b-9882-481d-b898-9d4598bc654e) können Sie den Name des Briefes ändern.
+* Mit dem _Umbenennen-Symbol_ ![Dokument_umbenennen-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/94cddc9b-9882-481d-b898-9d4598bc654e) können Sie den Name des Briefes ändern.
 
-Mit dem _Löschen-Symbol_ ![Dokument_löschen-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/20e7263a-713a-4511-a8f7-42dd0494f3d6) wird das Dokument gelöscht.
+* Mit dem _Löschen-Symbol_ ![Dokument_löschen-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/20e7263a-713a-4511-a8f7-42dd0494f3d6) wird das Dokument gelöscht.
 
-Im _Dropdown_ ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/51e827da-0f2f-4b44-a421-b70449dc4dff)
-] finden Sie die selben Funktionen.
+* Im _Dropdown_ ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/51e827da-0f2f-4b44-a421-b70449dc4dff) 
+finden Sie die selben Funktionen.
 
 ## Briefe-View
 
