@@ -1206,13 +1206,13 @@ In Elexis gibt es diverse Plugins für die Medikamenten-Bestellung bei den Herst
 
 # Briefe 
 
-Briefe können in der Perspektive "Briefe" erstellt werden.
+Briefe können in der Perspektive _Briefe_ erstellt werden.
 
 ## Einstellung Textverarbeitungssystem
 
 Für das Erstellen von Briefen, Rezepten, Zeugnissen etc. muss Elexis auf ein Textprogramm zugreifen können. Zb. Word, OpenOffice, etc.
 
-Im Abo Managment müssen Sie zuerst das gewünschte Plugin installieren. Unter "Dokumentenverwaltung" finden Sie die verschiedenen Textprogramme.
+Im Abo Managment müssen Sie zuerst das gewünschte Plugin installieren. Unter _Dokumentenverwaltung_ finden Sie die verschiedenen Textprogramme.
 
 
 Nach dem Sie das Plugin installiert haben, finden Sie in den Einstellungen unter ''Textverarbeitung'' die zur Verfügung stehenden Programme. 
@@ -1223,7 +1223,7 @@ Wählen Sie das bevorzugte an. In den Untereinstellungen von Textverarbeitung fi
 
 ![Einstellung-OpenOffice](https://github.com/elexis/elexis.github.io/assets/1553397/9f555bbf-cbbd-4535-a32d-f187477c5e16)
 
-Unter ''OpenOffice'' müssen Sie als erstes das Programm verknüpfen, klicken Sie dazu auf "Define". Es wird dann automatisch nach einem OpenOffice gesucht. Wenn es dann gefunden wurde, klicken Sie es im unteren Teil des Fensters an. Sie gelangen dann zum vorherigen Fenster zurück, wo Sie das Ganze nur noch mit ''Apply und Ok'' bestätigen müssen.
+Unter _OpenOffice_ müssen Sie als erstes das Programm verknüpfen, klicken Sie dazu auf _Define_. Es wird dann automatisch nach einem OpenOffice gesucht. Wenn es dann gefunden wurde, klicken Sie es im unteren Teil des Fensters an. Sie gelangen dann zum vorherigen Fenster zurück, wo Sie das Ganze nur noch mit _Apply und Ok_ bestätigen müssen.
 
 Nach einem Neustart von Elexis sollte das Textprogramm dann zur Verfügung stehen.
 
