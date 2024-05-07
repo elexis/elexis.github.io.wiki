@@ -1042,11 +1042,11 @@ um Einlesen gehen Sie wie folgt vor:
 
 Bitte beachten Sie, dass die Blöcke jeweils (KVG) im Namen enthalten.
 
-* Nach dem Update auf Tarmed 1.0.9 muss für die Abrechnung bei jedem Mandanten eingestellt werden, ob es sich um einen Facharzt oder um einen praktischen Arzt handelt. Gehen Sie dazu wie folgt vor: Wählen Sie in Elexis Datei => Einstellungen => Abrechnungssysteme => Tarmed-Rechnungen
+* Nach dem Update auf Tarmed 1.0.9 muss für die Abrechnung bei jedem Mandanten eingestellt werden, ob es sich um einen Facharzt oder um einen praktischen Arzt handelt. Gehen Sie dazu wie folgt vor: Wählen Sie in Elexis _Datei => Einstellungen => Abrechnungssysteme => Tarmed-Rechnungen_
 
 ![Tarmed_fachartz](https://github.com/elexis/elexis.github.io/assets/1553397/17aed084-92ff-4cea-9df9-d95078ad60c4)
 
-* Prüfen Sie, ob für jedes definierte Abrechnungssystem unter Elexis Datei => Einstellungen => Abrechnungssysteme, in den Details (via Doppelclick erreichbar), die Gesetze als "Fallkonstante" angelegt sind. In dem Beispiel für das Abrechnungssystem KVG die Fallkonstante Gesetz=KVG. Für andere Systeme, z.B. UVG -> Gesetz=UVG, sollten die Konstanten ebenfalls entsprechend vergeben werden.
+* Prüfen Sie, ob für jedes definierte Abrechnungssystem unter Elexis _Datei => Einstellungen => Abrechnungssysteme_, in den Details (via Doppelclick erreichbar), die Gesetze als _Fallkonstante_ angelegt sind. In dem Beispiel für das Abrechnungssystem KVG die Fallkonstante Gesetz=KVG. Für andere Systeme, z.B. _UVG -> Gesetz=UVG_, sollten die Konstanten ebenfalls entsprechend vergeben werden.
 
 ![Tarmed_Gesetz](https://github.com/elexis/elexis.github.io/assets/1553397/62f2b321-6c03-4d54-b540-90ed3f761c14)
 
@@ -1062,7 +1062,7 @@ Beispiel:
 
 ![Blöcke](https://github.com/elexis/elexis.github.io/assets/1553397/0266349c-f82f-4d33-8c5b-171f70dc80d9)
 
-### neuen Block erstellen
+### Neuen Block erstellen
 
 Einen neuen Block können Sie in der Perspektive "Leistungen" erstellen.
 
