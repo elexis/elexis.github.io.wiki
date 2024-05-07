@@ -1086,10 +1086,7 @@ Im Reiter Favoriten können mit Rechtsklick "De Favorisieren" Artikel wieder ent
 
 ## ATC Code
 
-Neu können Medikamente im Artikelstamm über die ATC-Gruppen selektioniert werden (ab Elexisversion 3.1).
-
-Weitere Informationen zu den ATC-Gruppen finden Sie hier: [https://de.wikipedia.org/wiki/Anatomisch-Therapeutisch-Chemisches_Klassifikationssystem Anatomisch-Therapeutisch-Chemisches_Klassifikationssystem]
-
+Neu können Medikamente im Artikelstamm über die [ATC-Gruppen](https://de.wikipedia.org/wiki/Anatomisch-Therapeutisch-Chemisches_Klassifikationssystem) selektioniert werden (ab Elexisversion 3.1).
 
 Mit Rechtsklick auf einen Artikel mit einem ATC-Code, kann nach der ATC-Gruppe gefiltert werden.
 
