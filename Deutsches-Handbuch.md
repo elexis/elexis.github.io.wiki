@@ -1497,14 +1497,14 @@ Die View _Fälle_ listet alle für den aktuell selektierten Patienten existieren
 * Klick auf das _Filtersymbol_ ![Filter-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/ea263399-bcf7-4ed4-88d4-27efa93b533c)
  in der Titelzeile der View führt dazu, dass nur noch diejenigen Konsultationen in der Konsultationsliste angezeigt werden, welche zum gerade ausgewählten Fall gehören. Wenn ein anderer Fall angeklickt wird, wird die Liste erneut gefiltert. Erneuter Klick auf das Filter-Symbol schaltet den Filter wieder aus.
 * Rechtsklick auf einen Fall öffnet dessen Kontextmenü. Dieses enthält die folgenden Punkte:
-* **Fall löschen**
+* **Fall löschen:**
 Dies ist nur möglich, wenn Sie die dazu notwendigen Rechte haben, und wenn zu diesem Fall keine Konsultationen mehr existieren.
-* **Fall bearbeiten**
+* **Fall bearbeiten:**
 Dies öffnet eine weitere View, in der Details zum aktuell ausgewählten Fall eingegeben werden können. (Weitere Details unter "Fall ändern" weiter unten)
 
-* **Fall wieder öffnen**
+* **Fall wieder öffnen:**
 Damit kann man einen bereits geschlossenen Fall wieder öffnen.
-* **Rechnung erstellen**
+* **Rechnung erstellen:**
 Hiermit lässt sich über alle unverrechneten Konsultationen des aktuellen Falls und des aktuellen Mandanten (je nach Berechtigung auch mehrere Mandanten) eine Rechnung erstellen. Dies ist eine Abkürzung des normalen Wegs der Rechnungserstellung und eignet sich vor allem für Sofortrechnungen einzelner Konsultationen oder Leistungen.
 
 ### Fall eröffnen
