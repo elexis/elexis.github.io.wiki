@@ -1897,10 +1897,7 @@ Diese View dient dazu, alle Laborwerte anzuzeigen, welche noch nicht als gesehen
 Die Medikationsliste zeigt die aktuelle Medikation des Patienten mit Fixmedikation, Reservemedikation und Symptomatika (Grippemittel etc). Symptomatika  werden 30 Tage nach Verordnung automatisch aus der Liste entfernt. <br />
 Die 'Historie' umfasst alle dem Patienten je abgegebenen/rezeptierten Medikamente.
 
-Die Medikationsliste ist ein separates Plugin und ab Elexisversion 3.1 erhältlich.
-
 ## Fixmedikationsliste
-
 In der Fixmedikationsliste sind alle Fix- und Dauermedikationen eines Patienten ersichtlich.
 
 ![View-Fixmedikation](https://github.com/elexis/elexis.github.io/assets/1553397/69dbc7e6-d7f0-4556-b4e5-50775a10ede2)
