@@ -1323,24 +1323,17 @@ Im "Dropdown" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets
 
 In der Briefe-View wird der Brief angezeigt und kann auch verändert werden (Darstellung des Textprogramms).
 
-Im "Dropdown" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/9d9af7bc-5a01-4105-9830-810adf6844a7)
+Im _Dropdown_ ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/9d9af7bc-5a01-4105-9830-810adf6844a7)
  haben Sie verschiedene Möglichkeiten
 
 * ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/a54ed620-a88c-47b1-b992-69874c6eedf9)
- Neues Dokument
-:Es wird ein leeres Dokument zum bearbeiten geöffnet.
-* Brief öffnen
-:Sämtliche Dokumente des Patienten werden aufgelistet und können mit einem Doppelklick geöffnet und angesehen werden.
-* Vorlage öffnen
-:Öffnet eine Auswahl aller Benutzervorlagen. Mit Doppelklick wird die gewünschte Vorlage geöffnet.
-* Systemvorlage öffnen
-:Öffnet eine Auswahl aller Systemvorlagen. (Systemvorlagen werden aus den entsprechenden Views erstellt z.B. AUF oder Rezept)
-* Als Vorlage speichern
-:Wenn Sie ein neues Dokument als Vorlage erstellt haben, können Sie über Vorlage speichern einen Namen vergeben und das Dokument so abspeichern.
-* Dokument importieren
-:Haben Sie Dokumentvorlagen ausserhalb des Elexis erstellt oder heruntergeladen können Sie sie darüber in Elexis importieren.
-* Dokument exportieren
-:Die Vorlagen können Sie auch exportieren.
+ **Neues Dokument:** Es wird ein leeres Dokument zum bearbeiten geöffnet.
+* **Brief öffnen:** Sämtliche Dokumente des Patienten werden aufgelistet und können mit einem Doppelklick geöffnet und angesehen werden.
+* **Vorlage öffnen:** Öffnet eine Auswahl aller Benutzervorlagen. Mit Doppelklick wird die gewünschte Vorlage geöffnet.
+* **Systemvorlage öffnen:** Öffnet eine Auswahl aller Systemvorlagen. (Systemvorlagen werden aus den entsprechenden Views erstellt z.B. AUF oder Rezept)
+* **Als Vorlage speichern:** Wenn Sie ein neues Dokument als Vorlage erstellt haben, können Sie über Vorlage speichern einen Namen vergeben und das Dokument so abspeichern.
+* **Dokument importieren:** Haben Sie Dokumentvorlagen ausserhalb des Elexis erstellt oder heruntergeladen können Sie sie darüber in Elexis importieren.
+* **Dokument exportieren:** Die Vorlagen können Sie auch exportieren.
 
 ## Textvorlagen Management
 
