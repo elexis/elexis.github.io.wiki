@@ -1814,9 +1814,7 @@ Klicken Sie auf Import und wählen Sie in der dann erscheinenden Dialogbox die Q
 Hier eine Auflistung der Laboranbindungen in Elexis mit den dazugehörigen Wiki-Seiten (wenn vorhanden):
 
 * [Analytica](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport.analytica.feature/doc/Ch.elexis.laborimport.analytica.feature.feature.group.mediawiki)
-* Badena: 
-:[https://wiki.elexis.info/Ch.elexis.laborimport.badena.feature.feature.group https://wiki.elexis.info/Ch.elexis.laborimport.badena.feature.feature.group]
-* Bioanalytica
+* [Bioanalytica](https://github.com/elexis/elexis-3-base/blob/master/features/ch.elexis.laborimport.bioanalytica.feature/doc/Ch.elexis.laborimport.bioanalytica.feature.feature.group.mediawiki)
 * Günter:
 :[https://wiki.elexis.info/Ch.elexis.laborimport.guentert.feature.feature.group https://wiki.elexis.info/Ch.elexis.laborimport.guentert.feature.feature.group]
 * Krech:
