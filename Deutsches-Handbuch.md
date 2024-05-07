@@ -1191,8 +1191,7 @@ Es öffnet sich ein Fenster mit allen Artikeln der Bestellung. Wenn Sie alle Art
 ## Plugins für Bestellungen
 
 In Elexis gibt es diverse Plugins für die Medikamenten-Bestellung bei den Herstellern. Hier eine Aufzählung der Plugins mit Wiki-Seite wenn vorhanden:
-(sind die Plugins installiert finden Sie unter ''Datei - Einstellung - Datenaustausch'' oder mit dem Pluginnamen die Einstellungsseite für die Bestellung.)
-
+(sind die Plugins installiert finden Sie unter _Datei - Einstellung - Datenaustausch_ oder mit dem Pluginnamen die Einstellungsseite für die Bestellung.)
 
 * Bestellung zur Rose
 * Bestellung PharmaPool
