@@ -41,7 +41,7 @@ Das Folgende beschreibt die Basis-Menüpunkte.
 (1) Die Perspektiven können über verschiedene Wege geöffnet werden. Die Standardperspektiven
 sind unterhalb der Menüleiste ersichtlich.
 
-(2) Zusätzlich kann eine Leiste mit den Namen der Perspektiven eingeblendet werden. (Das kann in den Einstellungen unter ''Anwender - Startleiste'' eingestellt werden.)
+(2) Zusätzlich kann eine Leiste mit den Namen der Perspektiven eingeblendet werden. (Das kann in den Einstellungen unter _Anwender - Startleiste_ eingestellt werden.)
 
 (3) Neben den Perspektiven-Icons wird der aktuell angewählte Mandant an
 
