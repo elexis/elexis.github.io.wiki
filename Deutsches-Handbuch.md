@@ -99,73 +99,72 @@ Falls Sie sich verklickt haben und nicht mehr wissen, wie sie zurückkommen, ver
 
 Übersicht der wichtigsten Views mit Kurzbeschrieb:
 
-
 **Patientenübersicht**
 
-AUF = Arbeitsunfähigkeitszeugnisse
+_AUF_ = Arbeitsunfähigkeitszeugnisse
 
-Fälle und Fall = Krankenkassen Eingaben
+_Fälle und Fall_ = Krankenkassen Eingaben
 
-Kompendium online = Kompendium
+_Kompendium online_ = Kompendium
 
-Konsultation = Eingabe für z.B. Heutige Konsultation
+_Konsultation_ = Eingabe für z.B. Heutige Konsultation
 
-Konsultationen = Übersicht von allen Konsultationen
+_Konsultationen_ = Übersicht von allen Konsultationen
 
-Medikationsliste = Fix-Medikamente und History des Patienten
+_Medikationsliste_ = Fix-Medikamente und History des Patienten
 
-Patienten = Pat suchen
+_Patienten_ = Pat suchen
 
-Pat Detail = Angaben zum Patienten eingeben
+_Pat Detail_ = Angaben zum Patienten eingeben
 
-Parallelanzeige = Grafische Agenda mit Spalten
+_Parallelanzeige_ = Grafische Agenda mit Spalten
 
 
 **Briefe**
 
-Briefauswahl = Brief erstellen
+_Briefauswahl_ = Brief erstellen
 
-Eingangsfach = Dokumente welche vom z.B. Scanner abgelegt werden müssen
+_Eingangsfach_ = Dokumente welche vom z.B. Scanner abgelegt werden müssen
 
-Omnivore = Dokumente welche unter einem Pat abgelegt sind
+_Omnivore_ = Dokumente welche unter einem Pat abgelegt sind
 
 
 **Labor**
 
-Labor (Roche) = Laborverordnungen und Laboreingaben
+_Labor (Roche)_ = Laborverordnungen und Laboreingaben
 
-Labor neu/Inbox = Laborwerte welche die Ärzte noch anschauen müssen
+_Labor neu/Inbox_ = Laborwerte welche die Ärzte noch anschauen müssen
 
 
 **Adressen**
 
-Kontakte = Alle Kontakte (Ärzte usw.)
+_Kontakte_ = Alle Kontakte (Ärzte usw.)
 
-Details zum Kontakt = Details von allen Kontakten
+_Details zum Kontakt_ = Details von allen Kontakten
 
 
 **Bestellungen**
 
-Artikelauswahl = unter Artikelstamm sind alle Medikamente drin und unter Eigenartikel kann man Eigene eingeben
+_Artikelauswahl_ = unter Artikelstamm sind alle Medikamente drin und unter Eigenartikel kann man Eigene eingeben
 
-Bestellung = kann man das ganze Bestellwesen abwickeln
+_Bestellung_ = kann man das ganze Bestellwesen abwickeln
 
-Lager = Hier wird das ganze Lagersortiment angezeigt
+_Lager_ = Hier wird das ganze Lagersortiment angezeigt
 
 
 **Abrechnungen**
 
-ESR = Zahlungsdatei in das Elexis importieren
+_ESR_ = Zahlungsdatei in das Elexis importieren
 
-Kons. nach Datum = Positionen suchen
+_Kons. nach Datum_ = Positionen suchen
 
-Konsultationen zum verrechnen= Rechnungen kontrollieren und die Vorgeschlagenen Rechnungen können in die Rechnungsliste übermittelt werden
+_Konsultationen zum verrechnen_= Rechnungen kontrollieren und die Vorgeschlagenen Rechnungen können in die Rechnungsliste übermittelt werden
 
-Rechnungsdetail = Rechnung in der Rechnungsübersicht anwählen und in dieser View genauer einsehen
+_Rechnungsdetail_ = Rechnung in der Rechnungsübersicht anwählen und in dieser View genauer einsehen
 
-Rechnungsliste = Rechnungen suchen, stornieren oder ausdrucken
+_Rechnungsliste_ = Rechnungen suchen, stornieren oder ausdrucken
 
-Rechnungsübersicht = alle Rechnungen einsehen
+_Rechnungsübersicht_ = alle Rechnungen einsehen
 
 # Agenda
 
