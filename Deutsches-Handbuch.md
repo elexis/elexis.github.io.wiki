@@ -18,40 +18,23 @@ Perspektive:
 Das Folgende beschreibt die Basis-Menüpunkte.
 
 
-* **Datei - Anwender abmelden**
-:Es öffnet sich das Anmeldefenster wo Benutzername und Passwort eingegeben werden kann.
-* **Datei - Mandant wechseln...**
-:Der Mandant kann im nachfolgenden Feld ausgewählt und somit geändert werden. Der Anwender bleibt derselbe, aber arbeitet für einen anderen Mandanten. Als Beispiel werden AUF dann auf den neuen Mandanten ausgestellt.
-* **Datei - Verbindung**
-:Die Verbindung zur Datenbank herstellen bzw. Ändern. Dies wird eigentlich nur beim Einrichten des Programms benötigt und kann dort nachgelesen werden.
-* **Datei - Einstellungen**
-:In den Eistellungen können dieverse Sachen eingestellt und definiert werden.
-* **Datei - Datenimport**
-:Hier können Fremddaten verschiedener Art importiert werden (Kontaktdaten, Daten anderer Praxisprogramm etc.). Die hier zur Verfügung stehenden Optionen hängen ganz von den installierten Import-Plugins ab.
-* **Datei - Referenzdaten aktualisieren**
-:Hiermit kann der Artikelstamm aktualisiert werden. (Weitere Infos dazu finden Sie unter Artikelstamm: [https://wiki.elexis.info/At.medevit.ch.artikelstamm https://wiki.elexis.info/At.medevit.ch.artikelstamm]).
-* **Datei - Beenden**
-:Damit wird das Elexis geschlossen.
-
+* **Datei - Anwender abmelden**: Es öffnet sich das Anmeldefenster wo Benutzername und Passwort eingegeben werden kann.
+* **Datei - Mandant wechseln...**: Der Mandant kann im nachfolgenden Feld ausgewählt und somit geändert werden. Der Anwender bleibt derselbe, aber arbeitet für einen anderen Mandanten. Als Beispiel werden AUF dann auf den neuen Mandanten ausgestellt.
+* **Datei - Verbindung**: Die Verbindung zur Datenbank herstellen bzw. Ändern. Dies wird eigentlich nur beim Einrichten des Programms benötigt und kann dort nachgelesen werden.
+* **Datei - Einstellungen**: In den Eistellungen können dieverse Sachen eingestellt und definiert werden.
+* **Datei - Datenimport**: Hier können Fremddaten verschiedener Art importiert werden (Kontaktdaten, Daten anderer Praxisprogramm etc.). Die hier zur Verfügung stehenden Optionen hängen ganz von den installierten Import-Plugins ab.
+* **Datei - Referenzdaten aktualisieren**: Hiermit kann der Artikelstamm aktualisiert werden. (Weitere Infos dazu finden Sie unter Artikelstamm: [https://wiki.elexis.info/At.medevit.ch.artikelstamm https://wiki.elexis.info/At.medevit.ch.artikelstamm]).
+* **Datei - Beenden**: Damit wird das Elexis geschlossen.
 * Das Menü **Bearbeiten** ist ähnlich wie bei anderen Programmen für die Bedienung der Zwischenablage vorgesehen.
-
 * Das Menü **Fenster** wird im nächsten Eintrag erklärt, unter **Funktionen Perspektive**.
-
 * **Hilfe - Medelexis Support**
 :Haben Sie ein Problem und ihr Supporter braucht Zugriff auf den Rechner, können Sie über Medelexis Support einen TeamViewer öffnen.
-* **Hilfe - Weblogin**
-:Über diesen Punkt gelangen Sie zum [https://wfe.medelexis.ch/wfe/wfe Web Frontend], wo Sie Ihre Lizenzdaten anschauen können.
-* **Hile - Lizenz anzeigen**
-:In dieser Übersicht sehen Sie alle installierten Plugins.
-* **Hilfe - Key Assistent**
-:Es öffnet sich ein kleines Fenster in dem alle Tastenkombinationen ersichtlich sind. Dieses Fenster kann auch mit Ctrl + Shift + L geöffnet werden (ab Elexisvesion 3.1).
-* **Hilfe - Quality Feedback**
-:Haben Sie einen Fehler, der in Elexis aufgetreten ist, zB. eine Fehlermeldung, können Sie mit diesem Menüpunkt bei uns ein Ticket eröffnen. Mit diesem Feedback werden auch gleich die Elexis-Logdateien mitgeschickt, in denen unsere Entwickler das Problem nachvollziehen können.
-* **Hilfe - DB Überprüfung**
-:Diesen Punkt benötigen Sie nur auf Anweisung der Medelexis.
-* **Hilfe - Über Elexis**
-:In diesem Fenster können alle Plugins nachgeschaut werden und ist vor allem für die Supporter wichtig.
-
+* **Hilfe - Weblogin**: Über diesen Punkt gelangen Sie zum [https://wfe.medelexis.ch/wfe/wfe Web Frontend], wo Sie Ihre Lizenzdaten anschauen können.
+* **Hile - Lizenz anzeigen**: In dieser Übersicht sehen Sie alle installierten Plugins.
+* **Hilfe - Key Assistent**: Es öffnet sich ein kleines Fenster in dem alle Tastenkombinationen ersichtlich sind. Dieses Fenster kann auch mit Ctrl + Shift + L geöffnet werden (ab Elexisvesion 3.1).
+* **Hilfe - Quality Feedback**: Haben Sie einen Fehler, der in Elexis aufgetreten ist, zB. eine Fehlermeldung, können Sie mit diesem Menüpunkt bei uns ein Ticket eröffnen. Mit diesem Feedback werden auch gleich die Elexis-Logdateien mitgeschickt, in denen unsere Entwickler das Problem nachvollziehen können.
+* **Hilfe - DB Überprüfung**: Diesen Punkt benötigen Sie nur auf Anweisung der Medelexis.
+* **Hilfe - Über Elexis**: In diesem Fenster können alle Plugins nachgeschaut werden und ist vor allem für die Supporter wichtig.
 * Den **Shredder** sollten Sie nicht oder mindestens mit Vorsicht benützen, dadurch wird die gesammte Datenbank anonymisiert und alle Patienten-Daten und -Namen werden überschrieben.
 
 ## Funktionen Perspektive
