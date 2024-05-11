@@ -174,28 +174,23 @@ Innerhalb der Agenda können beliebig viele Bereiche definiert werden. Obwohl di
 
 ### Einstellungen Agenda
 
-Über das Menü "Einstellungen" in der Rubrik " Agenda" werden die einzelnen Bereiche definiert. Dabei handelt es sich um die Anzahl und Bezeichnung der parallel geführten Agenden, dies können beispielsweise eigene Agenden für jeden Arzt einer Gemeinschaftspraxis oder auch für bestimmte Ressourcen sein (z.B. Arzt, EKG, Labor, Ergometrie, etc.).
+Über das Menü _Einstellungen_ in der Rubrik _Agenda_ werden die einzelnen Bereiche definiert. Dabei handelt es sich um die Anzahl und Bezeichnung der parallel geführten Agenden, dies können beispielsweise eigene Agenden für jeden Arzt einer Gemeinschaftspraxis oder auch für bestimmte Ressourcen sein (z.B. Arzt, EKG, Labor, Ergometrie, etc.).
 
 ![800px-Einstellungen_Agenda](https://github.com/elexis/elexis.github.io/assets/1553397/782e6b1b-69a4-4c4a-905c-7dd544185f44)
 
-In Elexis werden Einträge nach Termintypen unterschieden. Dies können beispielsweise „Erstkonsultation“, „Besuch“, „Ferien“, „Fortbildung“ usw. sein. Die ersten beiden Einträge „frei“ und „gesperrt“ müssen mit dieser Bedeutung in gleicher Reihenfolge angegeben werden, dürfen aber auch anders genannt werden (z.B. „leer“ und „reserviert“). Die weiteren Zeilen können beliebig mit eigenen Benennungen ergänzt werden.
-
+In Elexis werden Einträge nach Termintypen unterschieden. Dies können beispielsweise _Erstkonsultation_, _Besuch_, _Ferien_, _Fortbildung_ usw. sein. Die ersten beiden Einträge _frei_ und _gesperrt_ müssen mit dieser Bedeutung in gleicher Reihenfolge angegeben werden, dürfen aber auch anders genannt werden (z.B. _leer_ und _reserviert_). Die weiteren Zeilen können beliebig mit eigenen Benennungen ergänzt werden.
 
 Ein einzelner Termin durchläuft unter Umständen unterschiedliche Stati. Im untersten Feld können beliebig viele Terminstati definiert werden, wobei ebenfalls wichtig ist, dass die ersten beiden Einträge von ihrer Bedeutung her vorgegeben sind (jedoch auch anders benannt werden können).
 
-
-Falls Sie einen Label-Printer für den Druck von Terminkarten einsetzen, wählen Sie in der Unterrubrik "Druck" die entsprechende Systemvorlage.
+Falls Sie einen Label-Printer für den Druck von Terminkarten einsetzen, wählen Sie in der Unterrubrik _Druck_ die entsprechende Systemvorlage.
 
 ![800px-Einstellungen_Agenda](https://github.com/elexis/elexis.github.io/assets/1553397/782e6b1b-69a4-4c4a-905c-7dd544185f44)
 
-
-Über die "Tageseinteilung" wird eingestellt, welche Zeiträume für jeden Wochentag standardmässig für die einzelnen Agendabereiche **nicht** planbar sind, was nachträglich separat pro Tag wieder geändert werden kann. Diese Zeiträume werden später mit dem Termintyp „gesperrt“ bezeichnet.
+Über die _Tageseinteilung_ wird eingestellt, welche Zeiträume für jeden Wochentag standardmässig für die einzelnen Agendabereiche **nicht** planbar sind, was nachträglich separat pro Tag wieder geändert werden kann. Diese Zeiträume werden später mit dem Termintyp _gesperrt_ bezeichnet.
 
 ![Agenda_Tageseinteilung](https://github.com/elexis/elexis.github.io/assets/1553397/9aa86927-ef56-491d-ba77-52eb0883caf1)
 
-Über die "Zeitvorgaben" sehen Sie für jeden Bereich und jeden Termintyp eine Zeitangabe in Minuten. Durch Anklicken
-
- eines Feldes lassen sich die Eingaben überschreiben. Diese Zeit wird die Agenda jeweils standardmässig für die entsprechenden Termintypen vorgeben. Sie können diese dann auch manuell anpassen. Wenn Sie an einer Stelle 0 eingeben, dann wird dieser Termintyp beim entsprechenden Bereich gar nicht angeboten. Die oberste Zeile ist die Standarddauer, die immer dann angewendet wird, wenn keine spezifische Dauer gefunden werden kann.
+Über die _Zeitvorgaben_ sehen Sie für jeden Bereich und jeden Termintyp eine Zeitangabe in Minuten. Durch Anklicken eines Feldes lassen sich die Eingaben überschreiben. Diese Zeit wird die Agenda jeweils standardmässig für die entsprechenden Termintypen vorgeben. Sie können diese dann auch manuell anpassen. Wenn Sie an einer Stelle 0 eingeben, dann wird dieser Termintyp beim entsprechenden Bereich gar nicht angeboten. Die oberste Zeile ist die Standarddauer, die immer dann angewendet wird, wenn keine spezifische Dauer gefunden werden kann.
 
 ![800px-Agenda_Zeitvorgaben](https://github.com/elexis/elexis.github.io/assets/1553397/68b71849-efea-4144-8e11-8d55c6f4274f)
 
