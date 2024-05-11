@@ -235,7 +235,7 @@ Diese View ist für Ärzte gedacht. Sie ist klein und lässt sich problemlos in 
 
 ![View_Agenda](https://github.com/elexis/elexis.github.io/assets/1553397/6164f156-70ce-4f8b-a7d3-7bc14573c19b)
 
-Standardmässig wird Ihnen der aktuelle Tag der Agenda angezeigt. Über die Datums-Schaltfläche öffnet sich ein Kalender-Fenster, in welchem Sie den anzuzeigenden Tag wählen können. Mit den Schaltflächen '''"<"''' und '''">"''' wechseln Sie in der Ansicht tageweise vor, bzw. zurück.
+Standardmässig wird Ihnen der aktuelle Tag der Agenda angezeigt. Über die Datums-Schaltfläche öffnet sich ein Kalender-Fenster, in welchem Sie den anzuzeigenden Tag wählen können. Mit den Schaltflächen _<_ und _>_ wechseln Sie in der Ansicht tageweise vor, bzw. zurück.
 
 ![View_Agenda_Datum](https://github.com/elexis/elexis.github.io/assets/1553397/c1e9d55f-abb6-491b-99d2-3f25cc96bb01)
 
@@ -245,7 +245,7 @@ Standardmässig wird Ihnen der aktuelle Tag der Agenda angezeigt. Über die Datu
 
 ![Dropdown_Agenda_View](https://github.com/elexis/elexis.github.io/assets/1553397/15e0027c-a581-408b-ad30-d506f99d07c3)
 
-Über den ersten Punkt wählen Sie den anzuzeigenden Bereich (bspw. Arzt, MPA, SP1, SP2, Notfall,
+Über den ersten Punkt wählen Sie den anzuzeigenden Bereich (bspw. _Arzt_, _MPA_, _SP1_, _SP2_, _Notfall_,
 o.ä.).
 
 ![Agenda_Dropdown_Bereich](https://github.com/elexis/elexis.github.io/assets/1553397/759dc3ef-36f0-4da9-bf16-d78b26712df0)
@@ -254,9 +254,9 @@ Im zweiten Punkt definieren Sie für den gewählten Tag, die von der Vorgabe abw
 
 ![Agenda_Tagesgrenzen](https://github.com/elexis/elexis.github.io/assets/1553397/16eeca1d-0b98-4a4b-8573-693186b0c155)
 
-Durch wählen des Menüpunktes "Neues Fenster" öffnet sich die View ‚Agenda‘ ein weiteres mal.
+Durch wählen des Menüpunktes _Neues Fenster_ öffnet sich die View _Agenda_ ein weiteres mal.
 
-Um die Termine eines Bereiches in eine andere Anwendung zu übergeben oder weiter zu verarbeiten, lassen sich diese über den Punkt "Agenda exportieren" an einem frei wählbaren Ort speichern.
+Um die Termine eines Bereiches in eine andere Anwendung zu übergeben oder weiter zu verarbeiten, lassen sich diese über den Punkt _Agenda exportieren_ an einem frei wählbaren Ort speichern.
 
 ![Agenda_exportieren](https://github.com/elexis/elexis.github.io/assets/1553397/a4c192af-0998-41bb-91f7-90b2abe6762e)
 
@@ -264,10 +264,10 @@ Auch der umgekehrte Weg, den Import von Terminen, lässt sich bewerkstelligen. S
 
 ![Agenda_Termine_importieren](https://github.com/elexis/elexis.github.io/assets/1553397/5106d20d-ca30-4f36-abc2-72d81b8c8e02)
 
-Um den Tagesplan auszudrucken, steht Ihnen neben der Schnelldruck-Schaltfläche auch der Menüpunkt "Tagesliste drucken" zur Verfügung.
+Um den Tagesplan auszudrucken, steht Ihnen neben der Schnelldruck-Schaltfläche auch der Menüpunkt _Tagesliste drucken_ zur Verfügung.
 
 
-Zu guter letzt lassen sich, über den Menüpunkt "Patienten-Termine drucken" die anstehenden Termine eines einzelnen Patienten als Terminkarte oder Terminübersicht ausdrucken. Die dafür benötigte Systemvorlage heisst "Terminkarte".
+Zu guter letzt lassen sich, über den Menüpunkt _Patienten-Termine drucken_ die anstehenden Termine eines einzelnen Patienten als Terminkarte oder Terminübersicht ausdrucken. Die dafür benötigte Systemvorlage heisst _Terminkarte_.
 
 
 Mit diesem Symbol
@@ -276,8 +276,7 @@ Mit diesem Symbol
 
 ![Tagesliste_mit_Barcode](https://github.com/elexis/elexis.github.io/assets/1553397/bae4e88d-73ed-4ad5-b5d2-70b267e08495)
 
-In den Agenden können auch Serientermine erstellt werden. Mit dem Serientermin-Symbol ![Serientermine-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/0450e1bd-fdfa-4c9c-be0c-959be6db6e98)
- können die Einstellungen der Serientermine vorgenommen werden.
+In den Agenden können auch Serientermine erstellt werden. Mit dem Serientermin-Symbol ![Serientermine-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/0450e1bd-fdfa-4c9c-be0c-959be6db6e98) können die Einstellungen der Serientermine vorgenommen werden.
 
 ![Serientermine](https://github.com/elexis/elexis.github.io/assets/1553397/f1d9777f-1e13-447c-84f5-e407bf7ab9f0)
 
