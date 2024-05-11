@@ -282,7 +282,7 @@ In den Agenden können auch Serientermine erstellt werden. Mit dem Serientermin-
 
 ### View Agenda Gross
 
-Falls Sie z.B. beim Empfangsrechner eine Agenda-Ansicht bevorzugen, die mehr Informationen auf einen Blick liefert, verwenden Sie die View ‚Agenda gross‘. Diese View dient zur Terminvergabe und/oder Statusänderung.
+Falls Sie z.B. beim Empfangsrechner eine Agenda-Ansicht bevorzugen, die mehr Informationen auf einen Blick liefert, verwenden Sie die View _Agenda gross_. Diese View dient zur Terminvergabe und/oder Statusänderung.
 
 ![View_AgendaGross](https://github.com/elexis/elexis.github.io/assets/1553397/cacb2ee0-88b5-41f8-9049-24a7e1cdfadb)
 
@@ -290,7 +290,7 @@ Es sind alle Termine des angewählten Agendabereichs aufgeführt und können sch
 
 ![AgendaGross_Bereiche](https://github.com/elexis/elexis.github.io/assets/1553397/c3ab4e60-14b0-4af1-ab43-47022dec2cf6)
 
-Zusätzlich ist ein Kalender aufgeführt, über den das Datum schnell gewechselt werden kann. Das Menü bietet Ihnen die gleichen Funktionen wie in der View ‚Agenda‘. 
+Zusätzlich ist ein Kalender aufgeführt, über den das Datum schnell gewechselt werden kann. Das Menü bietet Ihnen die gleichen Funktionen wie in der View _Agenda_. 
 
 Beachten Sie, wenn Sie beide Views gleichzeitig geöffnet haben, so verhält sich die Anzeige datumsmässig **nicht** parallel.
 
@@ -305,7 +305,7 @@ Treffen Sie im zugehörigen Fenster Ihre Wahl der anzuzeigenden Bereiche.
 
 ![Parallelanzeige_Bereiche](https://github.com/elexis/elexis.github.io/assets/1553397/98197ae8-c527-4e20-9a4d-d6e9b4083dcb)
 
-Die Wahl des anzuzeigenden Tages erfolgt analog der Möglichkeit in der View ‚Agenda‘ über die einzelnen Schaltflächen rechts oben im Fenster.
+Die Wahl des anzuzeigenden Tages erfolgt analog der Möglichkeit in der View _Agenda_ über die einzelnen Schaltflächen rechts oben im Fenster.
 
 ![View_Agenda_Datum](https://github.com/elexis/elexis.github.io/assets/1553397/38df9fe2-7e22-4f40-883e-0884c349ee11)
 
@@ -313,7 +313,7 @@ Zudem können Sie das Raster der Anzeige nach Ihren Bedürfnissen einstellen. Kl
 
 ![Parallelanzeige_Zoom](https://github.com/elexis/elexis.github.io/assets/1553397/56bd0874-f34b-4d6e-a9a7-c2d1d1ff5b88)
 
-Das Menü bietet Ihnen die gleichen Funktionen wie in der View ‚Agenda‘. 
+Das Menü bietet Ihnen die gleichen Funktionen wie in der View _Agenda_. 
 
 Beachten Sie, wenn Sie beide Views gleichzeitig geöffnet haben, so verhält sich die Anzeige datumsmässig **nicht** parallel.
 
