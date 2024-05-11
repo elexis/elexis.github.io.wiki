@@ -22,7 +22,7 @@ Das Folgende beschreibt die Basis-Menüpunkte.
 * **Datei - Verbindung**: Die Verbindung zur Datenbank herstellen bzw. Ändern. Dies wird eigentlich nur beim Einrichten des Programms benötigt und kann dort nachgelesen werden.
 * **Datei - Einstellungen**: In den Eistellungen können dieverse Sachen eingestellt und definiert werden.
 * **Datei - Datenimport**: Hier können Fremddaten verschiedener Art importiert werden (Kontaktdaten, Daten anderer Praxisprogramm etc.). Die hier zur Verfügung stehenden Optionen hängen ganz von den installierten Import-Plugins ab.
-* **Datei - Referenzdaten aktualisieren**: Hiermit kann der Artikelstamm aktualisiert werden. (Weitere Infos dazu finden Sie unter Artikelstamm: [https://wiki.elexis.info/At.medevit.ch.artikelstamm https://wiki.elexis.info/At.medevit.ch.artikelstamm]).
+* **Datei - Referenzdaten aktualisieren**: Hiermit kann der [Artikelstamm](https://github.com/elexis/elexis-3-base/tree/master/bundles/at.medevit.ch.artikelstamm) aktualisiert werden. 
 * **Datei - Beenden**: Damit wird das Elexis geschlossen.
 * Das Menü **Bearbeiten** ist ähnlich wie bei anderen Programmen für die Bedienung der Zwischenablage vorgesehen.
 * Das Menü **Fenster** wird im nächsten Eintrag erklärt, unter **Funktionen Perspektive**.
