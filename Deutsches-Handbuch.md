@@ -17,7 +17,6 @@ Perspektive:
 
 Das Folgende beschreibt die Basis-Menüpunkte.
 
-
 * **Datei - Anwender abmelden**: Es öffnet sich das Anmeldefenster wo Benutzername und Passwort eingegeben werden kann.
 * **Datei - Mandant wechseln...**: Der Mandant kann im nachfolgenden Feld ausgewählt und somit geändert werden. Der Anwender bleibt derselbe, aber arbeitet für einen anderen Mandanten. Als Beispiel werden AUF dann auf den neuen Mandanten ausgestellt.
 * **Datei - Verbindung**: Die Verbindung zur Datenbank herstellen bzw. Ändern. Dies wird eigentlich nur beim Einrichten des Programms benötigt und kann dort nachgelesen werden.
@@ -46,11 +45,11 @@ sind unterhalb der Menüleiste ersichtlich.
 
 (3) Neben den Perspektiven-Icons wird der aktuell angewählte Mandant an
 
-gezeigt. Rezepte, AUF, ect. werden über diesen Arzt ausgestellt.
+gezeigt. _Rezepte_, _AUF_, ect. werden über diesen Arzt ausgestellt.
 
 ![Menüleiste](https://github.com/elexis/elexis.github.io/assets/1553397/703e5017-a4b6-4ccf-b0a5-da10779c5c5e)
 
-Über den Menüpunkt Fenster können die Perspektiven geladen und gespeichert werden.
+Über den Menüpunkt _Fenster_ können die Perspektiven geladen und gespeichert werden.
 
 ![Fenster](https://github.com/elexis/elexis.github.io/assets/1553397/023b4a71-88f4-4c0e-b4a5-8a92a2f58695)
 
@@ -58,20 +57,13 @@ gezeigt. Rezepte, AUF, ect. werden über diesen Arzt ausgestellt.
 
 Im Folgenden sind die einzelnen Funktionen kurz erklärt:
 
-* **Perspektive fixieren**
-:Verhindert, dass in der aktuellen Perspektive vordefinierte Views geschlossen werden können.
-* **Speichere Perspektive**
-:Speichert die aktuelle Ansicht in den Standard (Achtung überschreibt bisherige Konfiguration).
-* **Save Perspective As…**
-:Speichern als: Hier können Sie Ihrer Perspektive beim Speichern einen eigenen Namen geben, damit keine anderen Perspektiven überschrieben werden.
-* **Reset Perspective**
-:Setzt die Perspective auf die zuletzt gespeicherte Einstellung zurück. Falls Sie sich auf Ihrer Perspektive also einmal nicht mehr zurechtfinden sollten, weil zu viele Fenster geöffnet sind, stellt diese Funktion die zuletzt gespeicherte Version Ihrer Perspektive wieder her.
-* **Speichern als Start-Perspektive**
-:Speichert die aktuelle Perspektive unter dem momentan angemeldeten Benutzer als Startperspektive ab. D.h. beim Neustart von Elexis wird mit dem entsprechenden Benutzer die eigene Perspektive geladen.
-* **Patientenübersicht**
-:Ruft die entsprechende Perspektive auf (diese Auswahl ändert, je nach Perspektive, die Sie gerade angewählt haben).
-* **Other…**
-:Mit dieser Option erhalten Sie ein Fenster, in dem alle zur Verfügung stehenden Perspektiven aufgelistet sind (Bild).
+* **Perspektive fixieren**: Verhindert, dass in der aktuellen Perspektive vordefinierte Views geschlossen werden können.
+* **Speichere Perspektive**: Speichert die aktuelle Ansicht in den Standard (Achtung überschreibt bisherige Konfiguration).
+* **Save Perspective As…**: Speichern als: Hier können Sie Ihrer Perspektive beim Speichern einen eigenen Namen geben, damit keine anderen Perspektiven überschrieben werden.
+* **Reset Perspective**: Setzt die Perspective auf die zuletzt gespeicherte Einstellung zurück. Falls Sie sich auf Ihrer Perspektive also einmal nicht mehr zurechtfinden sollten, weil zu viele Fenster geöffnet sind, stellt diese Funktion die zuletzt gespeicherte Version Ihrer Perspektive wieder her.
+* **Speichern als Start-Perspektive**: Speichert die aktuelle Perspektive unter dem momentan angemeldeten Benutzer als Startperspektive ab. D.h. beim Neustart von Elexis wird mit dem entsprechenden Benutzer die eigene Perspektive geladen.
+* **Patientenübersicht**: Ruft die entsprechende Perspektive auf (diese Auswahl ändert, je nach Perspektive, die Sie gerade angewählt haben).
+* **Other…**: Mit dieser Option erhalten Sie ein Fenster, in dem alle zur Verfügung stehenden Perspektiven aufgelistet sind (Bild).
 
 ![Other_Perspektiven](https://github.com/elexis/elexis.github.io/assets/1553397/04a0d6e5-41ec-4cfd-9597-5e0cc5b47563)
 
