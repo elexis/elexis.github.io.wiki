@@ -69,7 +69,7 @@ In den Einstellungen unter _Anwender_ können Sie die Perspektive unter einem be
 
 ## Funktionen Views
 
-Als Views werden die einzelnen Fenster bezeichnet. Diese können auf dem ganzen Bildschirm
+Als _Views_ werden die einzelnen Fenster bezeichnet. Diese können auf dem ganzen Bildschirm
 (also der Perspektive) dorthin verschoben werden, wo Sie die View gerne hätten. Wählen Sie dazu
 die View an und halten Sie die linke Maustaste gedrückt und verschieben Sie die View an die
 gewünschte Stelle. Elexis zeigt jeweils mit einem grauen Rahmen an, wo die View beim Loslassen
@@ -83,9 +83,9 @@ Die Views können auch in der Breite und Höhe verändert werden, indem Sie an d
 
 Mit einem Doppelklick auf den Reiter einer View bzw. eines Fensters können sie dieses vergrössern. Erneuter Doppelklick führt wieder zur Ausgangslage.
 
-Über das "X" auf jeder einzelnen View ist es möglich diese zu schliessen. 
+Über das _X_ auf jeder einzelnen View ist es möglich diese zu schliessen. 
 
-Geöffnet werden Sie entweder über das Menü ''Fenster => Ansicht => Other'', über das "View öffnen Icon" ![View-öffnen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/afb388c5-43ae-49f1-95fe-f983987e7dd4) oder ab der Version 3.1
+Geöffnet werden Sie entweder über das Menü ''Fenster => Ansicht => Other'', über das _View öffnen Icon_ ![View-öffnen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/afb388c5-43ae-49f1-95fe-f983987e7dd4) oder ab der Version 3.1
  mit der Tastenkombination _Ctrl + N_.
 
 ![Show_View](https://github.com/elexis/elexis.github.io/assets/1553397/b76dc166-a93a-4b8c-98ce-9c29249d7610)
@@ -93,8 +93,7 @@ Geöffnet werden Sie entweder über das Menü ''Fenster => Ansicht => Other'', �
 In dem Fenster kann über Eintippen der View-Bezeichnung (1) nach dieser gesucht werden oder es
 kann durch den Baum gescrollt werden (2).
 
-
-Falls Sie sich verklickt haben und nicht mehr wissen, wie sie zurückkommen, verwenden Sie bitte das ‚Home‘-Icon ![Home-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/caa98946-4700-43e9-aaaa-a0a9e2418328) und/oder den Reset-Knopf ![Reset-Knopf](https://github.com/elexis/elexis.github.io/assets/1553397/b54239ec-2dcc-497b-babd-d3aed6d7c1a3) oben links.
+Falls Sie sich verklickt haben und nicht mehr wissen, wie sie zurückkommen, verwenden Sie bitte das _Home_-Icon ![Home-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/caa98946-4700-43e9-aaaa-a0a9e2418328) und/oder den Reset-Knopf ![Reset-Knopf](https://github.com/elexis/elexis.github.io/assets/1553397/b54239ec-2dcc-497b-babd-d3aed6d7c1a3) oben links.
 
 ## Übersicht Views
 
