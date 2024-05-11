@@ -196,20 +196,20 @@ Falls Sie einen Label-Printer für den Druck von Terminkarten einsetzen, wählen
 
 ### Einstellungen Anwender
 
-Die Darstellung der Agenda, insbesondere die Farben- und Icon-Wahl ist anwenderspezifisch und lässt sich für jeden Anwender unterschiedlich definieren. In der Rubrik „Agenda“ wählen Sie unter "Agenda-Ansicht" ob in der ersten Zeile eines Termineintrages in der kompakten Agenda der Grund angezeigt werden soll. Und ob die Spaltenbreite in der AgendaGross gespeichert werden sollen.
+Die Darstellung der Agenda, insbesondere die Farben- und Icon-Wahl ist anwenderspezifisch und lässt sich für jeden Anwender unterschiedlich definieren. In der Rubrik _Agenda_ wählen Sie unter _Agenda-Ansicht_ ob in der ersten Zeile eines Termineintrages in der kompakten Agenda der Grund angezeigt werden soll. Und ob die Spaltenbreite in der AgendaGross gespeichert werden sollen.
 
 ![800px-Agenda-Ansicht](https://github.com/elexis/elexis.github.io/assets/1553397/4d8bee9d-8ea7-4711-bef3-fb54fdb71f3e)
 
-Die Farbeinstellungen für die Agenda werden im Bereich "Agenda-Farben" vorgenommen.
+Die Farbeinstellungen für die Agenda werden im Bereich _Agenda-Farben_ vorgenommen.
 
 ![1_Agendafarben](https://github.com/elexis/elexis.github.io/assets/1553397/5e3a8a7f-753c-4bc0-a246-8added869adf)
 
-Durch einen Doppelklick auf einen Termintypen oder einen Terminstatus, öffnet sich das Fenster mit der Farbpalette. Sie können eine bereits vorhandene Grundfarbe wählen oder auch eigene Farben definieren. Legen Sie für den Termintyp „gesperrt“ eine dunkle Farbe fest, somit wird die
+Durch einen Doppelklick auf einen Termintypen oder einen Terminstatus, öffnet sich das Fenster mit der Farbpalette. Sie können eine bereits vorhandene Grundfarbe wählen oder auch eigene Farben definieren. Legen Sie für den Termintyp _gesperrt_ eine dunkle Farbe fest, somit wird die
 Schrift in der jeweiligen Agenda-Ansicht umgekehrt angezeigt.
 
 ![Agenda-Farbpalette](https://github.com/elexis/elexis.github.io/assets/1553397/4df74777-3186-4a60-89df-db44eed4b321)
 
-In den Einstellungen "Agenda-Icons" können für die View Agenda, Icons zu den betreffenden Termingründen hinzugefügt werden, die dann in der View angezeigt werden.
+In den Einstellungen _Agenda-Icons_ können für die View Agenda, Icons zu den betreffenden Termingründen hinzugefügt werden, die dann in der View angezeigt werden.
 
 ![Agenda-Icons](https://github.com/elexis/elexis.github.io/assets/1553397/fa6c8430-fe88-492d-a160-52b7b6f79fb8)
 
