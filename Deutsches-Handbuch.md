@@ -67,7 +67,7 @@ Im Folgenden sind die einzelnen Funktionen kurz erklärt:
 
 ![Other_Perspektiven](https://github.com/elexis/elexis.github.io/assets/1553397/04a0d6e5-41ec-4cfd-9597-5e0cc5b47563)
 
-In den Einstellungen unter ''Anwender'' können Sie die Perspektive unter einem bestimmten Namen speichern, dann können Sie sie auch von einer anderen Arbeitsstation aus, unter diesem Name einlesen.
+In den Einstellungen unter _Anwender_ können Sie die Perspektive unter einem bestimmten Namen speichern, dann können Sie sie auch von einer anderen Arbeitsstation aus, unter diesem Name einlesen.
 
 ## Funktionen Views
 
