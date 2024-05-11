@@ -85,7 +85,7 @@ Mit einem Doppelklick auf den Reiter einer View bzw. eines Fensters können sie 
 
 Über das _X_ auf jeder einzelnen View ist es möglich diese zu schliessen. 
 
-Geöffnet werden Sie entweder über das Menü ''Fenster => Ansicht => Other'', über das _View öffnen Icon_ ![View-öffnen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/afb388c5-43ae-49f1-95fe-f983987e7dd4) oder ab der Version 3.1
+Geöffnet werden Sie entweder über das Menü _Fenster => Ansicht => Other_, über das _View öffnen Icon_ ![View-öffnen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/afb388c5-43ae-49f1-95fe-f983987e7dd4) oder ab der Version 3.1
  mit der Tastenkombination _Ctrl + N_.
 
 ![Show_View](https://github.com/elexis/elexis.github.io/assets/1553397/b76dc166-a93a-4b8c-98ce-9c29249d7610)
