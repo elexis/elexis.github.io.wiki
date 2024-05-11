@@ -18,7 +18,7 @@ Perspektive:
 Das Folgende beschreibt die Basis-Menüpunkte.
 
 * **Datei - Anwender abmelden**: Es öffnet sich das Anmeldefenster wo Benutzername und Passwort eingegeben werden kann.
-* **Datei - Mandant wechseln...**: Der Mandant kann im nachfolgenden Feld ausgewählt und somit geändert werden. Der Anwender bleibt derselbe, aber arbeitet für einen anderen Mandanten. Als Beispiel werden AUF dann auf den neuen Mandanten ausgestellt.
+* **Datei - Mandant wechseln...**: Der Mandant kann im nachfolgenden Feld ausgewählt und somit geändert werden. Der Anwender bleibt derselbe, aber arbeitet für einen anderen Mandanten. Als Beispiel werden _AUF_ dann auf den neuen Mandanten ausgestellt.
 * **Datei - Verbindung**: Die Verbindung zur Datenbank herstellen bzw. Ändern. Dies wird eigentlich nur beim Einrichten des Programms benötigt und kann dort nachgelesen werden.
 * **Datei - Einstellungen**: In den Eistellungen können dieverse Sachen eingestellt und definiert werden.
 * **Datei - Datenimport**: Hier können Fremddaten verschiedener Art importiert werden (Kontaktdaten, Daten anderer Praxisprogramm etc.). Die hier zur Verfügung stehenden Optionen hängen ganz von den installierten Import-Plugins ab.
