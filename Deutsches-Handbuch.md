@@ -26,9 +26,7 @@ Das Folgende beschreibt die Basis-Menüpunkte.
 * **Datei - Beenden**: Damit wird das Elexis geschlossen.
 * Das Menü **Bearbeiten** ist ähnlich wie bei anderen Programmen für die Bedienung der Zwischenablage vorgesehen.
 * Das Menü **Fenster** wird im nächsten Eintrag erklärt, unter **Funktionen Perspektive**.
-* **Hilfe - Medelexis Support**
-:Haben Sie ein Problem und ihr Supporter braucht Zugriff auf den Rechner, können Sie über Medelexis Support einen TeamViewer öffnen.
-* **Hilfe - Weblogin**: Über diesen Punkt gelangen Sie zum [https://wfe.medelexis.ch/wfe/wfe Web Frontend], wo Sie Ihre Lizenzdaten anschauen können.
+* **Hilfe - Medelexis Support**: Haben Sie ein Problem und ihr Supporter braucht Zugriff auf den Rechner, können Sie über Medelexis Support einen TeamViewer öffnen.
 * **Hile - Lizenz anzeigen**: In dieser Übersicht sehen Sie alle installierten Plugins.
 * **Hilfe - Key Assistent**: Es öffnet sich ein kleines Fenster in dem alle Tastenkombinationen ersichtlich sind. Dieses Fenster kann auch mit Ctrl + Shift + L geöffnet werden (ab Elexisvesion 3.1).
 * **Hilfe - Quality Feedback**: Haben Sie einen Fehler, der in Elexis aufgetreten ist, zB. eine Fehlermeldung, können Sie mit diesem Menüpunkt bei uns ein Ticket eröffnen. Mit diesem Feedback werden auch gleich die Elexis-Logdateien mitgeschickt, in denen unsere Entwickler das Problem nachvollziehen können.
