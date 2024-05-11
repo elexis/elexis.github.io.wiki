@@ -217,17 +217,17 @@ In den Einstellungen _Agenda-Icons_ können für die View Agenda, Icons zu den b
 
 Elexis besitzt 5 Views, welche mit der Agenda zusammenhängen. Wie bereits beschrieben,können Sie sich die einzelnen Views anzeigen.
 
-Agenda – meist für Ärzte (nur ein Bereich wird angezeigt)
+_Agenda_ – meist für Ärzte (nur ein Bereich wird angezeigt)
 
-Agenda gross – tabellarische Übersicht über einen Bereich
+_Agenda gross_ – tabellarische Übersicht über einen Bereich
 
-Parallelanzeige – grafische Übersicht aller Bereiche an einem Tag
+_Parallelanzeige_ – grafische Übersicht aller Bereiche an einem Tag
 
-Wochenanzeige – grafische Übersicht eines Bereiches über eine Woche
+_Wochenanzeige_ – grafische Übersicht eines Bereiches über eine Woche
 
-Termine – zukünftige und vergangene Termine des aktuell gewählten Patienten 
+_Termine_ – zukünftige und vergangene Termine des aktuell gewählten Patienten 
 
-WICHTIG: In Elexis ist immer ein Patient angewählt. Alle Views aktualisieren sich auf diesen Patienten. Bei der Terminvergabe bedeutet das, dass Sie den Termin im Regelfall für den aktuell gewählten Patienten vergeben. 
+**WICHTIG:** In Elexis ist immer ein Patient angewählt. Alle Views aktualisieren sich auf diesen Patienten. Bei der Terminvergabe bedeutet das, dass Sie den Termin im Regelfall für den aktuell gewählten Patienten vergeben. 
 
 ### View Agenda
 
