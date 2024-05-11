@@ -328,7 +328,7 @@ Die Wahl der anzuzeigenden Wochentage erfolgt über die Schaltfläche
 
 ![Wochenanzeige_Tage](https://github.com/elexis/elexis.github.io/assets/1553397/5061a8b0-47ec-4b28-9b13-e3716c37a68e)
 
-### View Termine
+### View _Termine_
 
 Diese View zeigt einen kurzen Überblick über die bereits eingetragenen und noch ausstehenden Termine eines Patienten. Hieraus ist schnell ersichtlich, wann der Patient den nächsten Termin hat.
 
@@ -361,7 +361,7 @@ Die Dauer des Termines wird primär aus den Einstellungen zum entsprechenden Ter
 ![Terminzeitraster_15min](https://github.com/elexis/elexis.github.io/assets/1553397/20d349bf-0a10-4e94-9c3c-4d3771868ba1)
 
 Tipp:
-Durch Klicken auf das "Lineal" lässt sich der Zeitraster für die Definition des Startzeitpunktes verändern.
+Durch Klicken auf das _Lineal_ lässt sich der Zeitraster für die Definition des Startzeitpunktes verändern.
 
 30min: ![Terminzeitraster_30min](https://github.com/elexis/elexis.github.io/assets/1553397/0bbdae6b-7d8c-4589-b426-90210952ed2f)
 
@@ -379,9 +379,9 @@ Durch Klicken auf das "Lineal" lässt sich der Zeitraster für die Definition de
 
 Aufgrund der Einstellungen zu Termintyp und-status wird der festgelegte Termin auch entsprechend farblich markiert. Bei Bedarf kann der Termin auch einem anderen Bereich zugeordnet werden.
 
-Über die Schaltfläche "Einsetzten" wird der Termin in der Agenda eingetragen und Sie können bei Bedarf weitere Termine erfassen. 
+Über die Schaltfläche _Einsetzten_ wird der Termin in der Agenda eingetragen und Sie können bei Bedarf weitere Termine erfassen. 
 
-5. Mit einem Klick auf "ok" wird der Termin gespeichert und zusätzlich schliessen Sie das Fenster und kehren zur vorher gewählten View zurück.
+5. Mit einem Klick auf _ok_ wird der Termin gespeichert und zusätzlich schliessen Sie das Fenster und kehren zur vorher gewählten View zurück.
 
 ### Termin ändern/löschen
 
@@ -391,23 +391,23 @@ Um einen Termin zu ändern oder zu löschen, verwenden Sie das Kontextmenü. Kli
 
 Sie können per Mausklick den Status, eine Verkürzung oder Verlängerung beeinflussen. Ebenfalls lässt sich ein Termin mit einem Klick löschen.
 
-Über den Menüpunkt "Termin Ändern" öffnet sich wiederum das Fenster mit den detaillierten Angaben zum gewählten Termin. Hier können Sie alle gewünschten Änderungen ebenfalls vornehmen und mit der Schaltfläche "ok" übernehmen.
+Über den Menüpunkt _Termin Ändern_ öffnet sich wiederum das Fenster mit den detaillierten Angaben zum gewählten Termin. Hier können Sie alle gewünschten Änderungen ebenfalls vornehmen und mit der Schaltfläche _ok_ übernehmen.
 
 # Abo Management
 
 In der Abo Mangagement Perspektive gibt es voreingestellt 3 Views.
 
-Account = Lizenzangaben
+_Account_ = Lizenzangaben
 
-Rechnugen = Übersicht der Abonnementsrechnungen
+_Rechnugen_ = Übersicht der Abonnementsrechnungen
 
 Service Abo = Pluginliste
 ![Abomanagement_Perspektive](https://github.com/elexis/elexis.github.io/assets/1553397/eb04787f-bb72-42de-9b1a-aceed469a350)
 
-## View Account
+## View _Account_
 In der View "Account" finden Sie die Angaben zu Ihrer Lizenz und die Unternehmensdaten.
 
-## View Rechnungen
+## View _Rechnungen_
 
 Die Abonnementsrechnungen werden elektronisch übermittelt. 
 
@@ -428,8 +428,6 @@ In der Beschreibung sehen Sie das Plugin, welches verrechnet wurde inkl. der Ang
 | 5. Arzt  | 50%      | 280%  |
 | ab 5. Arzt  | 50%      | 330%  |
 
-Sollte die Anzahl der Ärzte nicht stimmen, bitten wir Sie dies im [https://wfe.medelexis.ch/wfe/wfe Webfrontend] zu ändern und uns kurz zu benachrichtigen.
-
 ### Überweisungsinformationen
 
 Die Überweisungsinformationen finden Sie am Ender der Rechnung.
@@ -438,9 +436,7 @@ Die Überweisungsinformationen finden Sie am Ender der Rechnung.
 
 In der Service Abo View finden Sie alle erhältlichen Plugins. Die Plugins sind nach Thema in verschiedenen Ordnern gruppiert.
 
-
 In der ersten Spalte finden Sie immer den Namen des Plugins. Darauf folgen die Spalten Preis und Lizenz. In der Lizenz-Spalte ist ersichtlich ob das Plugin fix abonniert (grün), noch in der Testphase (gelb + Test bis 02.01.17) oder gekündigt ist (Gekündigt per 01.01.17).
-
 
 Im unteren Teil des Service Abos finden Sie die Service Infos, dort werden die Plugins kurz beschrieben.
 
