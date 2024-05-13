@@ -335,8 +335,7 @@ Diese View zeigt einen kurzen Überblick über die bereits eingetragenen und noc
 ![View_Termine](https://github.com/elexis/elexis.github.io/assets/1553397/64f51118-1a77-4bca-bd2a-eb1f6c7c5836)
 
 In der Termin View können auch Serientermine erstellt werden 
-![Serientermine-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/9e6a54bd-4f2d-44a0-8b8d-1f7b38a17e24)
-. 
+![Serientermine-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/9e6a54bd-4f2d-44a0-8b8d-1f7b38a17e24). 
 
 Mit den Sortierungs-Butoon ![Termin-Sortierungs-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/82b01eb3-e5f6-4d5e-874c-d111665b4f24) kann die Terminliste auf- oder absteigend sortiert werden.
 
@@ -344,7 +343,7 @@ Mit den Sortierungs-Butoon ![Termin-Sortierungs-Icon](https://github.com/elexis/
 
 ### Termin vergeben
 
-Um einen Termin einzutragen klicken Sie mit Rechts-/ oder Doppelklick auf einen freien Zeitraum und wählen Sie "Neuer Termin".
+Um einen Termin einzutragen klicken Sie mit Rechts-/ oder Doppelklick auf einen freien Zeitraum und wählen Sie _Neuer Termin_.
 
 ![Termin_vergeben](https://github.com/elexis/elexis.github.io/assets/1553397/488d6427-a379-4061-bd73-345ae13d88ec)
 
@@ -405,7 +404,7 @@ Service Abo = Pluginliste
 ![Abomanagement_Perspektive](https://github.com/elexis/elexis.github.io/assets/1553397/eb04787f-bb72-42de-9b1a-aceed469a350)
 
 ## View _Account_
-In der View "Account" finden Sie die Angaben zu Ihrer Lizenz und die Unternehmensdaten.
+In der View _Account_ finden Sie die Angaben zu Ihrer Lizenz und die Unternehmensdaten.
 
 ## View _Rechnungen_
 
@@ -447,12 +446,12 @@ Im unteren Teil des Service Abos finden Sie die Service Infos, dort werden die P
 Um ein neues Plugin hinzuzufügen gehen Sie in das Service Abo und suchen das entsprechende Plugin, über das Suchfenster im oberen Teil der View oder über das Durchschauen der einzelnen Kategorien.
 
 
-Haben Sie das entsprechende Plugin gefunden, setzten Sie in das Kästchen vor dem Pluginnamen ein Häckchen. Unten Rechts klicken Sie auf "Änderungen übernehmen". Das Plugin wird dann bei einem Neustart installiert.
+Haben Sie das entsprechende Plugin gefunden, setzten Sie in das Kästchen vor dem Pluginnamen ein Häckchen. Unten Rechts klicken Sie auf _Änderungen übernehmen_. Das Plugin wird dann bei einem Neustart installiert.
 
 
 Mit der Neuinstallation eines Plugins, haben Sie 30 Tage eine gratis Testphase. Während dieser Zeit können Sie das Plugin ausprobieren und testen. Wenn Sie das Plugin innerhalb dieser Zeit nicht mehr wollen, können Sie es deinstallieren ohne Kosten.
 
-Wird das Plugin innerhalb der Testphase nicht gekündigt, wird es am Ende der Testphase automatisch auf "abboniert" umgestellt und ist ab diesem Zeitpunkt kostenpflichtig.
+Wird das Plugin innerhalb der Testphase nicht gekündigt, wird es am Ende der Testphase automatisch auf _abboniert_ umgestellt und ist ab diesem Zeitpunkt kostenpflichtig.
 
 ### Plugin deinstallieren/künden
 
@@ -465,7 +464,6 @@ Ein Plugin, das Sie bereits einmal gekündigt haben, können Sie selber nicht wi
 * Mit dem blauen Pfeil sucht das Elexis nach Aktualisierungen. 
 
 * Die Kugel bezieht die aktuelle Lizenzdatei neu vom Server, Usernamen und Passwort werden dabei abgefragt.
-
 
 # Abrechnung
 
@@ -489,11 +487,9 @@ Die Behandlungen können von der linken Seite hinüber gezogen werden mit Drag&D
 * Ziehen Sie die Fälle in die Liste, werden alle Konsultationen des gewählten Falles zur Abrechung markiert.
 * Wenn nur einzelne Konsultationen herübergezogen werden, werden auch nur diese Konsultationen vorgemerkt.
 
-
 Sie können nachträglich weitere Elemente zufügen, oder Sie können mit Rechtsklick auf ein Element, dieses entfernen oder Sie können die ganze Auswahl wieder löschen. Zu diesem Zeitpunkt sind noch keinerlei Änderungen der Daten erfolgt.
 
-
-Wenn Sie die Auswahl fertig erstellt haben, können Sie auf "Rechnungen erstellen" klicken (1), dann werden Rechnungen für alle in der Auswahl befindlichen Elemente erstellt. Dabei werden immer alle Konsultationen, die zu einem Fall gehören, zusammengefasst. Wenn von einem Patienten also mehrere Fälle in der Auswahl sind, werden auch mehrere Rechnungen erstellt. 
+Wenn Sie die Auswahl fertig erstellt haben, können Sie auf _Rechnungen erstellen_ klicken (1), dann werden Rechnungen für alle in der Auswahl befindlichen Elemente erstellt. Dabei werden immer alle Konsultationen, die zu einem Fall gehören, zusammengefasst. Wenn von einem Patienten also mehrere Fälle in der Auswahl sind, werden auch mehrere Rechnungen erstellt. 
 
 ![Rechnung_erstellen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/1bb66ea4-7550-4438-a013-57d0966b4234)
 
@@ -507,38 +503,38 @@ In nachfolgendem Einstellungsfenster, können verschiedene Kriterie ausgewählt 
 
 ![Rechnung_erstellen_Automatik](https://github.com/elexis/elexis.github.io/assets/1553397/af387abd-4a66-4bf0-b629-a43375fbdf9c)
 
-* **Fälle vorschlagen, die zum Abrechnen vorgemerk sind:**
-: Wenn Sie diese Checkbox anklicken werden die Konsultationen jener Fälle ausgewählt, bei denen Sie ein Abrechnungsdatum im Fall-Detail spezifiziert hatten.
+* **Fälle vorschlagen, die zum Abrechnen vorgemerk sind:** 
+Wenn Sie diese Checkbox anklicken werden die Konsultationen jener Fälle ausgewählt, bei denen Sie ein Abrechnungsdatum im Fall-Detail spezifiziert hatten.
 * **Behandlungsserien vorschlagen, welche angefangen haben vor...:**
-: Damit werden sämtliche unverrechneten Konsultationen eines Falls (bis heute) ausgewählt, sofern mindestens eine der Konsultationen vor dem Stichtag stattgefunden hat.
+Damit werden sämtliche unverrechneten Konsultationen eines Falls (bis heute) ausgewählt, sofern mindestens eine der Konsultationen vor dem Stichtag stattgefunden hat.
 * **Behandlungsserien vorschlagen, die geendet haben vor...:**
-: Sämtliche unverrechneten Konsultationen eines Falles werden ausgewählt, sofern die letzte Konsultation vor dem Stichtag stattgefunden hat.
+Sämtliche unverrechneten Konsultationen eines Falles werden ausgewählt, sofern die letzte Konsultation vor dem Stichtag stattgefunden hat.
 * **Behandlungsserien vorschlagen, deren Betrag höher ist als...:**
-: Konsultationen eines Falles,  deren Gesamtbetrag höher als der genannte Grenzwert ist, werden ausgewählt.
+Konsultationen eines Falles,  deren Gesamtbetrag höher als der genannte Grenzwert ist, werden ausgewählt.
 * **Behandlungsserien des vergangenen Quartals vorschlagen:**
-: Hierbei wird das letzte Kalenderquartal abgerechnet. Es gelten also die Stichtage 31.3., 30.6, 30.9. und 31.12.
+Hierbei wird das letzte Kalenderquartal abgerechnet. Es gelten also die Stichtage 31.3., 30.6, 30.9. und 31.12.
 * **Konsultationen vorschlagen, von...:**
-: Konsultationen in diesem Zeitraum werden vorgeschlagen.
+Konsultationen in diesem Zeitraum werden vorgeschlagen.
 * **Behandlungsserien vorschlagen, vom Abrechnungssystem...:**
-: Alle Konsultationen des gewählten Abrechnungssystems werden angezeigt.
+Alle Konsultationen des gewählten Abrechnungssystems werden angezeigt.
 
 Alle diese Punkte werden kombiniert. Das heisst es müssen alle gewählten Kriterien zu treffen.
 
 Je nach Auswahl erscheinen die gewünschten Patienten.
 
-Mit den beiden "Pfeilen" wird die Liste aktualisiert.
+Mit den beiden Pfeilen wird die Liste aktualisiert.
 
 ![Aktualisierungs_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/728683e1-6d7a-4f2e-8d93-07be9c7ec8bf)
 
-Mit dem "Drucker-Symbol" kann eine Liste mit den Patienten im Rechnungs-Vorschlag gedruckt werden.
+Mit dem Drucker-Symbol kann eine Liste mit den Patienten im Rechnungs-Vorschlag gedruckt werden.
 
 ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/e6fe02c2-b3eb-4f48-99f5-382d8c415a62)
 
-Mit dem "grünen Minus" kann die gesamte Liste gelöscht werden.
+Mit dem grünen Minus kann die gesamte Liste gelöscht werden.
 
 ![Rechnungs_Vorschlag_Liste_löschen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/7f2bfe31-51be-4c34-9365-2cd931216e99)
 
-Mit dem "Rechnung erstellen Icon" (1) werden die Rechnungen auf Fehler geprüft und bei Korrektheit in die Rechnungsliste verschoben. 
+Mit dem Rechnung erstellen Icon (1) werden die Rechnungen auf Fehler geprüft und bei Korrektheit in die Rechnungsliste verschoben. 
 
 ![Rechnung_erstellen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/ab666679-c10a-4edf-b07f-aad3a704f28e)
 
@@ -587,7 +583,7 @@ In der Rechnungsliste kann der Status (1) ausgewählt werden.
 * **zu drucken**
 : Diese Einstellung findet alle Rechnungen, die offen, aber noch nicht gedruckt sind (also auch ungedruckte Mahnungen etc.)
 * **ausstehend**
-: Zusammenfassung aller "offen und gedruckt", "ZE gedruckt", "2.Mahnung gedruckt", "3. Mahnung gedruckt", "Teilweise bezahlt" und "In Betreibung". Also alle Rechnungen, von denen noch Zahlungen erwartet werden.
+: Zusammenfassung aller _offen und gedruckt_, _ZE gedruckt_, _2.Mahnung gedruckt_, _3. Mahnung gedruckt_, _Teilweise bezahlt_ und _In Betreibung_. Also alle Rechnungen, von denen noch Zahlungen erwartet werden.
 * **Mahnstopp**
 : Genau das.
 * **abgeschrieben**
@@ -602,7 +598,7 @@ In der Rechnungsliste kann der Status (1) ausgewählt werden.
 
 * Unter Abrechnungssytem können Sie die Rechnungen nach dem gewünschten System filtern (2).
 
-* Um nur eine bestimmte Rechnungsnummer auszuwählen, geben Sie diese Nummer im Feld Rn-Nummer ein und drücken die Eingabetaste oder klicken ‘neu einlesen’.
+* Um nur eine bestimmte Rechnungsnummer auszuwählen, geben Sie diese Nummer im Feld Rn-Nummer ein und drücken die Eingabetaste oder klicken _neu einlesen_.
 
 * Um Rechnungen mit einem bestimmten Betrag zu suchen (z.B. um eine unklare Zahlung zuzuordnen), geben Sie den Betrag ein und drücken die Eingabetaste.
 
@@ -620,19 +616,18 @@ Wenn Sie den Dialog mit OK verlassen, wird die Liste anhand Ihrer Kriterien neu 
 
 ![Rechnungsliste-Filter](https://github.com/elexis/elexis.github.io/assets/1553397/4dd98422-ae84-499d-bc7c-a9f99c03514e)
 
-Mit dem "Zauberstab-Symbol" ![Zauberstab-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/7cef5611-c054-429f-8070-a93c3ea51d6f)
+Mit dem Zauberstab-Symbol ![Zauberstab-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/7cef5611-c054-429f-8070-a93c3ea51d6f)
 können Sie einen automatischen Mahnlauf starten.
 
 Diese wählt Rechnungen anhand der im unten rechts angezeigten Feld aus, erhöht die Mahnstufe, fügt wie gewünscht Gebühren zu und fasst diese Rechnungen als zu drucken zusammen. 
 
-
-Im "Dropdown" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/53e15326-885b-436d-8cc5-bb036d82fc82)
+Im Dropdown ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/53e15326-885b-436d-8cc5-bb036d82fc82)
 finden Sie folgende Optionen:
 
 * **Alle expandieren und Alle einklappen**
-: Öffnet bzw. schliesst alle angezeigten Einträge.
+Öffnet bzw. schliesst alle angezeigten Einträge.
 * **Liste drucken**
-: Dies druckt eine Liste aller im Moment in der Anzeige markierten Patienten bzw. Rechnungen. Hierzu muss eine System-Druckvorlage namens "Liste" vorhanden sein, die ein Platzhalter [Liste] enthält.
+Dies druckt eine Liste aller im Moment in der Anzeige markierten Patienten bzw. Rechnungen. Hierzu muss eine System-Druckvorlage namens _Liste_ vorhanden sein, die ein Platzhalter [Liste] enthält.
 
 Mit Rechtsklick auf eine Rechnung, haben Sie folgende Möglichkeiten:
 
@@ -651,7 +646,7 @@ Mit Rechtsklick auf eine Rechnung, haben Sie folgende Möglichkeiten:
 
 **Rechnungen ausgeben**
 
-Mit dem „ausgewählte Rechnungen ausgeben Icon“(1) werden alle markierten Rechnungen ausgegeben. Es wird nicht die ganze Liste ausgegeben, sondern nur die markierten Rechnungen! Markieren können Sie die Rechnungen mit: Ctrl + A (alle), Ctrl + anklicken (mehrere gewünschte), Shift + anklicken (von markierter bis letzt angeklickte Rechnung).
+Mit dem ausgewählte Rechnungen ausgeben Icon(1) werden alle markierten Rechnungen ausgegeben. Es wird nicht die ganze Liste ausgegeben, sondern nur die markierten Rechnungen! Markieren können Sie die Rechnungen mit: Ctrl + A (alle), Ctrl + anklicken (mehrere gewünschte), Shift + anklicken (von markierter bis letzt angeklickte Rechnung).
 
 ![Rechnung_ausgeben_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/ff3455bb-e666-4681-9a02-c5305a35c739)
 
