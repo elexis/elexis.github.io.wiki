@@ -681,9 +681,7 @@ In den Rechnungsangaben kann man die Details der Rechnung einsehen.
 </br></br>
 
 ### Fallkorrektur
-
-
-In den Fallangaben kann man die Abrechnungsmethode (1), die Bezeichnung (2), den Grund für die Versicherung (3), Start- und Enddatum dieses Falls (4), Rechnungsempfänger (5), Kostenträger (6), die Versicherungs- , Unfallnummer (7) und die bereits erfassten Daten (8) bearbeitet werden.
+In den Fallangaben kann man die _Abrechnungsmethode_ (1), die _Bezeichnung_ (2), den _Grund_ für die Versicherung (3), _Start_- und _Enddatum_ dieses Falls (4), _Rechnungsempfänger_ (5), _Kostenträger_ (6), die _Versicherungs_- , _Unfallnummer_ (7) und die bereits erfassten _Daten_ (8) bearbeitet werden.
 
 ![6_Fall_2](https://github.com/elexis/elexis.github.io/assets/1553397/c68f4e07-1473-4cb8-a800-2b53070769b0)
 
@@ -724,7 +722,7 @@ Falsch erfasste Daten können mit der Funktion Daten löschen, entfernt werden.
 
 ### Konsultation bearbeiten
 
-Hier können bestehende Behandlungsdiagnosen (1), Leistungen (2) und Informationen zur Konsultation bearbeitet werden.
+Hier können bestehende _Behandlungsdiagnosen_ (1), _Leistungen_ (2) und Informationen zur Konsultation bearbeitet werden.
 
 Mit einem Rechtsklick auf die Diagnose kann eine neue Diagnose hinzugefügt werden oder eine bestehende Diagnose gelöst werden.
 
@@ -757,7 +755,6 @@ Wenn Sie alle Informationen korrigiert haben, wird mit dem Befehl Rechnungskorre
 
 Mit Rechnungskorrektur durchführen wird der Prozess in Gang gesetzt.
 
-
 ![18_Rechnungskorrekturdurchführen_2](https://github.com/elexis/elexis.github.io/assets/1553397/cc1bdee3-84d2-4fef-b94d-63be62da0022)
 
 Nach Vollendung der Korrektur werden die Erfolgreich ausgeführten Positionen grün eingefärbt und in der Ausgabe erschient ein Auflistung, was erledigt wurde.
@@ -770,7 +767,7 @@ In dieser View sehen Sie alle Kontobewegungen eines bestimmten Patienten. Rechnu
 
 ![View-Konto](https://github.com/elexis/elexis.github.io/assets/1553397/d5be35a1-8685-48b7-8723-f933684a5bf0)
 
-Mit dem "neue Zeile-Symbol" ![Neue_Zeile-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/138466e8-b3d1-4e1e-91be-51d21d8aa7df)
+Mit dem _neue Zeile-Symbol_ ![Neue_Zeile-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/138466e8-b3d1-4e1e-91be-51d21d8aa7df)
  können Sie eine manuelle Buchung eintragen.
 
 ![Manuelle_Buchung_einfügen](https://github.com/elexis/elexis.github.io/assets/1553397/e8c53c67-1405-4671-ae87-4ee77b95ed74)
@@ -787,12 +784,10 @@ Diese View wird verwendet für das Einlesen von ESR-Dateien.
 
 Ihre Bank wird Ihnen, wenn Sie die entsprechende Vereinbarung unterzeichnet haben, ESR-Dateien zum Abholen per Internet bereitstellen. Diese ESR-Dateien enthalten die Zahlungseingänge zu Ihren Rechnungen. Elexis kann die ESR-Dateien einlesen und die bezahlten Beträge automatisch den entsprechenden Rechnungen gutschreiben.
 
-
-Mit dem "Import-Symbol" ![Import-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/ff50ad84-6996-4ca4-a6ee-059aaac0b079)
+Mit dem _Import-Symbol_ ![Import-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/ff50ad84-6996-4ca4-a6ee-059aaac0b079)
 werden die ESR-Dateien eingelesen.
 
 Wenn Sie ESR-Dateien eingelesen haben, sehen Sie in dieser View eine Auflistung. Sie sehen wann die Datei eingelesen wurde, die Rechnungs-Nummer, den Betrag, den Patienten, etc.
-
 
 Oben rechts können Sie den Zeitraum einstellen, falls Sie eine bestimmte Datei suchen.
 
@@ -819,19 +814,17 @@ Es gibt verschiedene Suchfelder um nach bestimmten Kontakten zu suchen: Kürzel,
 
 ![Adressen_Perspektive](https://github.com/elexis/elexis.github.io/assets/1553397/b2694a46-5954-419c-b77d-b9036dd6bc40)
 
-Mit dem "Drucker-Symbol" ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/2fd66785-3810-46c1-9a4d-acc33efc364c)
-werden die markierten Kontakte in einer Tabelle gedruckt. Dasselbe kann auch über das "Dropdown" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/ad6faf66-e6d3-4af9-9d4e-a94220f16eec)
- gemacht werden.
+Mit dem _Drucker-Symbol_ ![Drucker-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/2fd66785-3810-46c1-9a4d-acc33efc364c)
+werden die markierten Kontakte in einer Tabelle gedruckt. Dasselbe kann auch über das "Dropdown" ![Dropdown-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/ad6faf66-e6d3-4af9-9d4e-a94220f16eec) gemacht werden.
 
-Mit dem "grünen Plus" ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/01261545-0ff4-4aad-903f-5bda51768c24)
+Mit dem _grünen Plus_ ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/01261545-0ff4-4aad-903f-5bda51768c24)
 wird ein neuer Kontakt erstellt.
 
 ## Neuen Kontakt erstellen
 
-Um einen neuen Kontakt zu erstellen, geben Sie in die Suchfelder den Namen ein. Anschliessend klicken Sie auf das "grüne Plus" ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/904984ac-aa93-4c6c-b120-f1805e8ca7d2)
- und ergänzen die Kontaktdaten.
+Um einen neuen Kontakt zu erstellen, geben Sie in die Suchfelder den Namen ein. Anschliessend klicken Sie auf das _grüne Plus_ ![Grünes_Plus](https://github.com/elexis/elexis.github.io/assets/1553397/904984ac-aa93-4c6c-b120-f1805e8ca7d2) und ergänzen die Kontaktdaten.
 
-**Wichtig:** In der ersten Zeile muss angegeben werden, was erfasst wird: Patient, Anwender, Labor, usw.
+**Wichtig:** In der ersten Zeile muss angegeben werden, was erfasst wird: _Patient_, _Anwender_, _Labor_, usw.
 
 ![Kontakt_erfassen](https://github.com/elexis/elexis.github.io/assets/1553397/99924588-654e-4dd0-a5b9-f6964a57e9d0)
 
@@ -842,10 +835,9 @@ Ist ein Kontakt angewählt, erscheinen im unteren Teil der Perspektive die genau
 * In den Checkboxen der obersten Zeile können Sie den Typ des betreffenden Kontakts festlegen. Beachten Sie, dass ein Kontakt auch mehrere Typen haben kann (Beispielsweise kann jemand Anwender und auch Patient sein). Hingegen kann ein Kontakt natürlich nur entweder eine Organisation oder aber eine Person sein. Achten Sie darauf, dies und bei Personen auch das Geschlecht (m oder w) korrekt zu erfassen, da Textformatvorlagen diese Informationen auswerten, um die korrekten Formulierungen auszuwählen.
 
 
-* Das Feld "Kürzel/ID" enthält bei Patienten die Patientennummer und sollte daher nicht geändert werden. Bei anderen Kontakten kann es sinnvoll sein, hier ein Kürzel zum schnellen auffinden einzusetzen. Beispielsweise könnten Krankenkassen mit der Präfix "kk" eingetragen werden. So wäre die Swica Schaffhausen als kkSwicaSH gespeichert.
+* Das Feld _Kürzel/ID_ enthält bei Patienten die Patientennummer und sollte daher nicht geändert werden. Bei anderen Kontakten kann es sinnvoll sein, hier ein Kürzel zum schnellen auffinden einzusetzen. Beispielsweise könnten Krankenkassen mit der Präfix _kk_ eingetragen werden. So wäre die Swica Schaffhausen als kkSwicaSH gespeichert.
 
-
-* Das Feld "Externe ID" dient dazu eine im Prinzip beliebig grosse Anzahl von extern vergebenen Identifikationen (XID) festzuhalten. Durch Klick auf das blaue "Externe ID" öffnet sich ein Dialog in dem alle eingetragenen XID’s dargestellt werden. Beispiele für XID’s sind etwa EAN, BAG-Nummer, Sozialversicherungsnummer/AHV-Nummer etc.
+* Das Feld _Externe ID_ dient dazu eine im Prinzip beliebig grosse Anzahl von extern vergebenen Identifikationen (XID) festzuhalten. Durch Klick auf das blaue _Externe ID_ öffnet sich ein Dialog in dem alle eingetragenen XID’s dargestellt werden. Beispiele für XID’s sind etwa _EAN_, _BAG-Nummer_, _Sozialversicherungsnummer/AHV-Nummer_ etc.
 
 ![Adressen_extIDs](https://github.com/elexis/elexis.github.io/assets/1553397/3d34ed78-335d-4825-b07f-3422aae2106c)
 
