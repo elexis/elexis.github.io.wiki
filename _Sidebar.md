@@ -3,6 +3,7 @@
    * [Rezepte, AUFs, Briefe](https://www.youtube.com/watch?v=90FZXkvNVzg)
    * [Features](https://www.youtube.com/watch?v=h4s_Z-E6Kds)
    * [Deutsches Handbuch](https://github.com/elexis/elexis.github.io/wiki/Deutsches-Handbuch)
+   * [Premiers pas avec Elexis](https://github.com/elexis/elexis.github.io/wiki/Premiers-pas-avec-Elexis)
 * Installation
 * [Komponenten](https://github.com/elexis/elexis.github.io/wiki/Komponenten)
 * Release Notes
