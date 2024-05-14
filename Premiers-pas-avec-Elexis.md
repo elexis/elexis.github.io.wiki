@@ -1,8 +1,8 @@
-= Introduction =
+# Introduction
 
 Les instructions suivantes donnent un aperçu des fonctions de base possibles avec Elexis.
 
-= Perspectives et Vues =
+# Perspectives et Vues
 
 L'écran ainsi que les fenêtre principales s'appellent "'''Perspectives'''".
 Selon la tâche que vous souhaitez effectuer, il existe une perspective appropriée.
@@ -72,7 +72,7 @@ Rappel des '''vues''' les plus importantes:
 *Apercu facture = Afficher toutes les factures
 *ESR = Importer le fichier de facturation
 
-= Saisie Patients =
+# Saisie Patients
 Entrez le patient et recherchez, s'il n'est pas présent cliquez sur le plus vert
 
 [[Datei:Patient erfassen.png|400x200px|]]
@@ -81,7 +81,7 @@ Plus il y d'informations enregistrées, mieux c'est, mais il ne doit pas nécess
 
 [[Datei:Patientendaten erfassen.png|450x250px|]]
 
-== Saisie des Patients avec la carte de couverture ==
+## Saisie des Patients avec la carte de couverture
 
 Dans la vue des patients, sélectionnez l'icône carte de couverture.
 
@@ -93,11 +93,11 @@ La boîte de dialogue "Importation de données externes" s'ouvre, veuillez insé
 
 Veuillez noter que le client HIN doit être allumé et actif pour la requête.
 
-== Modifier les données patient ==
+## Modifier les données patient
 
 Des modifications peuvent être apportées dans la vue détaillée du patient. Pour effectuer des modifications, le cadenas doit d'abord être ouvert.
 
-= Ouvrir et changer les cas =
+# Ouvrir et changer les cas
 Cas ouvert via plus vert sur la vue des Cas.
 
 [[Datei:Fall eröffnen.png]]
@@ -115,7 +115,7 @@ Un double clic sur un cas ouvre ses détails dans la vue 'cas'. Des modification
 
 [[Datei:View Fall.png|400x380px|]]
 
-= Ouvrir Consultation =
+# Ouvrir Consultation
 
 [[Datei:Kons eröffnen.png|730x120px|]]
 
@@ -126,7 +126,7 @@ Un double clic sur un cas ouvre ses détails dans la vue 'cas'. Des modification
 
 [[Datei:neue Kons eröffnen.png]]
 
-== Facturation des médicaments ==
+## Facturation des médicaments
 Dans la consultation, cliquez sur "Règlement"
 
 [[Datei:Verrechnen.png|700x230px|]]
@@ -136,7 +136,7 @@ Dans la consultation, cliquez sur "Règlement"
 *(1) Dans la vue, les services basculent d'abord vers l'onglet Article principal
 *(2) Ensuite, recherchez l'article ou le médicament
 
-= X-ray / échographie / ECG ordres =
+# X-ray / échographie / ECG ordres
 [[Datei:Röntgen Ultraschall EKG Aufträge.png]]
 *(1) Chercher Patient
 *(2) Click droit >> Support de données sur disque (GDT)
@@ -150,15 +150,15 @@ Dans la consultation, cliquez sur "Règlement"
 *(3) Par la suite, le test / la mesure peut être effectué sur l'appareil
 *(4) Pour l'ECG et l'audiométrie, un PDF est retourné et classé dans l'Omnivore.
 
-= Imprimer des étiquettes =
+# Imprimer des étiquettes
 
 
 [[Datei:Etiketten drucken.png]]
 
 Il y a trois étiquettes à choisir, étiquette de patient, étiquette de commande et étiquette d'adresse.
 
-= Créer des documents =
-== Certificat d'invalidité ==
+# Créer des documents
+## Certificat d'invalidité
 
 [[Datei:AUF erstellen.png]]
 
@@ -168,7 +168,7 @@ Icône plus vert crée un nouveau certificat maladie.
 
 Sélectionnez les données, si nécessaire, ajustez le pourcentage et la raison de l'arrêt maladie. Confirmez avec OK. Imprimez via le symbole d'impression.
 
-== Créer une lettre de transfert ==
+## Créer une lettre de transfert
 
 [[Datei:Überweisungsschreiben erstellen.png]]
 
@@ -178,12 +178,12 @@ Sélectionnez les données, si nécessaire, ajustez le pourcentage et la raison 
 *(4) Si nécessaire, sélectionnez le destinataire
 *(5) Imprimer document
 
-= Document externe avec Elexis =
+# Document externe avec Elexis
 Les documents externes peuvent être trouvés dans la vue "Omnivore". Vous voyez toujours les documents du patient actuellement sélectionné dans la vue.
 
 [[Datei:View Omnivore.png]]
 
-= Enregistrement / commande de laboratoire =
+# Enregistrement / commande de laboratoire
 Il y a deux vues sur lesquelles le laboratoire peut être consulté.
 
 [[Datei:Labor erfassen.png]]
@@ -203,7 +203,7 @@ Pour entrer un nouveau paramètre, il faut d'abord le prescrire.
 *(2) Ouvrez les valeurs prescrites
 *(3) Entrer des valeures. IMPORTANT: "Touche Enter" active le champ. Entrer avec: (Touche ENTER) Entrer la valeur (Touche ENTER) Entrer la valeur suivante, etc...
 
-= Agenda =
+# Agenda
 
 IMPORTANT : Dans Elexis un patient est toujours séléctionné. Toutes les vues sont mises à jour pour ce patient. Lorsque vous attribuez des rendez-vous, cela signifie que vous attribuez généralement le rendez-vous au patient actuellement sélectionné
 
@@ -215,7 +215,7 @@ Il y a 5 Vues différentes de l'Agenda :
 * Affichage de la semaine - Vue d'ensemble graphique des plages sur une semaine
 * Evénements - Rendez-vous futurs et passés du patient sélectionné
 
-== Rendez-vous ==
+## Rendez-vous
 *(1) Sélectionnez la plage
 *(2) Sur un créneau horaire libre => Bouton droit de la souris => Nouveau rendez-vous
 
@@ -231,7 +231,7 @@ Il y a 5 Vues différentes de l'Agenda :
 
 '' "IMPORTANT:" '' Lorsque le patient arrive, le numéro du système de contrôle du patient est entré au bas de la raison.
 
-== Changer rendez-vous ==
+## Changer rendez-vous
 Double-cliquez sur le rendez-vous ouvre ce dernier.
 
 [[Datei:Termin öffnen.png]]
@@ -243,7 +243,7 @@ Exemple :
 
 [[Datei:Termin ändern.png|800x620px|]]
 
-= Créer une facture instantanée =
+# Créer une facture instantanée
 *(1) Choisir Patient
 *(2) Dans la vue de cas, sélectionnez le cas
 *(3) La consultation qui doit être réglée. Bouton droit de la souris => créer une facture
