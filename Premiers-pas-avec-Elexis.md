@@ -24,9 +24,10 @@ Les fenêtres individuelles, également appelées "'''Vues'''", sont toutes libr
 ![Views](https://github.com/elexis/elexis.github.io/assets/1553397/8881b93b-e897-45d1-9d06-23b2bb801e38)
 
 En double-cliquant sur l'onglet d'une '''vue''' ou d'une fenêtre, vous pouvez l'agrandir. Un autre double-clic mène à la position de départ à nouveau.
-Si vous vous trompez et ne vous rappelez pas comment revenir en arrière, veuillez utiliser l'icône "Home" [[Datei: Home-Icon.png]] et / ou le bouton de réinitialisation [[Datei:Reset-Knopf.png]] en haut à gauche.
+Si vous vous trompez et ne vous rappelez pas comment revenir en arrière, veuillez utiliser l'icône "Home" ![Home-Icon](https://github.com/elexis/elexis.github.io/assets/1553397/999f4a72-3d9c-4a2d-9834-86ee666329bb)
+ et / ou le bouton de réinitialisation ![Reset-Knopf](https://github.com/elexis/elexis.github.io/assets/1553397/e62a2861-cdd5-4635-9dfd-f2a8fa1bbb35)] en haut à gauche.
 
-Si vous avez fermé une vue et que vous souhaitez la rouvrir ou si vous cherchez une nouvelle vue, veuillez utiliser l'icône "Ouvrir Vue"[[Datei:View-öffnen Icon.png]].
+Si vous avez fermé une vue et que vous souhaitez la rouvrir ou si vous cherchez une nouvelle vue, veuillez utiliser l'icône "Ouvrir Vue" ![View-öffnen_Icon](https://github.com/elexis/elexis.github.io/assets/1553397/e59d1ff3-3883-4232-b353-f1b2622ecbba).
 
 ![Show_View](https://github.com/elexis/elexis.github.io/assets/1553397/bd916e06-01b7-4d25-b406-2d68aff4c228)
 
