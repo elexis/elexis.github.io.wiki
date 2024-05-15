@@ -66,7 +66,7 @@ Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugi
 | Privatrechnung: Einbindung von eigenen Tarifsystemen | Dokumentenverwaltung | ch.elexis.privatrechnung.feature |
 | Elexis Haftnotizen | Organisation | ch.elexis.stickynotes.feature |
 | DB Shaker Plugin für Elexis | Support | ch.elexis.support.dbshaker.feature |
-| Reporting | Finanzen | [ch.framsteg.elexis.finance.analytics.feature](https://github.com/elexis/elexis-3-base/tree/master/bundles/ch.framsteg.elexis.finance.analytics) |
+| Reporting | Finanzen | [ch.framsteg.elexis.finance.analytics.feature](https://github.com/elexis/elexis-3-base/tree/master/features/ch.framsteg.elexis.finance.analytics.feature) |
 | Cellsymbiosistherapie®-Monitoring | Patienten-Monitoring | ch.gpb.elexis.cst.feature |
 | Medi-Print Elexis-Server Feature | -- | ch.itmed.fop.printing.es.feature |
 | Medi-Print | Sonstige | ch.itmed.fop.printing.feature |
