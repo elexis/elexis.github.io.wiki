@@ -1,7 +1,7 @@
 Die Komponenten von Elexis sind gemäss der Eclipse RPC als Features resp. Plugins umgesetzt. Diese bestimmen den zu verwendenden Funktionsumfang und können je nach Anforderung aus Elexis direkt installiert werden.
 | Funktion  | Kategorie  | Feature-ID |
 |---|---|---|
-| Elexis Connector für Mythic 18 Analyzer | Geräteanbindung | at.gruber.elexis.mythic22.feature |
+| Elexis Connector für Mythic 22 Analyzer | Geräteanbindung | [at.gruber.elexis.mythic22.feature](https://github.com/elexis/elexis-3-base/tree/master/features/at.gruber.elexis.mythic22.feature) |
 | Agenda Feature | Organisation | at.medevit.elexis.agenda.feature |
 | BlueMedication | KG-Führung | at.medevit.elexis.bluemedication.feature |
 | Elexis Connector für Cobas Mira | Geräteanbindung  | at.medevit.elexis.cobasmira.feature |
