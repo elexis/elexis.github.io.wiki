@@ -4,6 +4,6 @@
    * [Features](https://www.youtube.com/watch?v=h4s_Z-E6Kds)
    * [Deutsches Handbuch](https://github.com/elexis/elexis.github.io/wiki/Deutsches-Handbuch)
    * [Premiers pas avec Elexis](https://github.com/elexis/elexis.github.io/wiki/Premiers-pas-avec-Elexis)
-* Installation
+* [Installation](https://github.com/elexis/elexis-3-core/blob/master/ch.elexis.sdk/readme.md)
 * [Komponenten](https://github.com/elexis/elexis.github.io/wiki/Komponenten)
 * Release Notes
